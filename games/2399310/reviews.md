@@ -22,3 +22,9 @@
 ## 典型原话
 
 无（无样本）
+
+## 站外玩家发言（Steam 评论区不可达，以下来自其他社区）
+
+- 「简单好刷，轻松 100%，但我反对任何 Demo/Prologue 塞成就」 —— [Lhama Clicker Prologue 评论](https://steamstat.io/app/2399310)（steamstat.io 转引玩家评测）
+- 「Prologue 的内容比正式版还多，这选择真是……」 —— [Lhama Clicker](https://idledb.com/steam/game/2285390/lhama-clicker)（IdleDB，评的是正式版、拿 Prologue 作比）
+- 「建议只玩 Prologue，然后当那就是全部体验，你会过得更好」 —— [Lhama Clicker（同页另一条）](https://idledb.com/steam/game/2285390/lhama-clicker)（IdleDB）
