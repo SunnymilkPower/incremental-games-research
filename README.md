@@ -6,6 +6,16 @@
 - 每款游戏三份资料：商店与基础数据（`meta.md`）、Steam 玩家评论归纳（`reviews.md`）、站外社区与媒体（`community.md`）
 - 所有结论都附出处链接；检索不到就写「未检索到」，不做推测
 
+## 游戏名称与 Steam 链接
+
+每款游戏的 Steam 名称、AppID 与商店链接一一对应，另存一份便于检索：
+
+- `data/steam_games.md`：按好评率排序的清单（人读）
+- `data/steam_games.csv`：同样内容的表格（Excel 可直接打开）
+- `data/steam_games.json`：字段 appid / name / url / score / tier / now / free
+
+各游戏的 `games/<appid>/meta.md` 表头也带名称与链接，目录名即 AppID。
+
 ## 目录结构
 
 ```
