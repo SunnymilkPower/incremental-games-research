@@ -1,6 +1,24 @@
-"""Extract all 829 AppIDs from 主表 col P, fetch exact all-language Steam histograms
-for the entire 800+ game catalog, deduplicate/clean, merge our 72 verified incrementals
-(+24 new 2024-2025 titles), and build the upgraded filter-rich 主表 v3 dataset.
+"""Build cleaned 820-game 主表 v3.3 with reader-first 3-zone column order & Steam 6-tier ratings.
+
+Zone 1 (First screen A-I, ~1120px):
+  A: 游戏名 (=HYPERLINK)
+  B: 游戏类型 (11 discrete categories)
+  C: 玩法与好评亮点
+  D: 原价
+  E: 价格档位
+  F: 好评率 (all-language)
+  G: 口碑档位 (Steam 6 tiers)
+  H: 评测体量档
+  I: 中文支持
+
+Zone 2 (Advanced filter & pitfalls J-U):
+  J: 差评理由/避坑, K: 简中口碑分化, L: 时长档位, M: 评论区时长,
+  N: 挂机放置, O: 增量, P: 桌面伴侣, Q: 发售状态, R: DLC/内购,
+  S: 使用AI辅助, T: 个人资料受限, U: 额外注意事项
+
+Zone 3 (Archive & vendor at far right V-AC):
+  V: 历史最低, W: 现价, X: 全语言评测数, Y: SteamDB综合分,
+  Z: 上线日期, AA: 开发商, AB: 发行商, AC: AppID
 """
 import concurrent.futures
 import csv
@@ -12,14 +30,10 @@ import re
 import sys
 import time
 import urllib.request
+from collections import Counter
 
-sys.path.insert(0, r"F:\寻物游戏更新\_tmp")
-import wps
-
-URL = "https://www.kdocs.cn/l/cgvIBcSOV4za"
 ROOT = r"f:\反重力游戏文章修改\workflow-v2"
 DATA = os.path.join(ROOT, "data")
-BACKUP_RAW = os.path.join(DATA, "backups", "kdocs_main_backup_20261211.json")
 BACKUP_FULL = os.path.join(DATA, "backups", "kdocs_main_829_with_appids.json")
 HIST_CACHE = os.path.join(DATA, "_cache_hist_all.json")
 
@@ -54,12 +68,6 @@ def fetch_hist(appid):
         except Exception:
             time.sleep(0.5)
     return None
-
-
-def unesc(s):
-    if not s:
-        return ""
-    return html_lib.unescape(str(s)).replace("\t", " ").replace("\r", " ").replace("\n", " ").strip()
 
 
 def parse_price_num(s):
@@ -98,16 +106,21 @@ def price_tier(p):
     return "30元以上"
 
 
-def score_tier(pct):
+def steam_score_tier(pct):
+    """Align directly with Steam's official review rating buckets."""
     if pct is None:
         return "暂无评分"
     if pct >= 95.0:
         return "95%+ 好评如潮"
     if pct >= 90.0:
-        return "90-94% 极佳"
+        return "90-94% 特别好评(高)"
     if pct >= 80.0:
         return "80-89% 特别好评"
-    return "80%以下"
+    if pct >= 70.0:
+        return "70-79% 多半好评"
+    if pct >= 40.0:
+        return "40-69% 褒贬不一"
+    return "<40% 差评"
 
 
 def vol_tier(tot):
@@ -151,41 +164,7 @@ def normalize_dlc(q_res, r_func, dlc_cnt=None):
 
 
 def main():
-    # Step 1: Read col 15 fmlaText for rows 1..829 from live 主表
-    if os.path.exists(BACKUP_FULL):
-        rows829 = json.load(open(BACKUP_FULL, encoding="utf-8"))
-        print(f"Loaded cached 829-row backup with AppIDs: {len(rows829)} rows")
-    else:
-        bk = json.load(open(BACKUP_RAW, encoding="utf-8"))
-        c = wps.C(); wps.ensure_session(c)
-        fmla_map = {}
-        for r0 in (1, 420):
-            r1 = min(r0 + 418, 829)
-            resp = c.call("tools/call", {"name": "sheet.get_range_data", "arguments": {
-                "url": URL, "worksheet_id": 3,
-                "range": {"rowFrom": r0, "rowTo": r1, "colFrom": 15, "colTo": 15}
-            }})
-            j = json.loads(resp["result"]["content"][0]["text"])
-            for cell in j["data"]["detail"].get("rangeData", []):
-                fmla_map[cell["rowFrom"]] = cell.get("fmlaText", "")
-        rows829 = []
-        for r in bk["rows"][1:]:
-            if r["row"] > 829:
-                continue
-            f = fmla_map.get(r["row"], "")
-            m = re.search(r"/app/(\d+)", f)
-            url_m = re.search(r'"(https?://[^"]+)"', f)
-            rows829.append({
-                "row": r["row"],
-                "appid": m.group(1) if m else "",
-                "steam_url": url_m.group(1) if url_m else "",
-                "cells": [unesc(x) for x in r["cells"]],
-            })
-        with open(BACKUP_FULL, "w", encoding="utf-8") as fp:
-            json.dump(rows829, fp, ensure_ascii=False, indent=1)
-        print(f"Extracted {len(rows829)} rows, with appid: {sum(1 for x in rows829 if x['appid'])}")
-
-    # Step 2: Load our verified v3 master + enriched_72 + tracks_config
+    rows829 = json.load(open(BACKUP_FULL, encoding="utf-8"))
     master_v3 = {g["appid"]: g for g in json.load(open(os.path.join(DATA, "master.json"), encoding="utf-8"))["games"]}
     enriched_72 = json.load(open(os.path.join(DATA, "enriched_72.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(DATA, "tracks_config.json"), encoding="utf-8"))
@@ -194,10 +173,7 @@ def main():
         for aid in info["appids"]:
             track_of[aid] = tk
 
-    # Known demo/prologue appids to drop from 829
     DROP_APPIDS = {"5268750", "1678180", "2399310"}
-
-    # Deduplicate 829 rows by appid (and fallback by normalized name)
     dedup = {}
     seen_names = {}
     dropped = []
@@ -209,13 +185,11 @@ def main():
             dropped.append((item["row"], aid, name, "demo_or_prologue"))
             continue
         key = aid if aid else ("NAME:" + name.lower())
-        # If duplicate by name (e.g. one row is demo with different appid or empty hours)
         name_k = name.lower()
         if key in dedup:
             dropped.append((item["row"], aid, name, "dup_appid"))
             continue
         if name_k in seen_names:
-            # Keep whichever has non-empty L (hours) or richer J/K (reasons)
             prev_k = seen_names[name_k]
             prev_c = dedup[prev_k]["cells"]
             score_prev = sum(1 for x in (prev_c[9], prev_c[10], prev_c[11]) if x)
@@ -232,11 +206,7 @@ def main():
             dedup[key] = item
             seen_names[name_k] = key
 
-    print(f"After dedup & demo filter on 829: {len(dedup)} unique games, dropped {len(dropped)}")
-
-    # Step 3: Batch fetch all-language histogram for ALL unique appids not already in master_v3 or cache
     hist_cache = json.load(open(HIST_CACHE, encoding="utf-8")) if os.path.exists(HIST_CACHE) else {}
-    # Seed hist_cache from master_v3
     for aid, g in master_v3.items():
         if g.get("all_total") is not None:
             hist_cache[aid] = {
@@ -247,7 +217,6 @@ def main():
 
     need_hist = [it["appid"] for it in dedup.values() if it["appid"] and it["appid"] not in hist_cache]
     if "--fetch-hist" in sys.argv and need_hist:
-        print(f"Need to fetch Steam all-language histogram for {len(need_hist)} games...", flush=True)
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
             futs = {ex.submit(fetch_hist, aid): aid for aid in need_hist}
             done = 0
@@ -260,55 +229,52 @@ def main():
                 if done % 50 == 0 or done == len(need_hist):
                     with open(HIST_CACHE, "w", encoding="utf-8") as fp:
                         json.dump(hist_cache, fp, ensure_ascii=False)
-                    print(f"  hist progress: {done}/{len(need_hist)} (total cached={len(hist_cache)})", flush=True)
-    else:
-        print(f"Using cached Steam histograms ({len(hist_cache)} games); {len(need_hist)} non-incremental games use local backup fields.")
+                    print(f"  hist progress: {done}/{len(need_hist)}", flush=True)
 
-    # Step 4: Build unified 26-column rows
-    # Columns A..Z (26 cols):
+    # New reader-first 3-zone 29-column schema
     HEADERS_V3 = [
-        "游戏名",          # 0 (A) =HYPERLINK
-        "主要玩法",        # 1 (B) 11 discrete categories (数值增量·长线 / 数值增量·短篇爽游 / ...)
-        "挂机放置",        # 2 (C) √ / x
-        "增量",            # 3 (D) √ / x
-        "桌面伴侣",        # 4 (E) √ / x
-        "中文支持",        # 5 (F) 支持简中 / 无简中
-        "价格档位",        # 6 (G) 免费 / 15元内 / 16-30元 / 30元以上
-        "原价",            # 7 (H)
-        "历史最低",        # 8 (I)
-        "现价",            # 9 (J)
-        "口碑档位",        # 10 (K) 95%+ 好评如潮 / 90-94% 极佳 / 80-89% 特别好评 / 80%以下 / 暂无评分
-        "全语言好评率",    # 11 (L)
-        "评测体量档",      # 12 (M) 万评经典 (≥1万) / 千评热门 (1000+) / 百评稳定 (100+) / 小众新作 (<100)
-        "全语言评测数",    # 13 (N)
-        "SteamDB综合分",   # 14 (O)
-        "简中口碑分化",    # 15 (P) 正常 / 简中偏低 ⚠️ / 评测较少
-        "时长档位",        # 16 (Q) 短篇 (<5h) / 中篇 (5-20h) / 长线 (20-100h) / 超长线 (100h+) / 桌面常驻 / 未知
-        "评论区时长",      # 17 (R)
-        "好评理由",        # 18 (S)
-        "差评理由",        # 19 (T)
-        "发售状态",        # 20 (U) 正式版 / 抢先体验 (EA) / 长期未更新 / 锁国区
-        "DLC/内购",        # 21 (V) 无 / 含资源型DLC / 含功能解锁DLC / 含资源与功能DLC / 含其他DLC
-        "使用AI辅助",      # 22 (W) 未发现 / 是 / 疑似
-        "个人资料受限",    # 23 (X) 不受限 / 受限
-        "上线日期",        # 24 (Y)
-        "开发商",          # 25 (Z)
-        "发行商",          # 26 (AA)
-        "额外注意事项",    # 27 (AB)
-        "AppID",           # 28 (AC)
+        # Zone 1: First-screen core (A-I)
+        "游戏名",            # 0  (A)
+        "游戏类型",          # 1  (B)
+        "玩法与好评亮点",    # 2  (C)
+        "原价",              # 3  (D)
+        "价格档位",          # 4  (E)
+        "好评率",            # 5  (F)
+        "口碑档位",          # 6  (G)
+        "评测体量档",        # 7  (H)
+        "中文支持",          # 8  (I)
+        # Zone 2: Pitfalls & advanced filters (J-U)
+        "差评理由/避坑",     # 9  (J)
+        "简中口碑分化",      # 10 (K)
+        "时长档位",          # 11 (L)
+        "评论区时长",        # 12 (M)
+        "挂机放置",          # 13 (N)
+        "增量",              # 14 (O)
+        "桌面伴侣",          # 15 (P)
+        "发售状态",          # 16 (Q)
+        "DLC/内购",          # 17 (R)
+        "使用AI辅助",        # 18 (S)
+        "个人资料受限",      # 19 (T)
+        "额外注意事项",      # 20 (U)
+        # Zone 3: Price history & archive/vendors (V-AC)
+        "历史最低",          # 21 (V)
+        "现价",              # 22 (W)
+        "全语言评测数",      # 23 (X)
+        "SteamDB综合分",     # 24 (Y)
+        "上线日期",          # 25 (Z)
+        "开发商",            # 26 (AA)
+        "发行商",            # 27 (AB)
+        "AppID",             # 28 (AC)
     ]
 
     final_records = []
     included_appids = set()
 
-    # 4A. Convert existing deduplicated rows from 主表
     for item in dedup.values():
         aid = item["appid"]
         if aid:
             included_appids.add(aid)
         c = item["cells"]
-        # Old cols: 0名 1挂机 2增量 3桌伴 4AI 5原价 6史低 7现价 8好评率 9好评理 10差评理
-        # 11时长 12上线 13开发 14发行 15地址 16资DLC 17功DLC 18受限 19注意 20主要玩法
         name = c[0]
         idle_flag = c[1] or "x"
         inc_flag = c[2] or "x"
@@ -325,73 +291,57 @@ def main():
         play = c[20] or "其他"
         steam_url = item["steam_url"] or (f"https://store.steampowered.com/app/{aid}/" if aid else "")
 
-        # Enhance with verified master_v3 / hist_cache
         h = hist_cache.get(aid)
         mv = master_v3.get(aid)
         en = enriched_72.get(aid)
         tk = track_of.get(aid)
 
-        # Play style upgrade for verified incrementals
         if tk == "long_incremental":
-            play = "数值增量·长线"
-            inc_flag = "√"
+            play, inc_flag = "数值增量·长线", "√"
         elif tk == "short_active":
-            play = "数值增量·短篇爽游"
-            inc_flag = "√"
+            play, inc_flag = "数值增量·短篇爽游", "√"
         elif tk == "desktop_idle":
-            play = "桌面陪伴"
-            desk_flag = "√"
+            play, desk_flag = "桌面陪伴", "√"
         elif tk == "watchlist_low_sample":
             if aid in ("5048740", "4863540", "4558350"):
-                play = "桌面陪伴"
-                desk_flag = "√"
+                play, desk_flag = "桌面陪伴", "√"
             elif aid in ("4238740", "2460660", "4320620"):
-                play = "数值增量·长线"
-                inc_flag = "√"
+                play, inc_flag = "数值增量·长线", "√"
             else:
-                play = "数值增量·短篇爽游"
-                inc_flag = "√"
-        elif aid == "4343400":  # 挂机修仙
-            play = "放置养成"
-            inc_flag = "x"
-        elif aid == "4364930":  # Birb
-            play = "放置养成"
-            inc_flag = "x"
+                play, inc_flag = "数值增量·短篇爽游", "√"
+        elif aid in ("4343400", "4364930"):
+            play, inc_flag = "放置养成", "x"
         elif play == "数值增量":
             play = "数值增量·长线"
 
-        # Language
-        if mv is not None:
-            cn_sup = "支持简中" if mv["has_schinese"] else "无简中"
-        else:
-            cn_sup = "无简中" if "无简中" in note else "支持简中"
+        cn_sup = ("支持简中" if mv["has_schinese"] else "无简中") if mv is not None else ("无简中" if "无简中" in note else "支持简中")
 
-        # Price
         if mv is not None:
             p_num = 0.0 if mv["is_free"] else mv.get("price_initial_cny")
             if mv["is_free"]:
                 orig_p_str = "免费"
                 if not now_p_str: now_p_str = "免费"
             elif p_num is not None:
-                orig_p_str = f"{p_num:.2f}"
+                orig_p_str = f"¥{int(p_num)}" if p_num == int(p_num) else f"¥{p_num:.2f}"
         else:
             p_num = parse_price_num(orig_p_str)
             if p_num is None:
                 p_num = parse_price_num(now_p_str)
+            if p_num == 0:
+                orig_p_str = "免费"
+            elif p_num is not None:
+                orig_p_str = f"¥{int(p_num)}" if p_num == int(p_num) else f"¥{p_num:.2f}"
         p_tier = price_tier(p_num)
 
-        # All-language score & total
         all_pct = h["all_pct"] if h and h.get("all_pct") is not None else old_score
         all_tot = h["all_total"] if h and h.get("all_total") is not None else None
         if h and h.get("steamdb") is not None:
             sdb = h["steamdb"]
             sdb_str = f"{sdb:.2f}"
         else:
-            # Conservative sort proxy so unverified small games don't outrank verified classics
             sdb = round((old_score or 0.0) * (0.76 if "游玩人数较少" in note else 0.88), 2)
             sdb_str = ""
 
-        # Volume tier (100% honest when total reviews not fetched yet)
         if all_tot is not None:
             v_tier = vol_tier(all_tot)
         elif "游玩人数较少" in note:
@@ -399,11 +349,9 @@ def main():
         else:
             v_tier = "待补评数"
 
-        # SC divergence (clean single discrete filter value!)
         sc_note_extra = ""
         if mv and mv.get("sc_pct") is not None and all_pct is not None:
-            gap = mv["sc_pct"] - all_pct
-            if gap <= -10.0:
+            if (mv["sc_pct"] - all_pct) <= -10.0:
                 sc_div = "简中偏低 ⚠️"
                 sc_note_extra = f"简中好评率{mv['sc_pct']:.0f}%({mv.get('sc_total')}评)"
             else:
@@ -413,11 +361,9 @@ def main():
         else:
             sc_div = "待双口径核对"
 
-        # Duration & pros/cons
         hrs_num = parse_hours_num(hrs_str)
         ref_str = ""
         if en:
-            # Refresh incremental games with verified concise pros/cons & playtime
             pros = f"{en['one_liner']}｜亮点：{en['pros']}"
             cons = en["cons"]
             ref_str = en["playtime_ref"]
@@ -425,7 +371,6 @@ def main():
                 hrs_str = ref_str
         d_tier = duration_tier(hrs_num, is_desktop=(play == "桌面陪伴" or desk_flag == "√"), ref_str=ref_str)
 
-        # Release status
         if "锁国区" in note:
             rel_status = "锁国区"
         elif (mv and mv.get("is_early_access")) or "抢先体验" in note:
@@ -435,7 +380,6 @@ def main():
         else:
             rel_status = "正式版"
 
-        # DLC normalized (preserve old total price info in note if non-empty)
         dlc_norm = normalize_dlc(q_dlc, r_dlc, mv.get("dlc_count") if mv else None)
         extra_parts = [note] if note else []
         if sc_note_extra: extra_parts.append(sc_note_extra)
@@ -443,26 +387,24 @@ def main():
         if r_dlc and r_dlc != "无": extra_parts.append(f"功能DLC:{r_dlc}")
         note_clean = "；".join(dict.fromkeys(p for p in extra_parts if p))
 
-        # AI & Limited
         if mv and mv.get("has_ai_disclosure"):
             ai_flag = "是"
         lim_clean = "受限" if (lim_raw == "是" or (mv and mv.get("profile_limited"))) else "不受限"
 
         final_records.append({
             "appid": aid, "steam_url": steam_url, "steamdb": sdb, "all_total": all_tot or 0,
+            "all_pct": all_pct, "is_free": (p_num == 0),
             "row": [
-                name, play, idle_flag, inc_flag, desk_flag, cn_sup,
-                p_tier, orig_p_str, low_p_str, now_p_str,
-                score_tier(all_pct), f"{all_pct}%" if all_pct is not None else "",
-                v_tier, str(all_tot) if all_tot is not None else "",
-                sdb_str, sc_div,
-                d_tier, hrs_str, pros, cons,
-                rel_status, dlc_norm, ai_flag, lim_clean,
-                rel_date, dev, pub, note_clean, aid
+                name, play, pros, orig_p_str, p_tier,
+                f"{all_pct}%" if all_pct is not None else "", steam_score_tier(all_pct), v_tier, cn_sup,
+                cons, sc_div, d_tier, hrs_str, idle_flag, inc_flag, desk_flag,
+                rel_status, dlc_norm, ai_flag, lim_clean, note_clean,
+                low_p_str, now_p_str, str(all_tot) if all_tot is not None else "", sdb_str,
+                rel_date, dev, pub, aid
             ]
         })
 
-    # 4B. Append our newly backfilled 2024-2025 landmark incrementals not already in 主表!
+    # Append newly backfilled 2024-2025 games not in old 829
     added_new = []
     for aid, en in enriched_72.items():
         if aid in included_appids:
@@ -480,7 +422,7 @@ def main():
 
         cn_sup = "支持简中" if mv["has_schinese"] else "无简中"
         p_num = 0.0 if mv["is_free"] else mv.get("price_initial_cny")
-        orig_p = "免费" if mv["is_free"] else (f"{p_num:.2f}" if p_num is not None else "")
+        orig_p = "免费" if mv["is_free"] else (f"¥{int(p_num)}" if p_num == int(p_num) else f"¥{p_num:.2f}")
         now_p = "免费" if mv["is_free"] else (f"{mv.get('price_final_cny', p_num):.2f}" if p_num is not None else "")
         all_pct = mv.get("all_pct")
         all_tot = mv.get("all_total") or 0
@@ -489,8 +431,7 @@ def main():
         sc_div = "评测较少"
         sc_note_new = "v3.1补齐头部作品"
         if mv.get("sc_pct") is not None and all_pct is not None:
-            gap = mv["sc_pct"] - all_pct
-            if gap <= -10.0:
+            if (mv["sc_pct"] - all_pct) <= -10.0:
                 sc_div = "简中偏低 ⚠️"
                 sc_note_new += f"；简中好评率{mv['sc_pct']:.0f}%({mv.get('sc_total')}评)"
             else:
@@ -498,7 +439,6 @@ def main():
         elif all_tot >= 100:
             sc_div = "正常"
 
-        # Load median hours from stratified review json if available
         rv_path = os.path.join(DATA, "reviews", f"{aid}.json")
         med_h = json.load(open(rv_path, encoding="utf-8")).get("sample_median_hours") if os.path.exists(rv_path) else None
         hrs_str = en["playtime_ref"]
@@ -512,19 +452,18 @@ def main():
 
         final_records.append({
             "appid": aid, "steam_url": mv["url"], "steamdb": sdb, "all_total": all_tot,
+            "all_pct": all_pct, "is_free": bool(mv["is_free"]),
             "row": [
-                mv["name"], play, idle_f, inc_f, desk_f, cn_sup,
-                price_tier(p_num), orig_p, "", now_p,
-                score_tier(all_pct), f"{all_pct}%" if all_pct is not None else "",
-                vol_tier(all_tot), str(all_tot), f"{sdb:.2f}", sc_div,
-                d_tier, hrs_str, f"{en['one_liner']}｜亮点：{en['pros']}", en["cons"],
-                rel_status, dlc_norm, ai_flag, lim_clean,
-                mv.get("release_date", ""), dev, pub, sc_note_new, aid
+                mv["name"], play, f"{en['one_liner']}｜亮点：{en['pros']}", orig_p, price_tier(p_num),
+                f"{all_pct}%" if all_pct is not None else "", steam_score_tier(all_pct), vol_tier(all_tot), cn_sup,
+                en["cons"], sc_div, d_tier, hrs_str, idle_f, inc_f, desk_f,
+                rel_status, dlc_norm, ai_flag, lim_clean, sc_note_new,
+                "", now_p, str(all_tot), f"{sdb:.2f}",
+                mv.get("release_date", ""), dev, pub, aid
             ]
         })
         added_new.append((aid, mv["name"]))
 
-    # Sort cleanly by SteamDB Rating DESC, then all_total DESC (best games rise to top!)
     final_records.sort(key=lambda x: (-x["steamdb"], -x["all_total"]))
 
     out_json = os.path.join(DATA, "main_table_v3.json")
@@ -545,13 +484,8 @@ def main():
         for rec in final_records:
             w.writerow(rec["row"])
 
-    # Sanity stats
-    from collections import Counter
-    print(f"\n=== BUILT main_table_v3: {len(final_records)} unique games ({len(HEADERS_V3)} cols) ===")
-    print(f"Dropped from old 829: {len(dropped)} | Newly added 2024-2025 backfill: {len(added_new)}")
-    for idx in (1, 5, 6, 10, 12, 15, 16, 20, 21):
-        c_dist = Counter(rec["row"][idx] for rec in final_records)
-        print(f"  Col {idx:2d} ({HEADERS_V3[idx]}): {dict(c_dist.most_common(12))}")
+    print(f"Built reader-first main_table_v3: {len(final_records)} games x {len(HEADERS_V3)} cols")
+    print("Steam 6-tier score distribution:", dict(Counter(r["row"][6] for r in final_records).most_common()))
 
 
 if __name__ == "__main__":
