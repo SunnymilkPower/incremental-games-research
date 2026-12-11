@@ -1,6 +1,6 @@
 {
   "note": "已去重并补齐2024-2025头部作品，共73款合格增量游戏（保留旧文件名兼容）",
-  "count": 73,
+  "count": 72,
   "games": [
     {
       "name": "龟龟潜海记 Shelldiver",
@@ -300,19 +300,6 @@
       "now": "58.00",
       "free": false,
       "url": "https://store.steampowered.com/app/2619650/"
-    },
-    {
-      "name": "色度零 Chroma Zero",
-      "appid": "3121470",
-      "score": 95.6,
-      "steamdb_rating": 87.69,
-      "all_total": 339,
-      "sc_pct": null,
-      "has_schinese": true,
-      "tier": "90-100",
-      "now": "39.00",
-      "free": false,
-      "url": "https://store.steampowered.com/app/3121470/"
     },
     {
       "name": "SPACEPLAN",
