@@ -1,0 +1,90 @@
+{
+  "appid": "4863540",
+  "name": "Progress98",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 3,
+  "sample_median_hours": 15.0,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 6.2,
+      "text": "A fun little incremental game that acts as a drop-in, drop-out dopamine factory. Switching between panels to squeeze out just a little more progress is dangerously addictive...\n\nOh, and your progress from the demo carries over into the full game. Nice!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 4.3,
+      "text": "A worthwhile experiment, great presentation and satisfying Windows-emulator action. Not a moment to moment game, naturally, but still an interesting experience especially if you are interested in game design and what actually constitutes a gameplay loop. I think the creators should be rewarded for thinking outside the box!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.1,
+      "text": "This game is super fun and cute (and pretty addicting... you've been warned ha). But very satisfying sounds/effects/progress in a cute low bit format. Def worth playing/recommend! \n\nPlus you can keep it running in the background to stack that progress, so it's easy to step away and come back to progress some more haha"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 10.2,
+      "text": "Very fun and addictive little incremental game. Worth the price!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 15.0,
+      "text": "Damnit, you're teasing me, im addicted now"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 19.0,
+      "text": "For the price, this is pretty neat. Don't expect it to blow you away but it is very fun for what it's worth. \n\nBeing able to put this on the side while you do other things is a genuinely really great thing tho. Helps a lot with your already completely fried dopamine recepters while you wanna work."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 15.4,
+      "text": "A very awesome, non committal type of incremental. It's a game about making progress. Just sheer, endless progress. I love it.\n\nHits all the dopamine moments without asking the player to spend a lot of time in menus or even really click manually all that much - it has an auto click so players can progress passively if they wish. The core experience seems intended to be played passively on your desktop while you're working, gaming or whatever. \n\nAs you progress, more layers (upgrades) get added to the game allowing you to make progress faster, but these little layers add a lot to keeping the early experience of the game fresh and exciting. Some of these upgrades are additional menus that give you clicking/timing minigames, some simply require you to juggle things, others are just muscle memory. The variety is nice, especially for such a small idler like this, feels like a game I'll be pla"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.1,
+      "text": "Not since Balatro has number gone so up."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 230.2,
+      "text": "Really fun game. Had a blast working through it. I can attest that it's very addictive. If you're looking for something fun to put a few hours into, look no further."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 18.7,
+      "text": "So big numbers here."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 50.3,
+      "text": "Great style. Lacks substance. You've basically seen the whole game in 20 minutes. Which wouldn't be a bad thing, but after like 5 prestiges you've unlocked everything in the game, and while it seems like there is more to see because you need to prestige like 60 times to reach CEO, it just kinda happens. And it ends unceremoniously. Pacing is a real issue."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 19.3,
+      "text": "It's hard to complain about a $2 price. None the less, where you would expect the game to enter a second or third layer it simply... doesn't. The first eight prestige alternate between unlocking a thoughtful minigame to accelerate progress and accelerators that you can spend prestige to improve (i.e., passive income, discounts on an element, etc.) After the eighth, the only thing more prestige gets you is being able to have more of those accelerators at once, which only speeds up getting another identical prestige (so far as I can tell - will ride it out to confirm).\n\nWhat's here is decently well implemented, and it's nice having a more \"traditional\" incremental idle game, there just needs to be more to it (or more of it). It may not be fair to compare it to games that spent several years evolving on Newgrounds or similar, but if they're both on Steam today I can't recommend this one rig"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.3,
+      "text": "gets a bit boring quickly"
+    }
+  ]
+}

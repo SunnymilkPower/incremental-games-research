@@ -1,0 +1,29 @@
+{
+  "appid": "5062970",
+  "name": "增量弹珠天堂",
+  "fetched_at": "2026-12-11",
+  "pos_count": 3,
+  "neg_count": 0,
+  "sample_median_hours": 7.8,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 25.0,
+      "text": "A fun incremental pachinko game, with addicting mechanics but some stability issues.\n\nIncremental Pachinko Heaven is pretty fun, solid upgrade system, watch the balls drop and numbers go up, and never ends up being too grindy or slow. However the end game can be a bit of a push to get those late game upgrades and achievements, overall I had a good time.\n\nThe game is prone to crashing after it has been running for a while, thankfully it autosaves frequently so not much progress is lost during this. Worth a buy!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 7.8,
+      "text": "Like pizza, this game is best enjoyed somewhere between the two extremes.\nIncremental Pachinko Heaven is much like a freshly baked pizza: the best part lies somewhere between too hot and too cold. The early game drags on rather longer than it should, whilst the later stages can leave you drowning in runes, coloured balls and scratchcards. Somewhere in between, however, there is a genuinely enjoyable incremental idler.\n\nI particularly like the idea of completing contracts to unlock new sections of the skill tree. It gives progression a welcome sense of purpose beyond simply making numbers bigger. The music accompanying a 777 hit is also genuinely amusing and deserves an honourable mention.\n\nCompared to other incremental idlers, however, the aforementioned pacing issues put it at a disadvantage. The extremely rudimentary graphics are another personal sticking point. Whether this is a delib"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 2.1,
+      "text": "Almost was able to \"clear\" the game and reach the 2nd ending before the 2 hour mark, it's doable, especially if you carry over the demo data. Still have 3 achievements to unlock, and not all upgrades have been purchased. There's a little bit of friction between unlocking the 3rd and 6th branches, but the idea is that eventually all the branches and different gameplay mechanics will all stack upon each other.\n\nIf you enjoy attention-short-circuiting games such as pachinko, slots, coin pushers, etc, then this is a great game to kill some time. \n\nOf the mechanics that are introduced later in the progression, two are underdeveloped and give the sensation of running into a dead end after investing your unlock points into it. First, Factory Points as a currency/resource is rather underutilized, as the player quickly runs into the ball limit. Factory Points quickly become redundant after they'r"
+    }
+  ],
+  "negative": []
+}

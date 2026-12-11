@@ -1,0 +1,84 @@
+{
+  "appid": "5345040",
+  "name": "Stick A Fork",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 2,
+  "sample_median_hours": 4.8,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 6.6,
+      "text": "爽游中的爽游！好评中的好评！好久没有玩到这样从头到尾一点不烧心的增量游戏了！\n画面可爱，玩法简单，数值大方，自动化便利，全成就友好。虽然有转生系统，还是套娃转生，但是完全没有坐牢感，只有增量爽！"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 5.1,
+      "text": "渐入佳境的增量游戏，有转生套转生，武器种类丰富。唯一的缺点就是前期过度到中期有点乏力，手动操作略有点多。PS：通关后发现部分成就没完成的话可以在设置最后的一个选项卡里改对应的选项完成。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 9.1,
+      "text": "鼠鼠萌w话说这个用sd触屏玩还挺锻炼手臂0w0"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 14.2,
+      "text": "很上瘾，而且打水果的声音不同的材质声音都不一样很好听"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.8,
+      "text": "比隔壁挖泥土好玩了多了，这才是真正的增量给木！！！！"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.2,
+      "text": "在让人爽这个范围里达到了一个新的高度，碾压一众同类增量，并且有着更深度的重生，极小的时间墙，每一分每一秒都是快乐"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.2,
+      "text": "很可爱的增量，而且数值设计和自动升级的爽感给的很合适，作为一个多转生机制的增量却不会让人厌烦。右键到达最便宜的可升级项是每个增量都该学习的优化操作。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 4.4,
+      "text": "4小时通关，要用鼠标划过武器来打水果，个人更喜欢点击一些，不过这样没那么费手，晃鼠标就行了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 5.8,
+      "text": "一款令人上头的增量游戏，主题是水果捞。玩家一把叉子开局，鼠标移过去就会跳跃起来挖水果获得金币。金币反而来可以升级金币获得的效率以及伤害系数、跳跃速度等等。通过BOSS关水果后还能选择有着强大增益效果的秘方，包括一些自动化手段。最重要的是游戏有转生机制，玩家也实际上必须要靠每次转生后点出的各种增益效果来提升下一局的水果捞效率。转生一次爽，次次转生次次爽，有些“饼干点点乐”那味了。\n\n关注「 鸿源鉴游组」  会当逢佳游，始可见鸿源。"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.3,
+      "text": "One of my favourite incrementals to date, and all for the low price of ~$5 AUD. Satisfying gameplay loop, and beautifully clean and satisfying animations for ascending and transcending among all the other animations. Very cute game, definitely worth the money and time! ~3-4 hrs for 100% achievements which really satisfies the completionist side of me! Underrated gem!"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 8.4,
+      "text": "If youre looking at the negative comments just go buy the game, its a masterpiece and worth your time and money"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.6,
+      "text": "Unfortunately it is highly unoptimized :c even at the start it has mouse lag but it gets much worse over time"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "duplicate_appids": [],
+  "url_appid_mismatches": [],
+  "non_game_or_demo": [
+    {
+      "appid": "2399310",
+      "name": "Lhama Clicker Prologue",
+      "type": "game"
+    }
+  ],
+  "fetch_failed": [],
+  "missing_required_fields": [],
+  "sc_divergence_games": [
+    {
+      "appid": "3769130",
+      "name": "Keep on Mining!",
+      "all_pct": 93.3,
+      "all_total": 8605,
+      "sc_pct": 78.0,
+      "sc_total": 318,
+      "gap": -15.3,
+      "has_schinese": true
+    },
+    {
+      "appid": "3503440",
+      "name": "咖啡星矿工 Astro Prospector",
+      "all_pct": 90.5,
+      "all_total": 3381,
+      "sc_pct": 77.0,
+      "sc_total": 672,
+      "gap": -13.5,
+      "has_schinese": true
+    },
+    {
+      "appid": "3694480",
+      "name": "A Game About Feeding A Black Hole",
+      "all_pct": 88.5,
+      "all_total": 3920,
+      "sc_pct": 78.0,
+      "sc_total": 259,
+      "gap": -10.5,
+      "has_schinese": true
+    },
+    {
+      "appid": "2763740",
+      "name": "Revolution Idle",
+      "all_pct": 86.3,
+      "all_total": 13847,
+      "sc_pct": 67.0,
+      "sc_total": 485,
+      "gap": -19.3,
+      "has_schinese": true
+    },
+    {
+      "appid": "1891700",
+      "name": "Tap Ninja - Idle game",
+      "all_pct": 85.2,
+      "all_total": 11286,
+      "sc_pct": 75.0,
+      "sc_total": 820,
+      "gap": -10.2,
+      "has_schinese": true
+    },
+    {
+      "appid": "1353300",
+      "name": "闲置猎手",
+      "all_pct": 80.7,
+      "all_total": 13556,
+      "sc_pct": 60.0,
+      "sc_total": 445,
+      "gap": -20.7,
+      "has_schinese": true
+    },
+    {
+      "appid": "1546320",
+      "name": "Your Chronicle",
+      "all_pct": 80.4,
+      "all_total": 3186,
+      "sc_pct": 67.0,
+      "sc_total": 332,
+      "gap": -13.4,
+      "has_schinese": true
+    }
+  ],
+  "rescued_from_below80": [
+    {
+      "appid": "346900",
+      "name": "AdVenture Capitalist",
+      "orig_score": 79.0,
+      "all_pct": 86.7,
+      "all_total": 68118,
+      "sc_pct": 78.0
+    },
+    {
+      "appid": "2763740",
+      "name": "Revolution Idle",
+      "orig_score": 67.0,
+      "all_pct": 86.3,
+      "all_total": 13847,
+      "sc_pct": 67.0
+    },
+    {
+      "appid": "1891700",
+      "name": "Tap Ninja - Idle game",
+      "orig_score": 75.0,
+      "all_pct": 85.2,
+      "all_total": 11286,
+      "sc_pct": 75.0
+    }
+  ],
+  "low_sample_games": [
+    {
+      "appid": "5048740",
+      "name": "西西弗斯放置（Sisyphus Idle）",
+      "all_pct": 100.0,
+      "all_total": 59
+    },
+    {
+      "appid": "4238740",
+      "name": "The Board is Yours",
+      "all_pct": 97.6,
+      "all_total": 41
+    },
+    {
+      "appid": "2460660",
+      "name": "A Dark Room ®",
+      "all_pct": 89.7,
+      "all_total": 68
+    },
+    {
+      "appid": "4863540",
+      "name": "Progress98",
+      "all_pct": 92.5,
+      "all_total": 40
+    },
+    {
+      "appid": "4901860",
+      "name": "The Big Suck",
+      "all_pct": 90.7,
+      "all_total": 54
+    },
+    {
+      "appid": "5062970",
+      "name": "增量弹珠天堂",
+      "all_pct": 95.2,
+      "all_total": 21
+    },
+    {
+      "appid": "4320620",
+      "name": "Delegatory",
+      "all_pct": 100.0,
+      "all_total": 11
+    },
+    {
+      "appid": "4558350",
+      "name": "Roll with Splonk",
+      "all_pct": 100.0,
+      "all_total": 11
+    },
+    {
+      "appid": "4553780",
+      "name": "晶灵觉醒",
+      "all_pct": 92.3,
+      "all_total": 13
+    },
+    {
+      "appid": "4994890",
+      "name": "成为黑洞",
+      "all_pct": 81.9,
+      "all_total": 72
+    },
+    {
+      "appid": "5213660",
+      "name": "Gundrobe: an Incremental Gun Builder",
+      "all_pct": 83.3,
+      "all_total": 12
+    }
+  ],
+  "review_sample_warnings": []
+}

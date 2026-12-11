@@ -1,0 +1,120 @@
+{
+  "appid": "1454400",
+  "name": "Cookie Clicker",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 8,
+  "sample_median_hours": 220.1,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 353.1,
+      "text": "玩了300多个小时，有空也开着连点挂饼干，可进度也才堪堪一点。非常值得长久游玩\n\n给大家分享游戏中可以立刻获取的成就\n1. 点击“统计”里的曲奇图标\n2. 给大饼干上的“作坊”改名\n3. 改名过后来到“统计”成就列表中点击一下改名成就后面的那个“？”问号图标，会免费送一个成就\n4. 点击窗口上方的新闻，50下\n5. “信息”滚动到最底下，右小角的小图标点击“被遗忘的玛德琳”\n6. 把窗口缩小压扁，让大饼干泡入牛奶，得到成就\n\n以上内容出自社区指南[http//shttps]，个人翻译并整理\n成就可以用来解锁高级牛奶，让游玩时的体验更舒服些"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 221.4,
+      "text": "如果世界上真的有这样一台机器，就不会有人挨饿了吧"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 191.6,
+      "text": "2019年，三个屌丝在图书馆为了毕业与前程拼命复习。一个个通宵达旦，点着最猛的cookie，熬着最狠的夜。\n\n还记得每天熬完图书馆，都要导出自己的存档，放在U盘里小心翼翼的保存，第二天再去导入。这永无止境的cookie，就像那永无止境的课业，虽然看不到尽头，但还是一点一点的去click，一点一点的去啃。每隔一段时间，还要和Gong老板和Wu老板拿出来比比，看谁的cookie多，看谁复习的多，不禁还要相互吹鼓和相互羞辱。那日子可真是叫人怀念啊！\n\n毕业后，时隔几个月还是会偶尔打开一下，就这样毫无目的点两下，又关上，没想到一晃竟过去了三年。惊奇地发现它在Steam上上架了，想都没想就买了。把曾经的存档同步过来的那一刹那，上百成就在一秒井喷。天花烂漫，无限壮观。\n\n不禁恍悟，过去的这些日子，竟都是细碎的青春，都是那些交织着痛苦与拼搏的日夜，那些焦虑但又充盈、令人无限怀念的时光。积累下的cookie代表着我们一起奋斗的日子，是对过去的回忆，是对当下的抗争，也是对未来的企盼。就叫那时光过得快些又慢些，拂去庸碌的岁月，留下珍忆，留下年轻的梦想。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 629.7,
+      "text": "如果你在浪费时间中获得了快乐，那你就没有浪费时间"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 92.6,
+      "text": "看着它疯狂增长的数字，我陷入短暂的欢乐，眼睛离开屏幕，只有现实一塌糊涂的虚无"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 452.1,
+      "text": "因为看到这次秋促很多好友加入了我们饼干家族，所以打算分享一些我觉得比较刚需 且不破坏并改善游戏体验的MOD\n\n1、CCSE：\n大部分mod的框架 众神之母\n2、简体中文补全模组：\n顾名思义，修复了很多官方翻译中的错误和文本缺失。\n3、Cookie Assistant：\n功能强大的超细化游戏设置，有自动点击各种饼干、自动购买建筑和升级等功能 适合想要纯挂机玩法的人加载。进阶玩家还可以和底下提到的4号mod一起使用，研究怎么攒一波buff卖魔法塔致富~\n4、Cookie Monster：\n能在游戏界面左上角显示各种buff，比如黄金饼干的CD、冷却期和存档倒计时等等，唯一缺点是notification里每个选项都有个Flash ON记得关掉，不然会有来自各种buff的闪屏闪瞎你的狗眼。如果介意提示音的话就把notification ON也关掉。\n然后notation里的第一个选项是更改计数单位，我自己喜欢用中文版的，就是什么恒河沙 阿僧祇 那由他的这个版本~\n5、More heavenly upgrades：\n在技能树点完之后装的，好像是增加了很多新的分支吧，但是后期需要的碎片数量太庞大了，我到现在也没点完。\n\n【花园相关MOD】\n\n1、Horticookie：\n能显示种子的杂交路线且可以自动收获（但我不用，因为我需要种子一直在地里）。\n2、Garden Time Warp：\n改变成熟时间，从1s-7 days不等，我一般用来一键种云莓（cps+1%），然后将刷新时间改成7 days，我朋友则用来刷糖块（种子全图鉴再重置会送很多糖块），但我太懒，重置一次之后就懒得再开齐图鉴了，其实自己慢慢杂交种子也是挺有意思的。\n\n然后是一些小tips吧：\n1、糖块优先开农场、巫师塔、神庙、银行这四个，因为它们各自附带一个小游戏（没错你甚至可以在游戏里玩游戏！），巫师塔和神庙提供各种buff，农场可以种出不同效果的作物。银行就是炒股，我比较懒一直没玩，还剩这块的成就没解锁。\n2、神庙一般选择增加建筑产量和点击效果的，后期学会一键卖魔法塔之后可以选毁灭之灵。\n3、勤飞升！觉得卡进度涨不动了就"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 12752.8,
+      "text": "这游戏一点都不好玩 玩一会就腻了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 6.6,
+      "text": "在线版本地址: http://orteil.dashnet.org/cookieclicker/ \n玩爽了记得回来买steam版。"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 25312.1,
+      "text": "Number go up, brain give chemical."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 107.6,
+      "text": "I basically just bought this game to say thank you to the devs.\nYears ago when I was poor this was the only game running on my notebook I had to apply to jobs, before it broke some day.\nNow that I have a proper job here it is: Thanks for the good times I had with this game. It was fun and still is, it even brought me into the whole idle/clicker-game section. Even nowadays where I can play all high end games I enjoy clicker games every now and then and always compare them to cookie clicker.\n\nThanks."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 7.0,
+      "text": "被某个狂吹的群友气到了于是过来写个小作文。\n就我来看，这游戏最大的意义就是早期放置/增量类游戏的活化石。\n几乎没有什么“游戏性”，只有漫无目的的挂机。\n\n设计上最大的败笔就是指数增长的价格只能带来线性增长的回报。\n这导致了所有升级都处于一种“买了等于没买”的状态，玩起来会非常迷茫。\n也导致，一个玩点是“数字越来越大”的游戏，实际上数字的上涨速度极其缓慢。\n总之，因为上述原因，我甚至连转生都没有玩到过，就被气到不玩了。\n\n或许是早期互联网游戏数量少、玩家时间多，导致这种游戏在那个时候能火起来。\n现在已经截然相反，游戏到处都是，玩家时间有限，以我个人看来，把时间放在这里是纯纯的浪费。\n我在这挂一天都不一定能见到数量有多大变化，放在隔壁反物质维度一天无限一周永恒，跑的快多了。\n\n对我就是来拉踩的。对我来说，反物质是能看到增长的，而且内容有“游戏性”了。\n不过其早期内容也充斥着这种无谓的挂机，我现在仍然不想玩第二遍从零到永恒。\n这也是活化石的一部分，不得不品尝。\n\n总之不建议入坑。或者去网页版玩玩早期得了。或者偷点存档体验一下后期机制。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 965.4,
+      "text": "评测：游戏是好游戏，翻译垃圾得要死我在8年前Cookie Clicker刚刚推出1.0时就开始玩了。我极力推荐这款充满奇思妙想的，同时也是挂机游戏之滥觞的Cookie Clicker。\n问题在于：Orteil，你是怎么把中文翻译整成一坨屎的？你丫找个靠谱点的翻译不行吗？哪怕用社区翻译呢？我反正只要中文翻译垃圾就给差评，但还是推荐大家来玩，毕竟民间翻译做得很好。\n\n给新玩家的信息Steam创意工坊中有民间汉化，做得很好。\nCookie Clicker的fandom wiki做得非常棒，英文，你所有想知道的游戏内的事都可以在里面找到。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 24.2,
+      "text": "不要被束缚，想看后期的可以云，休闲时候建议扫雷"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1095.7,
+      "text": "全成就不作弊几乎不可能，后期除了依靠combo完全推进不了"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 98.6,
+      "text": "我怎么买了老奶奶之后一进游戏就停止工作！——我在公司的电脑就是这样，能不能优化一下WIN7电脑喂？"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 36.3,
+      "text": "开始有点新鲜感，久了没意思，不太喜欢这种挂机游戏"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 272.8,
+      "text": "游戏有Bug, 飞升后重来第一次触发Click音效的时候就会卡死, 可以买东西但其他元素定格了, 保存退出也没有用, 只能Alt+F4, 触发方式未知\n\n起初飞升次数不高出这个卡死问题重启检查完整性卸载重装都有可能治好, 现在怎么试都不行了, 而且带着卖建筑加点击的Buff关闭游戏一打开Buff一结束触发音效又卡住, 彻底玩不了, 关闭所有Mod纯净启动也试了没有用\n\n游戏挺好玩的, 买了之后睡觉电脑都不关了, 但现在出问题玩不了也没有解决方案, 无奈只能先不推荐"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 218.8,
+      "text": "中后期开始数值膨胀，挂一天升不了什么有用的东西\n那几个阴间成就更是恶心"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "appid": "4323290",
+  "name": "Flippant",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 7,
+  "sample_median_hours": 3.9,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 12.1,
+      "text": "I need chinese!"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 4.8,
+      "text": "前中期有点折磨，之后爽度随着一个个对应的自动化的解锁而翻倍提升，最后开始挂机。如果游戏设计安排的自动化能早点解锁前面就不会太过于折磨，但是这样游玩的整体时间就会被压缩。所以这游戏核心就是AUTO那个按键。（顺便提醒一下右上角算数结果输入是需要按住左键不放再键盘输入，开始研究了半天没搞明白，导致前期发展的有点慢，验证码那里需要注意切换成英文输入）"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 14.2,
+      "text": "这个游戏挺好，我宣布这是个挺好的游戏"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 6.8,
+      "text": "一些研究10级的成就实际上是要15级貌似"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.6,
+      "text": "Its 3 bucks and isn't upgrade tree or reset layer slop, plus the sound design is pretty satisfying."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.5,
+      "text": "So the game is about flipping a coin, you roll a dice to increase the value of the coin then you spin the wheel to get more coins. At that point the mult is multing.\n\nYou will solve math questions and captchas and while you do that you will drop some apples on the ground and hear an disappointed sigh. After a while you will unlock a second screen with even more coin action while the first screen does its thing.\n\nOverall the graphics and sound effects of the game are well made. The game it self is creative and addicting.\n\nStrong recommendation for idle/incremental/clicker enjoyers."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 5.1,
+      "text": "A coin flip game with a lot of random and interesting side activities to do. A lot of it connects back to the original concept of the main side activities and makes them better/faster. Overall felt very interested in it and kept my attention with the other thing's to do. Not a very long game to beat but feel's long with how many other thing's you need to do. Very much worth the 2.99$ I recommend! Beat it within hours on record. 10/10"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.5,
+      "text": "It's an incremental game with an exponential dopamine hit, I love it."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.5,
+      "text": "Ok, I went into this with low expectations, my *only* critique is the description page on the store page being too humble!! Otherwise holy cow, the dopamine! Every upgrade, every automation, every new additive or multiplicative mechanic, hits perfectly. Pacing is phenomenal, as soon as the things to click become almost overwhelming, bam, another automation prior to new thing dropping. I am utterly enthralled!! Everyone that plays this *needs* to rate it for visibility, a complete hidden new gem! Normally not a fan of shorter clickers, but I literally couldn't imagine one that hit more perfectly than this. If the dev added a prestige or challenge modes, I have no doubt I'd play endlessly. 4/4 stars!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 5.2,
+      "text": "fun. kept me engaged with all the processes that kept getting introduced. worth it for the value"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 3.9,
+      "text": "The game is really cool and looks like it would be a lot of fun! Unfortunately I can only go 10-15 minutes before it starts freezing and crashes. Definitely some sort of memory leak."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.5,
+      "text": "Disclaimer:\nI don't rate games based on \"is it good for the money\" or \"it might be good someday\".\n\nI rate it on, is it good NOW regardless of the cost or type of game.\n\n-------------------\n\nAnd the answer for this one is \"no\".\n\nHas to be one of the worst time-management games disguised as an idler I've ever played.\n\nAnd, checking my game list, I've played a LOT of idlers, incremental and time management games along with all other types.\n\nTrust me, this game is bad. Just... bad.\n\nEventually... ever-so-slowly you unlock the ability to automate each of the panels that SLOWLY open based on time-gating. And, believe me, it happens JUST about when you're going to close the game because you're fed up with the monotony.\n\nAnd, it doesn't really get any better."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.2,
+      "text": "I don't know how you make a game about flipping a coin lag my entire computer but you did it."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.5,
+      "text": "I found the game boring. The concept has potential, and it is visually engaging, but the gameplay alternates between extremely repetitive and frustrating. That is not necessarily a problem for me in this type of game, but compared with other games in the genre, the progression and effects felt flat. I had no room to express myself as a player: the game felt rigid in how it could be played, and my only real freedom amounted to minor stat optimization."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 4.6,
+      "text": "Memory leak issue thats stopping me from finishing the game, i dont recommend until its fixed"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 3.4,
+      "text": "Fix the memory leak garbage."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 4.0,
+      "text": "Needs memory leak fixed."
+    }
+  ]
+}

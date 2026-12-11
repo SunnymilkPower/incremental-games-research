@@ -1,0 +1,66 @@
+{
+  "appid": "4553780",
+  "name": "晶灵觉醒",
+  "fetched_at": "2026-12-11",
+  "pos_count": 8,
+  "neg_count": 1,
+  "sample_median_hours": 9.8,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 9.2,
+      "text": "多合一的增量游戏，不适合一口气通关，因为总是要从零开始。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 10.3,
+      "text": "游戏质量整体不错，在玩法上虽然没有什么创新，但在特效演出上相当抓眼球（毕竟光敏癫痫的警示都摆在门头），各种粒子特效链式触发，融合交错配合音效实属勾人，作者是懂增量游戏的爽点在哪的\n————\n游戏开局节奏较慢，略显枯燥，点出一定技能后爽感才会逐步增强，需要耐心。在玩法上依然有我个人最讨厌的“重生”体系，好在做得比较讨巧，用不同晶灵间相互独立的技能树来展现，虽然大差不差但也算很大程度减缓了单一流程“重蹈覆辙”所产生的负面情绪\n————\n唯一不喜欢的两点：首先背景音乐很糟糕，休闲调的纯音乐与魔幻主题相结合非常违和，其次各个晶灵相互独立但游玩时的背景却是共用的，连最简单的变色都没做，我觉得有点敷衍"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 8.4,
+      "text": "游戏还不错，可以继承DEMO的存档"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 16.9,
+      "text": "前期非常爽，就是在通关几个之后，每次从零开始发育，实在是太无聊了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 8.5,
+      "text": "作为增量游戏非常成功！越到后面越爽，有提升的快感"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 10.1,
+      "text": "玩的很放松，大脑获得了平静，所以宇宙的奥秘是什么，人活着的意思是什么"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 11.7,
+      "text": "8/10, very satisfying to play and well worth the price tag. Does feel a little aimless toward the end. The NG+ mechanic was really fun but I ended up a little disappointed when playing through all the options didn't lead to something else or at least a \"You Win!\" sort of message."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 9.8,
+      "text": "Ah, a great incremental game, excellent. Very chill atmosphere, calming audio and visuals, very nicely paced upgrades. If you like incremental games, you won't be disappointed by this one."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 9.4,
+      "text": "初玩Demo有买的冲动，最爽的就是暗，再玩火还行，玩到钢铁感觉一般，最后玩电来给个差评，不到10小时全解锁，就没有玩的欲望了，不差钱的不到20块钱随便买，犹豫的就玩玩Dome就行了"
+    }
+  ]
+}

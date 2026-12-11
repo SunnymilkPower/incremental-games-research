@@ -1,0 +1,120 @@
+{
+  "appid": "1812820",
+  "name": "Bitburner",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 8,
+  "sample_median_hours": 25.5,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 0.2,
+      "text": "中文区的小伙伴有福啦~\n锅巴汉化为了方便中文区玩家游戏，制作了一个汉化脚本，现在只需要略微修改引入，就能玩到汉化版本。\n教程可以百度锅巴汉化和Git游戏了解。\n我们属于公益性质的，只为方便大家游戏哈~\n目前我们已经汉化了的有《Trimps》《Increlution》《Incremental Adventures》\n因为这些游戏还有网页版，之前我们一直是同步汉化网页版的。\n欢迎小伙伴们顶我上去~"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.7,
+      "text": "上班摸鱼神器啊，和我consle到远端的页面相似度90%。\n而且连语法都差不多，我上午就在游戏里测试了好几段代码。\n等等...我在干啥？我在加班吗？"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.9,
+      "text": "总的来说就是一个点击放置游戏，同类型一般就是让你疯狂点鼠标加钱，用这些钱买其他自动跳钱机制，利滚利，直到数据膨胀到你不想玩了为止。这个游戏把点鼠标替换成了写脚本执行黑服务器取钱，把跳钱机制替换成了购买和升级算力节点自动黑钱（莫名类似挖矿，话说那些卖节点卖算力的人为什么不自己去挖）。同时有个人属性的设定，工作和黑钱会加各项经验，也可以去各种地方找工作，这里就有点像模拟人生了。界面是挺有感觉的，写脚本的补全提示外观神似vscode（果然是宇宙第一编辑器），但不显示函数注释和参数，还得自己去查API文档，挺不方便的。目前来看反正钱只会加不会减，也没什么突发时间，没事后台挂着，想摸鱼了或者手痒了调出来看看折腾几下还是挺不错的，何况还免费，nothing you can lose.\n至于说乳化的，真的没意思，我还以为什么大新闻呢，就是locales文件夹语言包有一个zh-CN.pak有一个zh-TW.pak，但人游戏选项里也并没有实装这两个。我看法就是希望大家网上冲浪能分清应然和实然再发表自己高见，有折腾这个的功夫学点JS找个工作不香吗。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 135.2,
+      "text": "2077年，我所在的世界被评为整个宇宙最烂的世界线\n主要原因呢\n去中心化的货币\n还有JavaScript成为了唯一的编程语言\n无法否认，但事实就是如此\n这里的黑客和帮派，还是络绎不绝\n程序写的再烂也会让你挣到一点钱\n金钱也好，经验也罢\n近在咫尺，仿佛触手可及\n让你舍生忘死\n奇妙的世界\n这就是Bitburner"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 0.4,
+      "text": "不清楚评论区那个说乳花的有什么证据？就是那个zh-tw语言包吗？我倒觉得这是个常见命名，繁中的语言包一般都是这样命名的。。。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 331.2,
+      "text": "目前我所见到过的最好的黑客编程模拟游戏（因为它真的就是在编程）。\n\n从weaken() grow() hack()开始，逐步写脚本实现自动化破解服务器、自动化hack服务器、自动化购买并升级服务器，不断地购买增强设备，不断地转生，虽然每次转生后获取的金钱和购买的服务器都会清除，但脚本却在一步步优化，逐渐实现一键启动然后挂机就可以看到海量的金钱涌入账户，一切都有条不紊的执行着，这一刻大概是这个游戏最爽的时刻了吧。\n\n而并不满足于此的我，加了bitburner的discord，在各种频道里找到了许多有趣的东西，我可以设置整个游戏的主题，让游戏整体看起来更顺眼一点，也可以安装大佬开发的bitburnerOS，实现脚本文档和所有服务器节点的可视化图形界面，并且支持更多插件的集成，更大限度地让玩家能够自定义自己的编程环境（这话怎么怪怪的，住手 这根本不是在打游戏！），还可以接入grafana数据分析仪表盘，实时监控脚本和服务器运行情况。总之玩家可以随心所欲地扩展游戏内容。（只要你的技术力够强\n\n在经历了种种优化问题、解决了各个瓶颈的100小时之后，我终于摧毁第一个节点，本以为游戏差不多结束了，结果发现不过才刚出了新手村，平行世界中还有许多玩法不同的节点，比如允许玩家创建帮派管理成员进行黑客行动或者抢地盘来让自己的帮派发展壮大；可以创建经营一家公司从而产生巨额的利润；解锁功能行为更为丰富的奇点函数，让更多的工作能够自动化；还可以成为一名基金经理来做空股票，利用股市来赚取利润；以及更多我尚未接触的游戏玩法。\n\n最后，关于这款游戏，其实我只是想找一个闲暇无事的时候可以光明正大在公司摸鱼的游戏，bitburner可再适合不过了，但玩着玩着发现不太对劲，怎么比上班还累啊喂。\n\n主观：10/10 客观：10/10"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 0.6,
+      "text": "很有意义的一款游戏，作为一个没学过JavaScript的小白，这款游戏激发我的兴趣对此语言，希望以后有机会学习到这门语言，这也是我目前见过有最真实的编程环境的一款游戏，如果以后有汉化就好了。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 25.2,
+      "text": "为了打游戏 我开始学习javascript"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 36.3,
+      "text": "提到天安门和六四就是辱华？有些人的大脑真奇特，建议丢进太平洋泡泡\n\n游戏是好游戏"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 25.8,
+      "text": "This has got to be the most dystopian thing I've ever seen.\nThe year is 2077, and they still use JavaScript?\nLord help us."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 660.1,
+      "text": "Bitburner 是一款带有编程和 RPG 元素的轮回系放置游戏。在这款游戏中，你扮演一名网络黑客，一边在赛博空间的服务器中运行自己编写的脚本，一边在世界各地诸多城市之间打工学习，只为了努力赚钱购买更多的增强技能黑入更多的服务器。\n\n你可以使用 JavaScript (甚至 TypeScript ) 编写许多有用的脚本。从简单的“打钱-黑入-弱化”循环开始，到专门的C&C服务器；从遍历网络上的所有服务器并黑入，到不断购买挖矿节点和服务器自动升级；大多数功能都能用脚本实现，编写和调试脚本组成了游戏的主要游玩内容。\n\n你也可以在城市间周游各个地点，在科技公司购买更强大的服务器，在大学中学习提升技能，在餐饮店打工，在健身房健身，加入各种势力完成工作……通过打工赚到人生的第一桶金，通过学习快速提升黑客技能水平，通过完成势力工作以提升声望解锁增强技能，这将把赚到的钱转化为实实在在的增强技能以助于你更快的黑入更多的服务器。\n\nBitburner 探索了一种将编程要素与 RPG 轮回放置游戏的结合可能。如果你还没有学习过 JavaScript，则不妨一试。如果你已经熟练掌握 JavaScript / TypeScript ，则可以试试编写自己的脚本工具集、挑战游戏内的合约谜题。而且这款游戏还是免费的，现在马上点击入库就能玩，真是太良心了。\n\n以下剧透警告。\n\n……我本想就此评价 Bitburner ，但可惜作为轮回系放置游戏，其有着这类游戏固有的缺陷，那就是轮回系统（ prestige ，或译为转生）。在这类游戏中，所有升级都是可以被更高级的升级重置的。例如 Bitburner 中提升黑客技能就可以立刻加快黑入时间，这是第0级升级；购买+10%黑客技能提升速度需要重置当前进度（包括金钱、声望、后门程序、已黑入的服务器这类0级升级），这是第1级升级；摧毁一个比特节点（ BitNode ）以获得全属性+16%的提升需要重置第0、1级升级，这是第2级升级。在我看来，轮回系统在放置游戏中的作用就是在不增加游戏玩法的条件下强行拖长游玩所需时间。例如游戏原来有 ABCDE 五种新机制，线性流程"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 12.7,
+      "text": "写JS的Idle game，自screep和hacknet之后的又一款玩游戏不如加班的游戏。感觉完成度挺高的，内置的IDE竟然真有一般IDE的基本功能，免费很良心。\n\n（顺便问问那些说作者辱华的，我翻了目录和他们Github repo也没找到什么线索，要抨击人家好歹把证据写清楚？）\n-----------------------------------------------\n打脸了，感谢NandGate指路，游戏中CSEC下的.lit文件反华实锤。不管政治立场，作者这种对游戏亵渎的行为让人恶心。\n\nTo the dev: I don't care if you are from Taiwan or America, stop ruining your own game by political stance. It's a sacrilegious act to your players and the gaming industry. If you really have to do so, make it fictional.\n\n内容如下：\n\nDemocracy is Dead: The Fall of an Empire\n\nThey rose from the shadows in the street.\nFrom the places where the oppressed meet.\nTheir cries echoed loudly through the air.\nAs they once did in Tiananmen Square.\nLoudness in the silence, Darkness in the light.\nThey came forth with power and might.\nOnce the beacon of democracy, America was first.\nIts pillars of society destroyed and dispersed.\nSoon the cries rose everywhe"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 199.4,
+      "text": "刚开始玩觉得挺有意思的，玩了两天内容也越来越丰富，但是我点进软件根目录，发现有乳滑内容，这让我没有办法给这个游戏好评。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 696.5,
+      "text": "游戏里的democracy is dead有一句，their cries echoed loudly through the air, as they once did in Tiananmen suqare.\n算不算乳化见仁见智"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 4.2,
+      "text": "没有退出键和强制运行，还卸载不了，尼玛的"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 455.4,
+      "text": "The version 2.0 update appears to have completely killed this game."
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 32.7,
+      "text": "游玩32小时，遇到的更多是普通游戏的内容，我想要学习的java script内容却很少。失望。"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 8.9,
+      "text": "(This review is for those with programming experience, and I don't know if its better or worse for those without.)\n\nI won't suggest this for an actual programmer. Basically, while yes, you can indeed write straight up JavaScript and stuff like that, with actual languages, the provided... api is just... too open at certain parts while too limited at other parts.\n\nThe main weird limitation is the Memory Usage for your written program. I understand that there needs to be something to prevent players from advancing too fast and write a program that does too much stuff, but this Memory Usage is based on what function (api calls) you have used. The api cost also doesn't make sense at times. Like why getting data costs memory usage? But reading a file doesn't?\n\nAll those weird cases just cause you to write weird bypasses, like instead of having a program that directly read info, and use it to r"
+    }
+  ]
+}

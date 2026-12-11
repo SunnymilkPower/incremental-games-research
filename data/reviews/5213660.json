@@ -1,0 +1,66 @@
+{
+  "appid": "5213660",
+  "name": "Gundrobe: an Incremental Gun Builder",
+  "fetched_at": "2026-12-11",
+  "pos_count": 7,
+  "neg_count": 2,
+  "sample_median_hours": 2.8,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 9.9,
+      "text": "进游戏直接“新手引导”无法更改语言，除了这个小问题其他没什么，挺有意思的小游戏。 连射霰弹枪真好用！ 榴弹才是真的好用！"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 15.1,
+      "text": "蛮好玩的，但是新手引导建议去掉，有卡死存档的风险，卡死两次了，必须要把存档删了才能玩，相当于重头来过，不过新手引导就在一开始，从头来过还好，但是野蛮影响体验的。整体流程不长，基本上转一两次生就乱杀了，就算不转生打多点资源也可以乱杀，后面完全就是几分钟就一转生，但是没有新内容体验，重复太过头了。整体游戏中规中矩吧"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 8.2,
+      "text": "nice game to relax after busy days"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 2.8,
+      "text": "Fun little incremental game with suprisingly many diffrent ways to play. It takes little under 2 hours to finish and around 3 hours to 100% if you play efficently"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.7,
+      "text": "Game is amazing. Pacing is amazing. Graphics are great and nice attention to detail (like mag gets ejected when you reload).\n\nPacing is great too. \n\nOnly thing is would like a toggle instead of holding for shield and maybe even shoot."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 5.5,
+      "text": "Awesome game, itches a certain part of my brain. looks like the developer has seen the negative reviews and fixed them already. I haven't seen any problems so far. hopefully this gets some cool updates but the content in it right now is well worth it. Some new items and maybe modes would be cool, like a challenge mode or maybe levels that give you debuffs as you win so you have to make better guns to complete them."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.4,
+      "text": "I liked the game however there seems to be a few parts that are straight up just better then all so every prestige I used my same build, hope an update is coming soon for energy builds."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 2.8,
+      "text": "It's fun for a while, until you discover it's just spin to win and it becomes really repetitive. Also, why does upgrading the unlimited ammo magazine DECREASE your fire rate? It actively makes it worse.\n\nEdit: Well, it's no longer spin to win. They \"rebalanced\" the unlimited ammo magazine to give it an overheat mechanic, which is a good thing. Problem is, upgrading it STILL decreases the fire rate, so they jest turned it from OP but bugged to useless and bugged.\n\nIn fairness, it's not really a bad game, just not something I enjoy. However, it feels unpolished as if it's in early access. Even if it's just a 5€ game, if it's fully released, it shouldn't feel like early access."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.3,
+      "text": "soft lock in the tutorial. restarting does not fix the issue. your game sucks. you suck, your coding skills suck."
+    }
+  ]
+}

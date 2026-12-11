@@ -1,0 +1,120 @@
+{
+  "appid": "3606890",
+  "name": "Upload Labs",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 8,
+  "sample_median_hours": 29.2,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 112.1,
+      "text": "这游戏挺好玩的，就是中文不齐全。\n我看官方的Discord里面有贡献翻译的链接，但不知道应该怎么弄。\n我在创意工坊发布了一个汉化游戏的模组，有需要的中国玩家可以去订阅使用。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 35.5,
+      "text": "我们需要中文\nwe need chinese"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 138.6,
+      "text": "点了750次代币，我觉得我就像巴甫洛夫的狗，一听到提示音就会切进游戏（）\n\n这是个有点像异形工厂、需要拉产线的半放置游戏。得通过各种加工，提高成品的价值，最后换成钱，或者用来解锁新内容的研究点数。\n\n前中期和后期的体验差距有点大，我先说说前中期的感觉吧。\n\n首先，我对半放置游戏的期望是：玩家的操作，能明显提升放置时的收益。这个游戏的前中期非常符合我的需求。总有很多事情可以做，比如优化产线基本上贯穿始终；研究树解锁的新节点总能有好几倍的提升，也需要相应调整产线；资源分配的最佳比例我也摸索了很久。在繁忙的年底，还真是给我添了不少麻烦（x）\n\n产线也不光是套娃，随着研究树解锁，会出现几个相对独立、又能提高主产线收益或解锁新节点的模块。也有不少能让产线大幅精简的便利性升级。\n\n转生系统我也很喜欢，它会保留研究树解锁的内容（大部分重要节点都在这里），只重置金钱和其他一些基础资源解锁的东西。再加上蓝图功能，能非常快速地就把产线重启回来。\n可惜高级研究树（转生树）里很多技能都只是简单粗暴地加数值，不是很有意思。\n\n另外这是个免费游戏，当然也有氪金系统。不过如果你像我这样子，把节点和音乐的音量都关掉，只开个效果提示音，一听到提示音就回来点代币，那基本上是足够把商店搬空的。\n就算不想总是切回来，任务、成就也会给代币，研究树里也能解锁大量获取代币的节点，足够买完重要的东西了。任务不用像异形工厂，得完美符合要求，只需要产品经过特定加工就行，在原有产线上加一步就可以了，很方便。\n\n至于后期的体验，我就要开始抱怨了！\n跨入后期的节点，是把AI和LLM点出来。对，这个节点看起来才刚刚到研究树的一半，实际上一点出来，就离全成就没多远了！\n前天傍晚六点多，我跟朋友说“今天一下午，半点正事没干，但是搓了一套超绝无敌的产线！”；然后晚上十点“感觉我这几天铺的产线，都没有意义了…”；再到今天早上五点多起床，已经全成就了。\n\n具体说说这部分数据有多离谱吧，我之前玩了105小时，高级研究点（转生点）只有18点。而大概20小时后，我已经有150点了，足够把高级研究树点满（除了无上限的技能）。\n\n我就只是稍微放了下"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 5.6,
+      "text": "这个游戏是一款类电路模拟的挂机游戏,游戏主线是通过下载上传文件来赚钱,赚钱了升级设备又或者攀科技,有反过来提升赚钱速度。感觉在画风和音乐上和图灵完备很相似，如果有玩过图灵完备的应该可以试一下。\n数值设计上：我个人认为是比较合理的，从最开始的简单下载-上传低效赚钱再到复复杂一点的下载-处理-上传，还有最后的ai-处理-上传，每一步都可以把收入提升一个量级。大概两天时间可以通关了。\n循环设计上：小循环分四个部分，赚钱，科研，黑客，编程。你通过赚钱后马上升级设备然后赚更多的钱继续升级设备，如此反复。但这样的提升到一定限度后提升会减小，这个时候你就要通过其他三者来进行场外提升。科研一是攀科技树，二是直接加点，可以有效提高赚钱效率和黑客攻击力。黑客和编程较为独立，一般都是单独放一个模块的。大循环就是传送门机制，当你感觉再怎么操作提升都不大的时候就可以考虑下一个进行传送门开始下一个循环了，根据你累计的科研点数会给你一定的加成（应该是独立乘区的）（声望转生系统），一般来说想要通关都要进几次传送门，要不然数值不够。\n交互设计上：这方面就只能说是不是很让人满意了，不过也是能用的，我认为有几点是可能需要改进的：\n1.蓝图功能似乎不起作用（不管了也放这里吧）\n2.每个窗口（包裹group）似乎只能拖动标题栏进行移动，不能直接拖动主体部分\n3.只有框选，没有多选，框选对group也不起作用，只能框选到group里面的东西（只能再建一个group了，不过这样不够灵活）\n4.每次切换赚钱和科研的时候都要重新连接CPU（GPU）窗口和两个网络窗口，很麻烦，能不能做一个节点窗口，或者给个开关之类的\n5.想上传速度，下载速度，cpu和gpu速度，编程速度这些只有一分二的窗口，而且每次分配都只能是一比九，或者二比八（加起来必须是10），这个就很影响我这个强迫症的体验\n6.Download Manager在切换下载类型的时候，原本下载类型的下载进度和下载数量仍然保留，我认为可以直接清空，这样才美观而不影响体验\n7.最后的存储序列，似乎并不能控制删除的数量，也很坏。\n\n不过总的来说，我认为这也是一个优秀的免费"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 1.6,
+      "text": "好玩，但是没有简体中文，翻译不完整"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 30.1,
+      "text": "太上头了！！希望能尽快有完整简中汉化，汉化有个别错误，但完全不影响玩，太好玩了！"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.5,
+      "text": "很简单直接的挂机游戏，有繁中，但一些描述文本还是英文，阅读难度不大，刚上手能杀一个下午的时间，副屏挂着番，很简单粗暴地连线，每一项新提升的到来都很平滑，同时没有任何地形限制或者建造拆除惩罚，我后面直接用ce挂了个10倍速，快速体验了一下后期的内容，总的来说，免费的推荐游玩"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 15.1,
+      "text": "I had to uninstall this game for my own good.\nI just played 15 hours in one sitting.\nIt's currently 8 am.\nI am not okay."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.8,
+      "text": "This isnt really a review but rather snitching on someone that copied your game and putting gamepasses onto it to earn money! This roblox game https://www.roblox.com/games/133238741253706/OVERCLOCKED is an exact copy of this game. Please spread aweraness and let the creators see this!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 11.8,
+      "text": "A fun game whose underlying ideas are incompatibile with humanity's capacity to survive climate collapse and must be destroyed at all costs. It's techbro nonsense and not the fun kind, there's cyrptocurrency and LLM glazing and presenting all that stuff as necessary to save humanity, without a hint of irony. If you're at all critical of \"longtermism\" or other assorted silicon valley brainrot, you're gonna have to either pass or get used to rolling your eyes when you see the game insist that you gotta progress through the chatbot tech tree to reach Artificial General Intelligence.\n\nIt's primarily an incremental ilder game with automation elements. Don't come into this thinking it's gonna be Factorio or mistake those sweeping shots in the promo video to be a sign that these are going to be huge megaprojects - the game quite deliberately abstracts away as much as possible. If you set up a p"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 23.4,
+      "text": "太多未翻译内容了，完全不知道是啥东西。\n还有一个就是很多东西压根就是副作用。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 0.3,
+      "text": "1.到“选择垃圾箱节点顶部”就卡住了，没法继续。教程也不能跳过，体验太差。我不需要教程我都知道怎么玩。\n2.没有简中。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 39.0,
+      "text": "I need Simplified Chinese"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 28.4,
+      "text": "汉化不完全，虽然不影响玩，但我还是要给差评"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 54.0,
+      "text": "玩到编程那里自动力竭了，你好歹做点教程啊，前面的还是一些我能理解的词，自己摸索一下也知道什么意思了，到了编程那里都一堆啥玩意啊？完全看不懂，你总不能指望我为了玩你这个游戏去学编程把，\n对了这b游戏汉化也不全"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 33.2,
+      "text": "The user experience is absolutely terrible\nEspecially in the early stages of game development, when you need to plan all upload and download connection links from Network, DL/UL Merger, and Processor, it's very easy to accidentally delete all similar connections across the entire game due to misoperation.\n\nThis issue is even more severe on mobile devices. I've tested it on iPhone, 13-inch iPad, and macOS (running iPad ver of the game).\n\nSeriously, all modern mobile devices support mouse input. Yet your game's mobile version completely ignores computer mouse controls, forcing touch-only interaction. You can't even use the scroll wheel to zoom in or out.\n\nOn Apple devices, the line-glow feature doesn't work at all. With the complex web of lines and the limitations of touch controls, you can't even locate the two ends of a line to connect — you're left guessing.\n\nNode group functionality fr"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 281.2,
+      "text": "Loved it before 3.0 — the new Portal design kills the late game\n\nI’ve put a lot of hours into Upload Labs and genuinely love the core loop, so this is meant as constructive feedback. I hope the devs see it.\n\nWhat made the game fun before: Each prestige let you pick your own route and steamroll the early game in your own way. The joy of this game is the inflation. You find a sudden breakthrough, a new combo or node that changes everything, and the numbers explode.\n\nWhat 3.0 changed:\n\nPortal runs are now just “speed for penalties.” Every universe modifier gives you a speed bonus in exchange for a debuff. None of them unlock anything new or open a breakthrough, so harder conditions feel like pure punishment rather than a challenge with a payoff.\nSpeed alone hits a hard wall. The rebirth bonus grows slowly while the Entropy requirement grows exponentially, so speed can never catch up. I got "
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 152.1,
+      "text": "When you drop a 2.0 update and ask people to start over, make sure not to delete their save so they can revert back.\n\nAnd NEVER delete their progress on grinding/premium currency. That makes resetting doubly not worth it.\n\nGood game, but dev treats updates like it's early acces even though it's not flagged as such."
+    }
+  ]
+}

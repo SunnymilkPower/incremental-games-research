@@ -1,0 +1,111 @@
+﻿appid,name,track,source,type,release_year,is_free,price_initial_cny,has_schinese,all_total,all_pct,steamdb_rating,sc_total,sc_pct,sc_vs_all_gap,is_early_access,has_ai_disclosure,profile_limited,dlc_count,url
+3862670,龟龟潜海记 Shelldiver,short_active,orig_repo,game,2025,False,15.0,True,18472,98.7,96.17,6591,98.0,-0.7,False,False,False,0,https://store.steampowered.com/app/3862670/
+2905170,Magic Archery,short_active,backfill_2024_short,game,2024,True,0.0,False,8824,98.3,95.15,,,,False,False,False,0,https://store.steampowered.com/app/2905170/
+3370870,Berry Bury Berry,short_active,orig_repo,game,2026,False,33.0,True,9975,98.0,94.96,,,,False,False,False,0,https://store.steampowered.com/app/3370870/
+1454400,Cookie Clicker,long_incremental,orig_repo,game,2021,False,22.0,True,97523,96.2,94.71,3931,95.0,-1.2,False,False,False,1,https://store.steampowered.com/app/1454400/
+3107330,Nodebuster,short_active,backfill_2024_short,game,2024,False,15.0,False,14319,97.2,94.59,,,,False,False,False,0,https://store.steampowered.com/app/3107330/
+3361470,Digseum,short_active,backfill_2024_short,game,2024,False,15.0,False,8292,97.5,94.37,,,,False,False,False,0,https://store.steampowered.com/app/3361470/
+2666510,Rusty's Retirement,desktop_idle,backfill_2024_desktop,game,2024,False,29.0,True,14497,96.4,93.81,3626,95.0,-1.4,False,False,False,1,https://store.steampowered.com/app/2666510/
+3372980,摩天法师塔 Tower Wizard,short_active,orig_repo,game,2025,False,15.0,True,9436,96.5,93.55,,,,False,False,False,0,https://store.steampowered.com/app/3372980/
+1147690,NGU IDLE,long_incremental,orig_repo,game,2019,True,0.0,False,13972,95.4,92.81,276,92.0,-3.4,False,False,False,0,https://store.steampowered.com/app/1147690/
+1468260,Leaf Blower Revolution - Idle Game,long_incremental,orig_repo,game,2020,True,0.0,False,29278,94.0,91.97,250,91.0,-3.0,False,False,False,7,https://store.steampowered.com/app/1468260/
+1473350,糯米团子历代记,long_incremental,orig_repo,game,2023,False,28.0,True,9965,94.4,91.62,829,90.0,-4.4,False,False,False,0,https://store.steampowered.com/app/1473350/
+1812820,Bitburner,long_incremental,backfill_classic_long,game,2021,True,0.0,False,8221,94.5,91.52,,,,False,False,True,0,https://store.steampowered.com/app/1812820/
+3416070,青蛙的空之绿洲,desktop_idle,backfill_2025_desktop,game,2025,False,15.0,True,4261,95.2,91.52,487,94.0,-1.2,False,False,False,1,https://store.steampowered.com/app/3416070/
+3946950,Click the Button,short_active,orig_repo,game,2026,False,15.0,True,6159,94.1,90.93,,,,False,False,False,2,https://store.steampowered.com/app/3946950/
+3769130,Keep on Mining!,short_active,backfill_2025_short,game,2025,False,22.0,True,8605,93.3,90.43,318,78.0,-15.3,False,False,False,1,https://store.steampowered.com/app/3769130/
+4304900, 考古致富:挖出个博物馆,short_active,orig_repo,game,2026,False,29.99,True,1094,95.7,90.14,,,,False,False,False,1,https://store.steampowered.com/app/4304900/
+1988550,To The Core,short_active,backfill_2023_short,game,2023,False,33.0,False,5234,92.1,88.89,,,,False,False,False,0,https://store.steampowered.com/app/1988550/
+5345040,Stick A Fork,short_active,orig_repo,game,2026,False,22.0,True,267,97.8,88.88,,,,False,True,False,2,https://store.steampowered.com/app/5345040/
+2471100,Unnamed Space Idle,long_incremental,backfill_2023_long,game,2023,True,0.0,True,4956,91.8,88.6,588,92.0,0.2,True,False,False,0,https://store.steampowered.com/app/2471100/
+3606890,Upload Labs,long_incremental,backfill_2025_long,game,2025,True,0.0,False,9400,91.2,88.55,201,90.0,-1.2,False,False,False,6,https://store.steampowered.com/app/3606890/
+1399720,Antimatter Dimensions,long_incremental,orig_repo,game,2022,True,0.0,False,5027,91.6,88.41,244,96.0,4.4,False,False,False,0,https://store.steampowered.com/app/1399720/
+363970,Clicker Heroes,long_incremental,orig_repo,game,2015,True,0.0,True,68033,89.3,87.96,6225,90.0,0.7,False,False,False,6,https://store.steampowered.com/app/363970/
+2619650,魔釜小女巫,short_active,backfill_2025_short,game,2025,False,58.0,True,1774,92.3,87.88,,,,False,False,False,1,https://store.steampowered.com/app/2619650/
+3121470,色度零 Chroma Zero,long_incremental,backfill_2025_long,game,2024,False,39.0,True,339,95.6,87.69,,,,False,False,False,1,https://store.steampowered.com/app/3121470/
+616110,SPACEPLAN,short_active,backfill_classic_short,game,2017,False,15.0,True,3546,90.9,87.43,433,93.0,2.1,False,False,False,1,https://store.steampowered.com/app/616110/
+3503440,咖啡星矿工 Astro Prospector,short_active,backfill_2025_short,game,2025,False,25.0,True,3381,90.5,87.0,672,77.0,-13.5,False,False,False,0,https://store.steampowered.com/app/3503440/
+4323290,Flippant,short_active,orig_repo,game,2026,False,15.0,False,227,95.6,86.7,,,,False,False,False,0,https://store.steampowered.com/app/4323290/
+2864890,Magic Research 2,long_incremental,backfill_2024_long,game,2024,False,26.0,False,629,92.8,86.69,,,,False,False,False,0,https://store.steampowered.com/app/2864890/
+1877960,Trimps,long_incremental,backfill_classic_long,game,2022,True,0.0,False,1619,90.2,85.89,,,,False,False,False,0,https://store.steampowered.com/app/1877960/
+346900,AdVenture Capitalist,long_incremental,orig_repo,game,2015,True,0.0,False,68118,86.7,85.45,650,78.0,-8.7,False,False,False,1,https://store.steampowered.com/app/346900/
+5048740,西西弗斯放置（Sisyphus Idle）,watchlist_low_sample,orig_repo,game,2026,False,15.0,True,59,100.0,85.42,,,,False,True,True,0,https://store.steampowered.com/app/5048740/
+3694480,A Game About Feeding A Black Hole,short_active,backfill_2025_short,game,2025,False,29.0,True,3920,88.5,85.35,259,78.0,-10.5,False,False,False,1,https://store.steampowered.com/app/3694480/
+610080,Realm Grinder,long_incremental,orig_repo,game,2017,True,0.0,False,8079,86.7,84.27,361,86.0,-0.7,False,False,False,0,https://store.steampowered.com/app/610080/
+2763740,Revolution Idle,long_incremental,orig_repo,game,2025,True,0.0,True,13847,86.3,84.23,485,67.0,-19.3,False,False,False,0,https://store.steampowered.com/app/2763740/
+1097410,Kittens Game,long_incremental,orig_repo,game,2026,False,33.0,True,103,95.1,83.99,,,,True,False,False,0,https://store.steampowered.com/app/1097410/
+3925760,Unfair Flips,short_active,backfill_2025_short,game,2025,False,11.0,False,2837,87.4,83.97,,,,False,False,False,0,https://store.steampowered.com/app/3925760/
+3936270,不管了先把游戏做完上线 / It's Fine,long_incremental,orig_repo,game,2026,False,29.0,True,713,89.2,83.78,,,,False,False,False,0,https://store.steampowered.com/app/3936270/
+3767740,Outhold,short_active,backfill_2025_short,game,2025,False,24.99,True,2155,87.0,83.29,,,,False,False,False,0,https://store.steampowered.com/app/3767740/
+1891700,Tap Ninja - Idle game,long_incremental,orig_repo,game,2022,True,0.0,True,11286,85.2,83.07,820,75.0,-10.2,False,False,False,4,https://store.steampowered.com/app/1891700/
+2311680,Magic Research,long_incremental,orig_repo,game,2023,False,22.0,False,430,89.3,82.97,,,,False,False,False,0,https://store.steampowered.com/app/2311680/
+4832970,What the Buck?!,short_active,orig_repo,game,2026,False,28.0,True,516,88.8,82.85,,,,False,False,False,2,https://store.steampowered.com/app/4832970/
+2399310,Lhama Clicker Prologue,excluded_misclassified,orig_repo,game,2023,True,0.0,False,133,91.7,82.18,,,,False,False,True,0,https://store.steampowered.com/app/2399310/
+4238740,The Board is Yours,watchlist_low_sample,orig_repo,game,2026,False,12.5,True,41,97.6,82.12,,,,False,True,True,0,https://store.steampowered.com/app/4238740/
+992070,Idle Wizard,long_incremental,orig_repo,game,2019,True,0.0,True,2023,85.7,82.06,,,,False,False,False,4,https://store.steampowered.com/app/992070/
+612020,Zombidle : REMONSTERED,long_incremental,orig_repo,game,2017,True,0.0,True,1989,85.4,81.82,,,,False,False,False,2,https://store.steampowered.com/app/612020/
+4992770,无限轮回：增量,long_incremental,orig_repo,game,2026,False,18.0,True,119,89.9,80.47,,,,True,True,False,2,https://store.steampowered.com/app/4992770/
+1482860,Idle Research,long_incremental,orig_repo,game,2022,True,0.0,False,2093,83.8,80.38,,,,True,False,False,0,https://store.steampowered.com/app/1482860/
+1593350,Increlution,long_incremental,orig_repo,game,2021,False,18.0,False,1282,84.3,80.34,,,,True,False,False,0,https://store.steampowered.com/app/1593350/
+1910680,Orb of Creation,long_incremental,orig_repo,game,2026,False,48.0,False,2361,83.6,80.33,,,,False,False,False,1,https://store.steampowered.com/app/1910680/
+4364930,Birb,excluded_misclassified,orig_repo,game,2026,False,19.99,True,691,85.1,80.19,,,,False,False,False,0,https://store.steampowered.com/app/4364930/
+3950770,More Sushi!,short_active,orig_repo,game,2025,False,15.0,False,209,87.6,80.05,,,,False,False,False,0,https://store.steampowered.com/app/3950770/
+4573090,米粒新世界,long_incremental,orig_repo,game,2026,False,22.0,True,443,85.6,79.88,,,,False,False,False,1,https://store.steampowered.com/app/4573090/
+1353300,闲置猎手,long_incremental,backfill_classic_long,game,2020,True,0.0,True,13556,80.7,78.96,445,60.0,-20.7,False,False,False,0,https://store.steampowered.com/app/1353300/
+4343400,挂机修仙,excluded_misclassified,orig_repo,game,2026,False,9.0,True,166,86.7,78.87,,,,False,True,True,0,https://store.steampowered.com/app/4343400/
+4078200,矮人吞山,long_incremental,orig_repo,game,2026,False,36.0,True,1468,82.4,78.82,,,,False,False,False,1,https://store.steampowered.com/app/4078200/
+4448490,Planet Harvester: Incremental Odyssey,short_active,orig_repo,game,2026,False,26.0,True,114,87.7,78.68,,,,False,False,False,0,https://store.steampowered.com/app/4448490/
+2460660,A Dark Room ®,watchlist_low_sample,backfill_classic_long,game,2023,False,29.0,False,68,89.7,78.61,,,,False,False,False,0,https://store.steampowered.com/app/2460660/
+4863540,Progress98,watchlist_low_sample,orig_repo,game,2026,False,18.0,False,40,92.5,78.6,,,,False,False,True,2,https://store.steampowered.com/app/4863540/
+4901860,The Big Suck,watchlist_low_sample,orig_repo,game,2026,False,22.0,True,54,90.7,78.55,,,,False,True,False,1,https://store.steampowered.com/app/4901860/
+4353350,Meeple Incremental,short_active,orig_repo,game,2026,False,26.0,True,122,86.9,78.22,,,,False,False,False,1,https://store.steampowered.com/app/4353350/
+4009730,Feed the Reactor,long_incremental,orig_repo,game,2026,False,29.0,False,705,82.7,78.16,,,,False,False,False,0,https://store.steampowered.com/app/4009730/
+1546320,Your Chronicle,long_incremental,backfill_classic_long,game,2021,True,0.0,True,3186,80.4,77.68,332,67.0,-13.4,False,False,False,1,https://store.steampowered.com/app/1546320/
+5062970,增量弹珠天堂,watchlist_low_sample,orig_repo,game,2026,False,19.0,True,21,95.2,77.4,,,,False,True,True,0,https://store.steampowered.com/app/5062970/
+3593780,Lumberjacked,short_active,backfill_2025_short,game,2025,False,22.0,False,680,81.8,77.31,,,,False,False,False,1,https://store.steampowered.com/app/3593780/
+2843640,奇果工坊 (Idle Colony),long_incremental,backfill_2024_short,game,2024,False,26.0,True,577,82.0,77.26,,,,False,False,False,1,https://store.steampowered.com/app/2843640/
+5340870,Underbloom,short_active,orig_repo,game,2026,False,15.0,True,157,84.7,77.15,,,,False,True,False,1,https://store.steampowered.com/app/5340870/
+4286550,Keep on Mining! - Worlds,short_active,orig_repo,game,2026,False,29.0,True,2164,80.1,77.1,,,,False,False,False,0,https://store.steampowered.com/app/4286550/
+1827980,Idle Spiral,below80_archive,orig_repo,game,2022,True,0.0,True,2104,79.6,76.61,,,,False,False,False,13,https://store.steampowered.com/app/1827980/
+4456110,天体回收公司,short_active,orig_repo,game,2026,False,24.0,True,133,84.2,76.38,,,,False,False,False,1,https://store.steampowered.com/app/4456110/
+4320620,Delegatory,watchlist_low_sample,orig_repo,game,2026,False,26.0,False,11,100.0,76.34,,,,False,False,True,0,https://store.steampowered.com/app/4320620/
+4558350,Roll with Splonk,watchlist_low_sample,orig_repo,game,2026,False,19.0,True,11,100.0,76.34,,,,False,False,False,1,https://store.steampowered.com/app/4558350/
+2302990,Vacuum Warrior - Idle Game,below80_archive,orig_repo,game,2023,True,0.0,False,1038,79.7,76.01,,,,True,False,False,3,https://store.steampowered.com/app/2302990/
+2238180,Idle Dice 2,long_incremental,orig_repo,game,2023,True,0.0,False,358,81.0,75.73,,,,False,False,True,0,https://store.steampowered.com/app/2238180/
+4224500,Pupple Pop,short_active,orig_repo,game,2026,False,22.0,True,128,82.8,75.21,,,,False,False,False,0,https://store.steampowered.com/app/4224500/
+4415120,万物皆可嗦,short_active,orig_repo,game,2026,False,20.0,True,167,82.0,75.18,,,,False,False,False,0,https://store.steampowered.com/app/4415120/
+1371630,Incremental Adventures,below80_archive,orig_repo,game,2020,True,0.0,False,888,78.0,74.41,,,,False,False,False,3,https://store.steampowered.com/app/1371630/
+1369470,Pincremental,below80_archive,orig_repo,game,2020,True,0.0,False,745,76.9,73.24,,,,False,False,True,0,https://store.steampowered.com/app/1369470/
+4553780,晶灵觉醒,watchlist_low_sample,orig_repo,game,2026,False,19.0,True,13,92.3,73.19,,,,False,False,True,0,https://store.steampowered.com/app/4553780/
+4994890,成为黑洞,watchlist_low_sample,orig_repo,game,2026,False,19.0,True,72,81.9,73.16,,,,False,False,False,2,https://store.steampowered.com/app/4994890/
+4428630,My Fire Is Bigger Than Yours,below80_archive,orig_repo,game,2026,False,22.0,True,289,77.9,72.8,,,,False,False,False,0,https://store.steampowered.com/app/4428630/
+4794170,Swarmslam,below80_archive,orig_repo,game,2026,False,22.0,True,90,78.9,71.46,,,,False,False,False,3,https://store.steampowered.com/app/4794170/
+3552310,Synergism,below80_archive,orig_repo,game,2026,True,0.0,False,386,75.1,70.95,,,,False,False,False,0,https://store.steampowered.com/app/3552310/
+1690710,增量史诗英雄2 - Incremental Epic Hero 2,below80_archive,backfill_classic_long,game,2025,True,0.0,True,2101,73.0,70.71,,,,False,True,False,4,https://store.steampowered.com/app/1690710/
+4559050,Idle Xanxia,below80_archive,orig_repo,game,2026,False,18.0,True,92,77.2,70.23,,,,True,True,False,2,https://store.steampowered.com/app/4559050/
+4319660,Moon Garden,below80_archive,orig_repo,game,2026,False,29.0,True,79,77.2,69.94,,,,False,False,False,0,https://store.steampowered.com/app/4319660/
+764030,Realm Revolutions,below80_archive,orig_repo,game,2018,True,0.0,False,431,73.3,69.57,,,,False,False,False,0,https://store.steampowered.com/app/764030/
+4429440,Void Core,below80_archive,orig_repo,game,2026,False,15.0,True,34,79.4,69.33,,,,False,True,True,0,https://store.steampowered.com/app/4429440/
+5007580,Path of the Incremental Cultivator,below80_archive,orig_repo,game,2026,True,0.0,True,128,75.0,69.21,,,,True,True,True,1,https://store.steampowered.com/app/5007580/
+5097630,Swarm Idle,below80_archive,orig_repo,game,2026,False,22.0,True,51,76.5,68.41,,,,True,True,False,0,https://store.steampowered.com/app/5097630/
+5213660,Gundrobe: an Incremental Gun Builder,watchlist_low_sample,orig_repo,game,2026,False,18.0,True,12,83.3,67.93,,,,False,False,False,0,https://store.steampowered.com/app/5213660/
+5219900,桌面奇点,below80_archive,orig_repo,game,2026,False,26.0,True,83,73.5,67.3,,,,False,False,False,0,https://store.steampowered.com/app/5219900/
+1690730,Incremental Cubes,below80_archive,orig_repo,game,2021,True,0.0,False,1101,69.6,67.2,,,,False,False,False,0,https://store.steampowered.com/app/1690730/
+3479050,舌尖游歌,below80_archive,orig_repo,game,2025,False,18.0,True,101,72.3,66.74,,,,False,False,False,0,https://store.steampowered.com/app/3479050/
+4355950,Clicker Kids,below80_archive,orig_repo,game,2026,True,0.0,True,98,71.4,66.06,,,,False,True,True,0,https://store.steampowered.com/app/4355950/
+393530,Insanity Clicker,below80_archive,orig_repo,game,2016,True,0.0,True,3383,67.3,65.84,216,64.0,-3.3,False,False,False,1,https://store.steampowered.com/app/393530/
+2355250,Idle Biceps,below80_archive,orig_repo,game,2023,False,18.0,True,128,70.3,65.61,,,,False,False,False,0,https://store.steampowered.com/app/2355250/
+4530340,点击物理 Physics Clicker,below80_archive,orig_repo,game,2026,False,15.0,True,17,76.5,65.38,,,,False,False,True,0,https://store.steampowered.com/app/4530340/
+4522510,Kill the Lich Idle,below80_archive,orig_repo,game,2026,True,0.0,False,119,68.1,63.79,,,,False,False,True,0,https://store.steampowered.com/app/4522510/
+4632540,Fellwood,below80_archive,orig_repo,game,2026,False,29.0,True,114,67.5,63.34,,,,False,False,False,1,https://store.steampowered.com/app/4632540/
+1516490,CompactO - Idle Game,below80_archive,orig_repo,game,2021,False,15.0,False,81,67.9,63.15,,,,False,False,False,0,https://store.steampowered.com/app/1516490/
+4970630,Beellionaire Incremental: Bee Simulator,below80_archive,orig_repo,game,2026,False,28.0,True,68,67.6,62.71,,,,False,True,False,0,https://store.steampowered.com/app/4970630/
+4616840,Desk Space: Idle Spacefleet clicker,below80_archive,orig_repo,game,2026,False,22.0,True,142,66.2,62.56,,,,False,False,False,0,https://store.steampowered.com/app/4616840/
+3360230,Dookie Clicker,below80_archive,orig_repo,game,2025,True,0.0,False,33,63.6,58.92,,,,False,False,True,0,https://store.steampowered.com/app/3360230/
+3187730,Clicker Clicker Clicker,below80_archive,orig_repo,game,2024,False,15.0,True,130,61.5,58.88,,,,False,False,False,1,https://store.steampowered.com/app/3187730/
+4348570,Idle Dyson Swarm,below80_archive,orig_repo,game,2026,True,0.0,False,108,60.2,57.7,,,,False,False,True,0,https://store.steampowered.com/app/4348570/
+4529260,无尽地下城：放置冒险,below80_archive,orig_repo,game,2026,False,22.0,True,23,60.9,56.69,,,,False,False,True,0,https://store.steampowered.com/app/4529260/
+4210010,增量无限,below80_archive,orig_repo,game,2026,False,22.0,True,180,57.8,56.15,,,,False,False,False,1,https://store.steampowered.com/app/4210010/
+4386090,How To Destroy A City,below80_archive,orig_repo,game,2026,False,22.0,True,111,57.7,55.81,,,,False,True,False,0,https://store.steampowered.com/app/4386090/
+2402710,DPS IDLE 2,below80_archive,orig_repo,game,2026,True,0.0,True,656,55.2,54.45,,,,False,False,False,4,https://store.steampowered.com/app/2402710/
+3993510,Project Chromata,below80_archive,orig_repo,game,2025,True,0.0,True,96,54.2,53.12,,,,False,False,True,1,https://store.steampowered.com/app/3993510/

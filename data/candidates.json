@@ -1,0 +1,775 @@
+{
+  "count": 110,
+  "candidates": [
+    {
+      "appid": "1454400",
+      "orig_name": "Cookie Clicker",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 95.0
+    },
+    {
+      "appid": "346900",
+      "orig_name": "AdVenture Capitalist",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 79.0
+    },
+    {
+      "appid": "610080",
+      "orig_name": "Realm Grinder",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 86.0
+    },
+    {
+      "appid": "1147690",
+      "orig_name": "NGU IDLE",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 92.0
+    },
+    {
+      "appid": "1399720",
+      "orig_name": "Antimatter Dimensions",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 96.0
+    },
+    {
+      "appid": "5345040",
+      "orig_name": "Stick A Fork",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 98.0
+    },
+    {
+      "appid": "4009730",
+      "orig_name": "Feed the Reactor",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 82.0
+    },
+    {
+      "appid": "363970",
+      "orig_name": "Clicker Heroes",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 90.0
+    },
+    {
+      "appid": "1827980",
+      "orig_name": "Idle Spiral",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 79.0
+    },
+    {
+      "appid": "992070",
+      "orig_name": "Idle Wizard",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 86.0
+    },
+    {
+      "appid": "612020",
+      "orig_name": "Zombidle : REMONSTERED",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 85.0
+    },
+    {
+      "appid": "1690730",
+      "orig_name": "Incremental Cubes",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 68.0
+    },
+    {
+      "appid": "3370870",
+      "orig_name": "Berry Bury Berry",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 98.0
+    },
+    {
+      "appid": "3372980",
+      "orig_name": "摩天法师塔 Tower Wizard",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 96.0
+    },
+    {
+      "appid": "3862670",
+      "orig_name": "龟龟潜海记 Shelldiver",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 98.0
+    },
+    {
+      "appid": "1910680",
+      "orig_name": "Orb of Creation",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 84.0
+    },
+    {
+      "appid": "4304900",
+      "orig_name": "考古致富:挖出个博物馆",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 96.0
+    },
+    {
+      "appid": "1482860",
+      "orig_name": "Idle Research",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 83.0
+    },
+    {
+      "appid": "4078200",
+      "orig_name": "矮人吞山",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 82.0
+    },
+    {
+      "appid": "1593350",
+      "orig_name": "Increlution",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 84.0
+    },
+    {
+      "appid": "1473350",
+      "orig_name": "糯米团子历代记",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 90.0
+    },
+    {
+      "appid": "1371630",
+      "orig_name": "Incremental Adventures",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 77.0
+    },
+    {
+      "appid": "1891700",
+      "orig_name": "Tap Ninja - Idle game",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 75.0
+    },
+    {
+      "appid": "3936270",
+      "orig_name": "不管了先把游戏做完上线 / It's Fine",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 89.0
+    },
+    {
+      "appid": "4364930",
+      "orig_name": "Birb",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 86.0
+    },
+    {
+      "appid": "4832970",
+      "orig_name": "What the Buck?!",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 89.0
+    },
+    {
+      "appid": "2763740",
+      "orig_name": "Revolution Idle",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 67.0
+    },
+    {
+      "appid": "4428630",
+      "orig_name": "My Fire Is Bigger Than Yours",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 79.0
+    },
+    {
+      "appid": "1468260",
+      "orig_name": "Leaf Blower Revolution - Idle Game",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 91.0
+    },
+    {
+      "appid": "3950770",
+      "orig_name": "More Sushi!",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 87.0
+    },
+    {
+      "appid": "4210010",
+      "orig_name": "增量无限",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 59.0
+    },
+    {
+      "appid": "4415120",
+      "orig_name": "万物皆可嗦",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 82.0
+    },
+    {
+      "appid": "4343400",
+      "orig_name": "挂机修仙",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 88.0
+    },
+    {
+      "appid": "3187730",
+      "orig_name": "Clicker Clicker Clicker",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 60.0
+    },
+    {
+      "appid": "4448490",
+      "orig_name": "Planet Harvester: Incremental Odyssey",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 88.0
+    },
+    {
+      "appid": "4522510",
+      "orig_name": "Kill the Lich Idle",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 69.0
+    },
+    {
+      "appid": "4632540",
+      "orig_name": "Fellwood",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 66.0
+    },
+    {
+      "appid": "4386090",
+      "orig_name": "How To Destroy A City",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 57.0
+    },
+    {
+      "appid": "1097410",
+      "orig_name": "Kittens Game",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 96.0
+    },
+    {
+      "appid": "4794170",
+      "orig_name": "Swarmslam",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 80.0
+    },
+    {
+      "appid": "1516490",
+      "orig_name": "CompactO - Idle Game",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 70.0
+    },
+    {
+      "appid": "4319660",
+      "orig_name": "Moon Garden",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 78.0
+    },
+    {
+      "appid": "4994890",
+      "orig_name": "成为黑洞",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 81.0
+    },
+    {
+      "appid": "4901860",
+      "orig_name": "The Big Suck",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 88.0
+    },
+    {
+      "appid": "4456110",
+      "orig_name": "天体回收公司",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 91.0
+    },
+    {
+      "appid": "4429440",
+      "orig_name": "Void Core",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 78.0
+    },
+    {
+      "appid": "4286550",
+      "orig_name": "Keep on Mining! - Worlds",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 80.0
+    },
+    {
+      "appid": "2302990",
+      "orig_name": "Vacuum Warrior - Idle Game",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 78.0
+    },
+    {
+      "appid": "1369470",
+      "orig_name": "Pincremental",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 75.0
+    },
+    {
+      "appid": "2402710",
+      "orig_name": "DPS IDLE 2",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 55.0
+    },
+    {
+      "appid": "4573090",
+      "orig_name": "米粒新世界",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 85.0
+    },
+    {
+      "appid": "764030",
+      "orig_name": "Realm Revolutions",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 73.0
+    },
+    {
+      "appid": "3552310",
+      "orig_name": "Synergism",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 76.0
+    },
+    {
+      "appid": "2238180",
+      "orig_name": "Idle Dice 2",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 81.0
+    },
+    {
+      "appid": "5340870",
+      "orig_name": "Underbloom",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 84.0
+    },
+    {
+      "appid": "4616840",
+      "orig_name": "Desk Space: Idle Spacefleet clicker",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 68.0
+    },
+    {
+      "appid": "4224500",
+      "orig_name": "Pupple Pop",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 85.0
+    },
+    {
+      "appid": "4353350",
+      "orig_name": "Meeple Incremental",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 88.0
+    },
+    {
+      "appid": "2355250",
+      "orig_name": "Idle Biceps",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 69.0
+    },
+    {
+      "appid": "2399310",
+      "orig_name": "Lhama Clicker Prologue",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 91.0
+    },
+    {
+      "appid": "4348570",
+      "orig_name": "Idle Dyson Swarm",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 60.0
+    },
+    {
+      "appid": "3479050",
+      "orig_name": "舌尖游歌",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 73.0
+    },
+    {
+      "appid": "4992770",
+      "orig_name": "无限轮回：增量",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 90.0
+    },
+    {
+      "appid": "4559050",
+      "orig_name": "Idle Xanxia",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 79.0
+    },
+    {
+      "appid": "5048740",
+      "orig_name": "西西弗斯放置（Sisyphus Idle）",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 100.0
+    },
+    {
+      "appid": "5097630",
+      "orig_name": "Swarm Idle",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 74.0
+    },
+    {
+      "appid": "4238740",
+      "orig_name": "The Board is Yours",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 97.0
+    },
+    {
+      "appid": "4863540",
+      "orig_name": "Progress98",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 92.0
+    },
+    {
+      "appid": "3360230",
+      "orig_name": "Dookie Clicker",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 63.0
+    },
+    {
+      "appid": "3946950",
+      "orig_name": "Click the Button",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 94.0
+    },
+    {
+      "appid": "2311680",
+      "orig_name": "Magic Research",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 90.0
+    },
+    {
+      "appid": "3993510",
+      "orig_name": "Project Chromata",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 57.0
+    },
+    {
+      "appid": "5219900",
+      "orig_name": "桌面奇点",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 76.0
+    },
+    {
+      "appid": "4323290",
+      "orig_name": "Flippant",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 96.0
+    },
+    {
+      "appid": "5007580",
+      "orig_name": "Path of the Incremental Cultivator",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 75.0
+    },
+    {
+      "appid": "4970630",
+      "orig_name": "Beellionaire Incremental: Bee Simulator",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 70.0
+    },
+    {
+      "appid": "393530",
+      "orig_name": "Insanity Clicker",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 64.0
+    },
+    {
+      "appid": "4355950",
+      "orig_name": "Clicker Kids",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 68.0
+    },
+    {
+      "appid": "4529260",
+      "orig_name": "无尽地下城：放置冒险",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 59.0
+    },
+    {
+      "appid": "4553780",
+      "orig_name": "晶灵觉醒",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 92.0
+    },
+    {
+      "appid": "4320620",
+      "orig_name": "Delegatory",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 100.0
+    },
+    {
+      "appid": "5062970",
+      "orig_name": "增量弹珠天堂",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 95.0
+    },
+    {
+      "appid": "5213660",
+      "orig_name": "Gundrobe: an Incremental Gun Builder",
+      "source": "orig_repo",
+      "orig_tier": "80-90",
+      "orig_score": 83.0
+    },
+    {
+      "appid": "4558350",
+      "orig_name": "Roll with Splonk",
+      "source": "orig_repo",
+      "orig_tier": "90-100",
+      "orig_score": 100.0
+    },
+    {
+      "appid": "4530340",
+      "orig_name": "点击物理 Physics Clicker",
+      "source": "orig_repo",
+      "orig_tier": "below80",
+      "orig_score": 76.0
+    },
+    {
+      "appid": "3107330",
+      "orig_name": "Nodebuster",
+      "source": "backfill_2024_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3361470",
+      "orig_name": "Digseum",
+      "source": "backfill_2024_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1988550",
+      "orig_name": "To The Core",
+      "source": "backfill_2023_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3769130",
+      "orig_name": "Keep on Mining!",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3694480",
+      "orig_name": "A Game About Feeding A Black Hole",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2864890",
+      "orig_name": "Magic Research 2",
+      "source": "backfill_2024_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2471100",
+      "orig_name": "Unnamed Space Idle",
+      "source": "backfill_2023_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1546320",
+      "orig_name": "Your Chronicle",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1353300",
+      "orig_name": "Idle Slayer",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1877960",
+      "orig_name": "Trimps",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2619650",
+      "orig_name": "Cauldron",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2905170",
+      "orig_name": "Magic Archery",
+      "source": "backfill_2024_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2666510",
+      "orig_name": "Rusty's Retirement",
+      "source": "backfill_2024_desktop",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3416070",
+      "orig_name": "Ropuka's Idle Island",
+      "source": "backfill_2025_desktop",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "616110",
+      "orig_name": "SPACEPLAN",
+      "source": "backfill_classic_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3121470",
+      "orig_name": "Chroma Zero",
+      "source": "backfill_2025_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3606890",
+      "orig_name": "Upload Labs",
+      "source": "backfill_2025_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1690710",
+      "orig_name": "Incremental Epic Hero 2",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2843640",
+      "orig_name": "Idle Colony",
+      "source": "backfill_2024_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3767740",
+      "orig_name": "Outhold",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1812820",
+      "orig_name": "Bitburner",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3925760",
+      "orig_name": "Unfair Flips",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2460660",
+      "orig_name": "A Dark Room",
+      "source": "backfill_classic_long",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3503440",
+      "orig_name": "Astro Prospector",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3593780",
+      "orig_name": "Lumberjacked",
+      "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    }
+  ]
+}

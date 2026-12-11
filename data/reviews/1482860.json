@@ -1,0 +1,120 @@
+{
+  "appid": "1482860",
+  "name": "Idle Research",
+  "fetched_at": "2026-12-11",
+  "pos_count": 10,
+  "neg_count": 8,
+  "sample_median_hours": 55.6,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 98.8,
+      "text": "爽点来的恰到好处，不会很快，但该来就会来，系统随着进度一直在开，不会感到无聊。\n中文请快点安排，虽然能玩懂但是还是希望有中文。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 10.2,
+      "text": "被无中文劝退，等中文出来开始肝"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 177.3,
+      "text": "增量/放置游戏老玩家表示，机制还行，不算特别复杂，数值也调得恰到好处，等下一波更新。\n\n生肉不算太难啃，不过按这个作者的尿性，中文（或者说是多语言支持）的话这辈子都不会出了。理论上U3D又不是不能支持多语言，而是因为这个作者的技术力还不够。\n\n利申：反物质维度（Antimatter Dimensions）和指数增量（Exponential Idle）全通关+汉化组成员"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 78.8,
+      "text": "非常可玩的遊戲，雖然裡面沒有簡中和繁中，算是玩懂了。 馬上就弄到試管階段了，前期的話很艱難，逐漸到後面一步一步就很容易了，我也不是什麼大神，之前看我們種花家沒評論想說的，可被一個搶了，思考過後，總體評價是特別好，希望能出簡中和繁中"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 5.1,
+      "text": "建议来个中文好吧，刚玩，感觉还不错，好感度逐渐上升"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 20.9,
+      "text": "系统少了点，不过自动化比较爽。\n在steamDB上查到这款游戏很久没有更新了，如果比较闲可以尝试"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 112.6,
+      "text": "感谢免费游玩的游戏！\n挂机游戏，游戏机制简单明了。\n不支持中文，也基本看的明白。\n游戏有内购，但是也不影响游玩。\n同发行商还有另外两个挂机游戏，\n第一个是免费的CryptoClickers: Crypto Idle Game，同样不支持中文，并且个人资料功能受限。\n第二个是定价15元的CompactO，同样不支持中文。（你出个中文我就入)\n——24.09.14"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 78.8,
+      "text": "不是，快捷键怎么用不了呢？冰瓶子那里鼠标点到手麻"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 0.2,
+      "text": "I played Alpha and Beta. This game is a home run. Progression is smooth and satisfying. And variety! Once you pass Flasks, there is a whole other game waiting for you. And Cylinders will come in the future.\n\nThe dev is super open-minded and totally dedicated to make this game better and better.\n\nAnd it's free! There are microtransactions but I went through Flasks smoothly, F2P.\n\nNumber go up brain feel good"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 0.5,
+      "text": "number go up brain feel good"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 32.5,
+      "text": "我很想请开发者告诉我怎么才能上1e20000000（1区黑冰最后一个解锁，也是最后一个成就）我把所有能升的数值，等级，资源全都改到超出上限了，燃料和火也是，最后也只有e16000000左右。很好奇自己有没有挂过自己的游戏。\n————————\n20240701作者把这个成就移除了，笑了。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 0.3,
+      "text": "一款放置类游戏，玩法比较单一，就是套娃式的制作药水，低级合成高级\n需要合理安排生产分配，尽量做到每个低等级的药水生产率=消耗率 ，然后花费能力提升科技、提升相关的速度等倍率"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1.0,
+      "text": "感觉和NGU IDLE的本质差不多，也可能是我还没体验到。但是如果有中文的话，竞争力还是可观的。\nNEED CHINESE!"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 14.0,
+      "text": "I noticed whenever I play this game, my steam client will send out a lot of data. Yesterday, it sent out more than 5 GB of data after playing for several hours. This is clearly not normal.\n\nThis is not a PvP game, so anti-cheat is clearly unnecessary. Moreover even a game with anti-cheat wouldn't send out that much of data. So why do this game need to send out that much of data? This is a serious question.\n\nI don't feel safe playing this game."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 182.8,
+      "text": "Apparently this game does not have autosave so I lost all 180 hours of progress when our power went out. I Feel like that is a requirement for an idle game that that you leave on for hours on end."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 539.5,
+      "text": "NOT FOR COMPLETIONISTS\n\notherwise a very fun and simple \"number go up\" game, the last achievement (unlock black ice) is near **impossible** to get. with the max freeze gain capped at where it is, it has taken me well over a year and im still several thousand exponential places behind what i need to get the achievement. \n\nif you aren't bothered by being stuck at 99% achievements, go ahead and play! if not, well, don't bother"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 92.3,
+      "text": "TLDR - Dear Devs, When I launch this game it is not because I want to play Solitaire.\n\nIt's been well over a year now that we have waited for a proper update and the ability to unlock the final achievement. The game moves way too quickly through tiers, upgrades and prestiges (for a major chunk of the game you will be prestiging every 5 SECONDS) but the final content of the game has been artificially inflated in difficulty to reach to prevent us from completing it. Instead of admitting the game has a definite end and allowing those of us with 99% progress to move on satisfied, the dev has made the decision to gate the final objective behind an unwieldy grind that may or may not include daily Solitaire rounds for a minor bonus. In the long run you may end up playing the Solitaire mini-game significantly more than engaging with the main game mechanics. Why? Why why why...."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 166.9,
+      "text": "The game overall is not a bad concept for an idle game, progression is mostly smooth and mostly makes sense but unfortunately the game has been abandoned and the dev is working on idle research 2 instead of releasing the remaining 1/3rd of this game. It is possible to 100% the game now since the achievement for black flasks was removed but the game feels unsatisfying since it will likely never be complete."
+    }
+  ]
+}

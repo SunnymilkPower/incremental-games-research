@@ -1,60 +1,38 @@
-# 增量游戏社区资料库
+# 增量游戏社区资料库与小黑盒推荐工作流（v3.0 重构版）
 
-面向「以数值增长为核心快感」的增量游戏（incremental / idle），按 Steam 好评率分档整理玩家社区与媒体的公开评价资料，供撰写介绍文章时查证使用。
+面向 Steam 增量游戏（Incremental / Idle）的自动化资料库与小黑盒文章生产体系。v3.0 完成全量数据重构：改用 Steam 官方 JSON 双口径抓取（全语言 + 简中）、10 好评 + 8 差评分层采样、SteamDB Rating 贝叶斯排序、补齐 2024–2025 缺失头部作品，并建立独立撰稿 + 毒舌审校六红线闭环。
 
-- 收录范围：主要玩法判定为「数值增量」且 Steam 好评率 ≥80% 的 51 款（90–100% 26 款、80–90% 25 款），另有低于 80% 的 36 款单独归档
-- 每款游戏三份资料：商店与基础数据（`meta.md`）、Steam 玩家评论归纳（`reviews.md`）、站外社区与媒体（`community.md`）
-- 所有结论都附出处链接；检索不到就写「未检索到」，不做推测
+## 核心入口
 
-## 文档（供模型分析）
+- **分赛道榜单与四篇小黑盒专题规划**：`data/tracks_summary.md`（按长线多层转生 / 短篇主动爽游 / 桌面常驻伴侣 / 冷门观察池 清晰分轨）
+- **硬门禁质检报告**：`data/validation_report.md`（110 款候选池：0 重复、0 错配、0 评论样本告警）
+- **单一真源与总表**：`data/master.json`、`data/catalog_all.csv`、`data/steam_games.md`
+- **金山文档同步就绪 TSV**：`data/kdocs_incremental_v3.tsv`（配合 `docs/09-金山文档表格重构方案.md` 使用）
+- **标准化“玩法优先”原始资料包**：`briefs/<appid>.md`（73 份，含清洗后商店简介 + 分层带时长好评/差评原文）
 
-- `docs/01-项目背景与决策记录.md`：项目怎么从一张表变成现在的样子，含被推翻过的判断
-- `docs/02-分类标准.md`：挂机放置 / 增量 / 桌面伴侣的判定，含常见误判
-- `docs/03-文章写作规则.md`：事实边界、内容取舍、语言规范、卡片格式，附录为完整编辑提示词
-- `docs/04-生产流程.md`：从筛选到发布的每一步与质量闸门
-- `docs/05-经验与失败案例.md`：AI 味、模板开头、分类误判、表格与发布事故的复盘
+## 工作流文档（docs/）
 
-## 游戏名称与 Steam 链接
+- `docs/01-项目背景与决策记录.md`：历史演进与被推翻过的判断
+- `docs/02-分类标准.md`：挂机放置 / 增量 / 桌面伴侣判定标准
+- `docs/03-文章写作规则.md`、`docs/04-生产流程.md`、`docs/05-经验与失败案例.md`：早期版本规范与踩坑复盘
+- **`docs/06-定调卡模板-v3.md`**：S（280–400）/ A（180–280）/ B（100–170）三档定调卡
+- **`docs/07-小黑盒撰稿提示词-v3.md`**：小黑盒口吻 + 白描克制 + 作者亲改三档标杆范文
+- **`docs/08-毒舌审校提示词-v3.md`**：独立上下文六条硬红线质检
+- **`docs/09-金山文档表格重构方案.md`**：公开主表 16 列方案与安全写回流程
 
-每款游戏的 Steam 名称、AppID 与商店链接一一对应，另存一份便于检索：
+## 一键刷新流水线（tools/v2/）
 
-- `data/steam_games.md`：按好评率排序的清单（人读）
-- `data/steam_games.csv`：同样内容的表格（Excel 可直接打开）
-- `data/steam_games.json`：字段 appid / name / url / score / tier / now / free
-
-各游戏的 `games/<appid>/meta.md` 表头也带名称与链接，目录名即 AppID。
-
-## 目录结构
-
-```
-games/<appid>/
-  meta.md        基础数据、商店简介要点、标签
-  reviews.md     Steam 评论里的好评点、差评点、典型原话
-  community.md   Steam 社区讨论 / Reddit / 小黑盒 / 贴吧 / B站 / Wiki / 媒体
-data/
-  games.json     全部 87 款的索引（名称、AppID、好评率、分档、现价、免费标记）
-  sel51.json     入选的 51 款
-tools/           采集与索引脚本
+```bash
+python tools/v2/build_candidates.py
+python tools/v2/fetch_steam_master.py
+python tools/v2/fetch_reviews_stratified.py
+python tools/v2/validate_master.py
+python tools/v2/build_tracks_and_briefs.py
 ```
 
-## 数据口径
+## 本次 v3.0 重构修复的关键历史缺陷
 
-- 好评率、价格取自 Steam 商店页（国区），评论取自 Steam 社区评测页（简体中文优先，不足时补英文）
-- 「好评点/差评点」是对评论原文的归纳，括号内标注出现频度；「典型原话」为原文摘录，未改写
-- 站外资料只记录检索结果中真实存在的内容，标题与链接保留原样
-- 更新日期写在每份 `meta.md` 末尾
-
-## 使用限制
-
-- 评论与帖子版权归原作者，本库仅作研究引用，摘录均为短句
-- 社区评价带有主观性，同一问题在不同社区可能结论相反，资料库保留分歧而不合并
-
-## 分档说明
-
-| 档位 | 款数 | 说明 |
-|---|---|---|
-| 90–100% | 26 | 好评率 90% 及以上 |
-| 80–90% | 25 | 好评率 80–89% |
-| 80% 以下 | 36 | 仅归档，不进入文章 |
-
-「增量」的判定标准见 `data/classification.md`：核心快感来自数字持续、成倍增长（转生、重置、叠倍率、量级跳跃），有转生系统但玩家主要在打怪/建造/经营的不算。
+1. **去重与拦截试玩版**：修复旧表将 `Progress98 Demo (5268750)` 与 `CompactO Demo (1678180)` 错录成重复行的问题，拦截序章 `Lhama Clicker Prologue (2399310)`。
+2. **修复简中/全语言口径混排**：改用 `appreviewhistogram` 官方全语言精确数据排序，救回被简中口径误杀的 `AdVenture Capitalist (86.7%)`、`Revolution Idle (86.3%)`、`Tap Ninja (85.2%)`，并对简中低于全语言 ≥10% 的 7 款游戏自动打标 `⚠️`。
+3. **补齐 2024–2025 缺失头部作品**：新增 25 款（含 `Nodebuster`、`Digseum`、`Magic Research 2`、`Unnamed Space Idle`、`Keep on Mining!` 初代、`A Game About Feeding A Black Hole`、`Magic Archery`、`Rusty's Retirement`、`Ropuka's Idle Island` 等）。
+4. **修复评论抓取截断 Bug**：用 `HTMLParser` 剥离嵌套 Steam 徽章，根治旧库 `Kittens Game` / `Antimatter Dimensions` 等 8 款 0 评论或占位符污染问题。
