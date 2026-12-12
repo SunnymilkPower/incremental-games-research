@@ -29,14 +29,23 @@ python tools/iwf.py status                 # 看板：master/成稿/评论/主�
 python tools/iwf.py doctor                 # 硬门禁：0 HARD 才可继续；WARN 只提示
 python tools/iwf.py ingest --dry-run       # 先预演待合并的 extra master（含评论样本核对）
 python tools/iwf.py ingest --plan <appid→赛道>.json   # 正式并入（写 master/tracks/reviews/merge_log）
-python tools/iwf.py fetch --part all       # 联网刷新 Steam 元数据 + 分层评论
+python tools/iwf.py fetch --part all       # 联网刷新 Steam 元数据 + 分层评论（走 tools/v3，需配置代理）
+python tools/iwf.py fetch --part annotate  # 只补 release 口径字段（released/early_access/coming_soon）
 python tools/iwf.py build                  # 重建 main_table_v3 / tracks_summary / briefs
 python tools/iwf.py lint "F:/增量游戏文章/v3-成稿"   # 批量跑 v3_lint 并汇总条目 PASS/FAIL
 python tools/iwf.py draft <v3文章.md>      # 编译本地预览与只存草稿脚本
 python tools/iwf.py sync-kdocs [--apply]   # 金山文档同步（默认 dry-run）
 ```
 
+### fetch 底层（2026-12 起改为 v3.3 三件套）
+
+- `tools/v3/steam_master.py`：appdetails 官方 JSON + appreviewhistogram 精确计数 + 商店页 HTML（年龄门禁 Cookie），补 SteamDB Rating / Wilson 下界 / 简中双口径 / AI 披露 / 抢先体验 / 个人资料受限 / 标签。
+- `tools/v3/reviews_stratified.py`：HTMLParser 剥离嵌套徽章，10 好评 + 8 差评，简中优先英文回退，样本时长中位数，断点续跑。
+- 端口/并发在 `tools/iwf.config.json` 的 `network.proxy` / `fetch_workers` / `reviews_pos` / `reviews_neg`；抓取前自动备份 master 到 `data/backups/`。
+- master 新增口径字段：`release_state`（released / early_access / coming_soon）、`first_steam_release`、`ea_since`（抢先体验上线日）、`release_year_source`。`release_year` 保持 Steam 发售日原值，EA 游戏不把 EA 上线日伪装成正式首发。
+
 doctor 红线：主键重复 / URL 错配 / 抓取失败 / 缺字段 / 成稿已写但真源漏登记 / tracks 幽灵 AppID / ≥80% 且 ≥100 评未分池 / 主表有数但 master 未收录。
+doctor 软告警（v3_validate 合并）：release 口径缺失、评论 0 好评或总差评 ≥30 却 0 差评、≥80% 但 <100 评未入观察池、旧库 below80 救回。
 
 ## 本次 v3.0 重构修复的关键历史缺陷
 

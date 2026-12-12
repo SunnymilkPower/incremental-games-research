@@ -274,11 +274,24 @@ def cmd_doctor(cfg, args):
     for g in games:
         miss = [k for k in ("name", "all_total", "all_pct", "release_date")
                 if g.get(k) in (None, "")]
-        if not g.get("is_free") and g.get("price_initial_cny") is None:
+        if not g.get("is_free") and not g.get("coming_soon") and g.get("price_initial_cny") is None:
             miss.append("price_initial_cny")
         if miss:
             missing.append(f"{g.get('appid')}:{','.join(miss)}")
     add("HARD" if missing else "PASS", "missing_required_field", f"缺必需字段 {len(missing)} 个", missing)
+
+    # 1b. release 口径（v3.3 合并项：EA/即将发售不伪造首发年）
+    bad_state = []
+    for g in games:
+        st = g.get("release_state")
+        if st not in ("released", "early_access", "coming_soon"):
+            bad_state.append(f"{g.get('appid')}:state={st}")
+        elif st == "early_access" and not g.get("ea_since"):
+            bad_state.append(f"{g.get('appid')}:ea_since 缺失")
+        elif g.get("coming_soon") and st != "coming_soon":
+            bad_state.append(f"{g.get('appid')}:coming_soon 与 state 不一致")
+    add("WARN" if bad_state else "PASS", "release_state_missing",
+        f"release 口径缺失/不一致 {len(bad_state)} 款（先跑 iwf fetch --part annotate）", bad_state)
 
     # 2. 成稿 ↔ master（五方对账第一处）
     drift = sorted([a for a in written if a not in mset])
@@ -327,6 +340,44 @@ def cmd_doctor(cfg, args):
     scdiv = [f"{g['appid']}:{g.get('sc_vs_all_gap')}" for g in games
              if g.get("sc_vs_all_gap") is not None and g["sc_vs_all_gap"] <= -10]
     add("WARN" if scdiv else "PASS", "sc_divergence", f"简中低于全语言 ≥10 点 {len(scdiv)} 款", scdiv)
+
+    # 6b. 评论样本健康（v3_validate 合并项）：0 好评，或总差评 ≥30 却 0 差评
+    need_set = set(written_appids(cfg))
+    rev_bad = []
+    for a in sorted(need_set):
+        p = pdata(cfg, "reviews", f"{a}.json")
+        if not os.path.exists(p):
+            continue
+        try:
+            rv = read_json(p)
+        except Exception as e:
+            rev_bad.append(f"{a}:unreadable:{str(e)[:40]}")
+            continue
+        g = by_id.get(a) or {}
+        if int(rv.get("pos_count") or 0) == 0:
+            rev_bad.append(f"{a}:0_positive")
+        elif int(rv.get("neg_count") or 0) == 0 and int(g.get("all_down") or 0) >= 30:
+            rev_bad.append(f"{a}:0_negative_despite_{g.get('all_down')}_downs")
+    add("WARN" if rev_bad else "PASS", "review_sample_health",
+        f"分层评论样本异常 {len(rev_bad)} 款（0 好评 / 0 差评）", rev_bad)
+
+    # 6c. 低样本高分应分流观察池（v3_validate 合并项）
+    watch = set(str(a) for a in ((tracks.get("tracks", {}).get("watchlist_low_sample", {}) or {}).get("appids") or []))
+    should_watch = []
+    for g in games:
+        a = str(g.get("appid"))
+        if a in excluded or a in watch or g.get("type") != "game":
+            continue
+        if (g.get("all_pct") or 0) >= 80 and (g.get("all_total") or 0) < 100:
+            should_watch.append(a)
+    add("WARN" if should_watch else "PASS", "low_sample_untracked",
+        f"≥80% 但 <100 评未入观察池 {len(should_watch)} 款", should_watch)
+
+    # 6d. 从 below80 救回的高分作品（信息项）
+    rescued = [f"{g.get('appid')}:{g.get('all_pct')}"
+               for g in games if g.get("orig_tier") == "below80" and (g.get("all_pct") or 0) >= 80]
+    add("WARN" if rescued else "PASS", "rescued_from_below80",
+        f"旧库 below80 但现 ≥80% 救回 {len(rescued)} 款", rescued)
 
     # 7. demo / 非正式版
     demos = []
@@ -530,27 +581,127 @@ def cmd_ingest(cfg, args):
 
 
 # ---------------------------------------------------------------- fetch / build
+def _proxy_env(cfg):
+    """给子进程注入本地代理（Steam 直连不通；代理来自配置，不写死端口）。"""
+    proxy = ((cfg.get("network") or {}).get("proxy") or "").strip()
+    env = dict(os.environ)
+    if proxy:
+        for k in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"):
+            env[k] = proxy
+    return env
+
+
+def _run_step(cmd, env=None, title=""):
+    if title:
+        print(f"$ {title}", flush=True)
+    p = subprocess.run(cmd, env=env, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace")
+    out = ((p.stdout or "") + (p.stderr or "")).strip()
+    if out:
+        print("\n".join(out.splitlines()[-30:]), flush=True)
+    if p.returncode != 0:
+        die(f"子进程失败（退出码 {p.returncode}）：{' '.join(cmd)}")
+
+
+def written_appids(cfg):
+    """写名单 = 长线 / 短篇 / 桌面常驻 三池（观察池与排除池不抓评论配额）。"""
+    tracks = load_tracks(cfg).get("tracks") or {}
+    out = []
+    for tk in ("long_incremental", "short_active", "desktop_idle"):
+        for a in (tracks.get(tk) or {}).get("appids") or []:
+            a = str(a)
+            if a not in out:
+                out.append(a)
+    return out
+
+
+def fetch_candidates_path(cfg):
+    """候选 = candidates.json ∪ master.json 的 AppID（ingest 只写 master 时也不丢）。"""
+    cand_path = pdata(cfg, "candidates.json")
+    raw = read_json(cand_path) if os.path.exists(cand_path) else {"candidates": []}
+    items = raw.get("candidates") if isinstance(raw, dict) else raw
+    items = [dict(it) if isinstance(it, dict) else {"appid": str(it)} for it in (items or [])]
+    seen = {str(it.get("appid")) for it in items}
+    mpath = pdata(cfg, "master.json")
+    if os.path.exists(mpath):
+        for g in read_json(mpath).get("games", []):
+            aid = str(g.get("appid") or "")
+            if aid and aid not in seen:
+                items.append({"appid": aid,
+                              "orig_name": g.get("name") or "",
+                              "source": g.get("source") or "master_only"})
+                seen.add(aid)
+    out = pdata(cfg, "_cache_meta", "fetch_candidates.json")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    write_json(out, {"candidates": items})
+    return out
+
+
+def annotate_master(cfg, path=None):
+    """补 release 口径：released / early_access / coming_soon；EA 记录上线日，不伪造首发年。"""
+    path = path or pdata(cfg, "master.json")
+    doc = read_json(path)
+    changed = 0
+    for g in doc.get("games", []):
+        date = (g.get("release_date") or "").strip()
+        year = g.get("release_year")
+        state = ("coming_soon" if g.get("coming_soon")
+                 else "early_access" if g.get("is_early_access") else "released")
+        new = {
+            "release_state": state,
+            "first_steam_release": (str(year) if year else None),
+            "ea_since": (date if state == "early_access" and date else None),
+            "release_year_source": "steam_release_date",
+        }
+        for k, v in new.items():
+            if g.get(k) != v:
+                g[k] = v
+                changed += 1
+    write_json(path, doc)
+    return changed
+
+
 def cmd_fetch(cfg, args):
-    scripts = cfg["legacy_scripts_dir"]
+    if args.part == "annotate":
+        n = annotate_master(cfg)
+        print(f"release 口径字段已更新 {n} 处 → {pdata(cfg, 'master.json')}")
+        return 0
     parts = ["master", "reviews"] if args.part == "all" else [args.part]
+    v3dir = os.path.join(HERE, "v3")
+    env = _proxy_env(cfg)
+    workers = str(int(cfg.get("fetch_workers", 5)))
     for part in parts:
         if part == "master":
-            print("== fetch master ==")
-            mod = load_script(os.path.join(scripts, "fetch_steam_master.py"), {
-                "ROOT": cfg["data_dir"],
-                "CAND_PATH": pdata(cfg, "candidates.json"),
-                "OUT_PATH": pdata(cfg, "master.json"),
-                "CACHE_DIR": pdata(cfg, "_cache_meta"),
-            })
-            mod.main()
+            print("== fetch master（v3.3 双口径：appdetails + histogram + 商店页）==")
+            master = pdata(cfg, "master.json")
+            backup = pdata(cfg, "backups", f"master_before_fetch_{time.strftime('%Y%m%d_%H%M%S')}.json")
+            os.makedirs(os.path.dirname(backup), exist_ok=True)
+            if os.path.exists(master):
+                shutil.copy2(master, backup)
+            _run_step([
+                sys.executable, os.path.join(v3dir, "steam_master.py"),
+                "--candidates", fetch_candidates_path(cfg),
+                "--output", master,
+                "--cache-dir", pdata(cfg, "_cache_meta"),
+                "--workers", workers,
+            ], env, "v3 steam_master")
+            n = annotate_master(cfg)
+            print(f"release 口径字段已补 {n} 处")
         elif part == "reviews":
-            print("== fetch reviews ==")
-            mod = load_script(os.path.join(scripts, "fetch_reviews_stratified.py"), {
-                "ROOT": cfg["data_dir"],
-                "MASTER_PATH": pdata(cfg, "master.json"),
-                "REV_DIR": pdata(cfg, "reviews"),
-            })
-            mod.main()
+            print("== fetch reviews（v3.3 分层：HTMLParser 去嵌套徽章 + 简中优先）==")
+            appids = written_appids(cfg)
+            if not appids:
+                die("写名单为空：先检查 tracks_config.json")
+            _run_step([
+                sys.executable, os.path.join(v3dir, "reviews_stratified.py"),
+                "--master", pdata(cfg, "master.json"),
+                "--out-dir", pdata(cfg, "reviews"),
+                "--pos", str(int(cfg.get("reviews_pos", 10))),
+                "--neg", str(int(cfg.get("reviews_neg", 8))),
+                "--min-pct", "0",
+                "--workers", workers,
+                "--appid", ",".join(appids),
+            ], env, "v3 reviews_stratified")
     return 0
 
 
@@ -689,8 +840,8 @@ def build_parser():
     i.add_argument("--plan", help="appid→赛道 的 JSON 映射，正式写入必填")
     i.set_defaults(func=cmd_ingest)
 
-    f = sub.add_parser("fetch", help="抓取：master / reviews / all")
-    f.add_argument("--part", choices=["master", "reviews", "all"], default="all")
+    f = sub.add_parser("fetch", help="抓取：master / reviews / annotate / all")
+    f.add_argument("--part", choices=["master", "reviews", "annotate", "all"], default="all")
     f.set_defaults(func=cmd_fetch)
 
     b = sub.add_parser("build", help="派生构建：tracks / briefs / table / all")

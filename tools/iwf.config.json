@@ -1,5 +1,11 @@
 {
   "_comment": "iwf 配置：所有路径集中在此，脚本内不再写死盘符。相对路径以本文件所在目录为基准。",
+  "network": {
+    "proxy": "http://127.0.0.1:7897"
+  },
+  "fetch_workers": 5,
+  "reviews_pos": 10,
+  "reviews_neg": 8,
   "data_dir": "../data",
   "repo_dir": "..",
   "briefs_dir": "../briefs",
