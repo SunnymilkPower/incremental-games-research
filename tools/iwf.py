@@ -702,7 +702,7 @@ def build_parser():
 
     l = sub.add_parser("lint", help="调用 v3_lint.py 批量/单篇检查")
     l.add_argument("target", help="md 文件或目录")
-    l.add_argument("--tier", default=None)
+    l.add_argument("--tier", default=None, help="S=280-420 / A=200-320 / B=100-180 字；缺省按字数自动归档")
     l.add_argument("--strict", action="store_true")
     l.add_argument("--json", action="store_true")
     l.set_defaults(func=cmd_lint)
