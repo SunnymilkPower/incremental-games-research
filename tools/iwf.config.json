@@ -1,0 +1,30 @@
+{
+  "_comment": "iwf 配置：所有路径集中在此，脚本内不再写死盘符。相对路径以本文件所在目录为基准。",
+  "data_dir": "../data",
+  "repo_dir": "..",
+  "briefs_dir": "../briefs",
+  "template_dir": "F:/游戏文章工作流模板",
+  "legacy_scripts_dir": "F:/反重力游戏文章修改/workflow-v2/scripts",
+  "articles_dirs": [
+    "F:/增量游戏文章/v3-成稿"
+  ],
+  "extra_masters": [
+    "F:/反重力游戏文章修改/workflow-v2/data/free_extra5_master.json",
+    "F:/反重力游戏文章修改/workflow-v2/data/long_extra4_master.json"
+  ],
+  "extra_reviews_dirs": [
+    "F:/反重力游戏文章修改/workflow-v2/data/reviews_extra5",
+    "F:/反重力游戏文章修改/workflow-v2/data/reviews_long_extra4"
+  ],
+  "mirror_files": [
+    "master.json",
+    "tracks_config.json",
+    "main_table_v3.tsv",
+    "tracks_summary.md"
+  ],
+  "kdocs": {
+    "url": "https://www.kdocs.cn/l/cgvIBcSOV4za",
+    "script": "F:/游戏名单工作流模板/scripts/v3_sync_kdocs.py",
+    "external_client_dir": "F:/寻物游戏更新/_tmp"
+  }
+}
