@@ -1,5 +1,5 @@
 {
-  "count": 110,
+  "count": 295,
   "candidates": [
     {
       "appid": "1454400",
@@ -768,6 +768,1301 @@
       "appid": "3593780",
       "orig_name": "Lumberjacked",
       "source": "backfill_2025_short",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4397220",
+      "orig_name": "My Little Ranch",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4188070",
+      "orig_name": "来吃！小兔面包房",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4145780",
+      "orig_name": "Abracademia",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4960570",
+      "orig_name": "小贼修仙记",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4729050",
+      "orig_name": "摸鱼火车 Vibe Train",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5019170",
+      "orig_name": "桌面杀虫",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3681780",
+      "orig_name": "小微怪",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3751430",
+      "orig_name": "Pocket Gecko",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3972410",
+      "orig_name": "Black Cat Book Club",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1275670",
+      "orig_name": "Outcore: Desktop Adventure",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3158070",
+      "orig_name": "死线勇者",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4009450",
+      "orig_name": "佩图尼亚的炼狱",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4438600",
+      "orig_name": "迷你扭蛋收藏家",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3454590",
+      "orig_name": "Cornerpond",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3839360",
+      "orig_name": "小小鸟托邦",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4060780",
+      "orig_name": "Peckers",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5193770",
+      "orig_name": "恋恋垂钓录",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5040220",
+      "orig_name": "HoloCozy",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4270850",
+      "orig_name": "SCREENSIDE FISHER",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3330100",
+      "orig_name": "圆滚滚！丑蛙池塘",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4663380",
+      "orig_name": "Hello Duck",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4114490",
+      "orig_name": "Desktop Golf",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5278050",
+      "orig_name": "Fish Wrangler",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3399960",
+      "orig_name": "悠哉钓鱼",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5009270",
+      "orig_name": "Daily Botanica",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3314340",
+      "orig_name": "Burgie's Cozy Kitchen",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3313310",
+      "orig_name": "Fishing The Abyss",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3673060",
+      "orig_name": "如何训练你的鸡",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3167540",
+      "orig_name": "遗忘週一咖啡馆",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2963540",
+      "orig_name": "佛系鱼塘",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3820130",
+      "orig_name": "梦之球",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4628250",
+      "orig_name": "How to Grow Your Sausage",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3098750",
+      "orig_name": "Dino Market",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4885010",
+      "orig_name": "Daymark",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4289410",
+      "orig_name": "小闹花园",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4302490",
+      "orig_name": "我的放置魔女",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3669020",
+      "orig_name": "Tiny Monster Haven",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3404470",
+      "orig_name": "线条小狗：动物温泉",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3733510",
+      "orig_name": "扉之书",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3772810",
+      "orig_name": "Desktop Defender",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4443690",
+      "orig_name": "角落小魔女",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3979710",
+      "orig_name": "Cafe Cafe: Idle Bird Collector",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2013730",
+      "orig_name": "Gourdlets",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3167550",
+      "orig_name": "动物栏：桌面牧场",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3363270",
+      "orig_name": "猫猫钓游记",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4414270",
+      "orig_name": "动物小超市",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5508060",
+      "orig_name": "再来亿竿",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3035500",
+      "orig_name": "架空地图模拟器",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4302940",
+      "orig_name": "Corner Market",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3411730",
+      "orig_name": "Desktop Fishing",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4869070",
+      "orig_name": "挖个蛋",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2834600",
+      "orig_name": "我的小小人生",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3599510",
+      "orig_name": "oiia",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4613890",
+      "orig_name": "Lazy Kickers",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4209160",
+      "orig_name": "闲暇岛时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4482480",
+      "orig_name": "Chess Kingdom",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5001630",
+      "orig_name": "嘉豪",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5379530",
+      "orig_name": "美少女放置PLAY",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3244210",
+      "orig_name": "Chonkers",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1498060",
+      "orig_name": "Nanomon Virtual Pet",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3395760",
+      "orig_name": "鱼我一起: 水愈时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2452240",
+      "orig_name": "Desktop Mark",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4353610",
+      "orig_name": "My Pocket Paradise",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3537140",
+      "orig_name": "Misty's Idle Fishing",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4095710",
+      "orig_name": "Punch, Rest, Repeat",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4643120",
+      "orig_name": "Pier Pals",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5509920",
+      "orig_name": "Clock-Out Crew",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4688280",
+      "orig_name": "Desktop Oasis",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4585070",
+      "orig_name": "Boil Cabbage Make Soup",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3904080",
+      "orig_name": "海钓物语：猫小暖旅记",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5071760",
+      "orig_name": "KICKSLAUGHT: Football Idle",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4604680",
+      "orig_name": "Tiny Tape Store",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4516860",
+      "orig_name": "RuneClick",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3108330",
+      "orig_name": "桌面烟花大会",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3165880",
+      "orig_name": "A Tiny Garden",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3070310",
+      "orig_name": "Tiny Fishing Club",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3986830",
+      "orig_name": "咕呱？",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4075630",
+      "orig_name": "Bloomies",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4681680",
+      "orig_name": "Cat Caffeine",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4761730",
+      "orig_name": "桌面小海缸",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4951840",
+      "orig_name": "Infi-Knight",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5358610",
+      "orig_name": "桌面喵喵猫树",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5556830",
+      "orig_name": "桌面神国",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5335850",
+      "orig_name": "深渊放置姬",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3437350",
+      "orig_name": "桌面鸟舍：小小鸟陪你摸大鱼",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3894790",
+      "orig_name": "导师模拟器：桌面实验室",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4225890",
+      "orig_name": "Desktop Detective",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3686480",
+      "orig_name": "Kernelbay",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3417120",
+      "orig_name": "湖畔酒馆",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4183770",
+      "orig_name": "CELESTAY Craft & Slowlife",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3723680",
+      "orig_name": "你的另一个老婆",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3575790",
+      "orig_name": "小花园",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3625210",
+      "orig_name": "摸鱼小镇 Loafing Town",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2581950",
+      "orig_name": "全球鱼友俱乐部：放置好时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4842670",
+      "orig_name": "PC FISH: Taskbar Aquarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3841970",
+      "orig_name": "战斗吧！勇者学院",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3920420",
+      "orig_name": "Spacenap",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3518340",
+      "orig_name": "Chill Fishing",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3745020",
+      "orig_name": "虫族幸存者：无尽围攻",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2422470",
+      "orig_name": "Emojis vs Zombies",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4067890",
+      "orig_name": "Tulip Season",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3194550",
+      "orig_name": "Bao Bao's™ Cozy Laundromat",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3618880",
+      "orig_name": "你搁这养鱼呢",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4529100",
+      "orig_name": "Idle DeepMiner",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4904570",
+      "orig_name": "Taskbar Legends",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3527650",
+      "orig_name": "Taskbar Looters",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4281800",
+      "orig_name": "Windowed Realms",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2348540",
+      "orig_name": "桌宠大乱斗",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5147000",
+      "orig_name": "白日梦猫：梦灵放置冒险",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3447510",
+      "orig_name": "麦穗镇物语：放置好时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3959890",
+      "orig_name": "敲敲打宝",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3557690",
+      "orig_name": "我的动物公司",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5029630",
+      "orig_name": "今天的冒险者公会也很和平",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4600920",
+      "orig_name": "CoreBreaker: Desktop Swarm",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4592560",
+      "orig_name": "Ratalorica",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4038990",
+      "orig_name": "Crusaders Quest : Mini",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4946790",
+      "orig_name": "炼金之城",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4303660",
+      "orig_name": "Wartide",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4627270",
+      "orig_name": "Firewall Breaker",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3923900",
+      "orig_name": "GrowBud",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4790650",
+      "orig_name": "锻造少女",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5011370",
+      "orig_name": "Lowbar Legends",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3896460",
+      "orig_name": "Farlands: Tiny Harvest",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3659410",
+      "orig_name": "幻兽大农场：放置好时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5135740",
+      "orig_name": "Dungeoneers Idle",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5375180",
+      "orig_name": "TaskBar VendingMachine",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4136410",
+      "orig_name": "Idle Rat: Island Digger",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4498210",
+      "orig_name": "Desktop Pinforge",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4848460",
+      "orig_name": "Desktop Tower Survivor",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4499040",
+      "orig_name": "史莱姆农场",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4282780",
+      "orig_name": "幻想放置远征队",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3122460",
+      "orig_name": "桌面副本物语：放置好时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "2978180",
+      "orig_name": "Desktop Cat Cafe",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5340680",
+      "orig_name": "Tiny Ring Defense",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "1013320",
+      "orig_name": "火之石 – 放置点击英雄RPG",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4502210",
+      "orig_name": "Goblin Attack",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4283650",
+      "orig_name": "悠闲采矿",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3720880",
+      "orig_name": "红鲤鱼与绿鲤鱼与鱼",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4780870",
+      "orig_name": "Aleef: Desktop Pet Collector",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3689560",
+      "orig_name": "桌面鱼老板：放置好时光",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4081590",
+      "orig_name": "方寸牌局",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3590780",
+      "orig_name": "娜娜小筑",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4565910",
+      "orig_name": "Hamster Pet: Desktop Companion",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3209160",
+      "orig_name": "Grandpa's Bee Haven",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4324300",
+      "orig_name": "我的小宇宙",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3972520",
+      "orig_name": "创世神器：放置沙盒模拟器（文字游戏制作大师）",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4997960",
+      "orig_name": "FarmWings",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3952880",
+      "orig_name": "Chill & Reel",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5387930",
+      "orig_name": "仙山有闲人",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5135440",
+      "orig_name": "桌面-DPS：黄昏远征队",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4126220",
+      "orig_name": "克鲁赛德战记 : 英雄之城",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3778040",
+      "orig_name": "修罗的杀阵：桌面拉面食堂",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4579750",
+      "orig_name": "Idle Knight",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3109830",
+      "orig_name": "Peacequarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4080870",
+      "orig_name": "bobanook!",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4898890",
+      "orig_name": "FIRE. HOLD. REPEAT.",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4330860",
+      "orig_name": "Desktop Nard: Dice Idle",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3658030",
+      "orig_name": "Desktop Hellfarmer",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3894960",
+      "orig_name": "Desktop Snail Assassin",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4388810",
+      "orig_name": "Reptilarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4864900",
+      "orig_name": "戴森球：桌面工厂",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4892010",
+      "orig_name": "Bomb Farm",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4255490",
+      "orig_name": "Idle Cats Dungeon",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5033210",
+      "orig_name": "Desk Top Racer",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5091900",
+      "orig_name": "Prigod Idle",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4275000",
+      "orig_name": "Desktop Island: Idle Together!",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4275130",
+      "orig_name": "My Tiny Grocery Store - Desktop Idle Supermarket Game",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5168580",
+      "orig_name": "Blooby Idle",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4307060",
+      "orig_name": "重生之我在桌面修仙",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5332430",
+      "orig_name": "Kur - Endless Descent",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5052450",
+      "orig_name": "挂币英雄",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3595460",
+      "orig_name": "售货机大亨：桌面小世界",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3706590",
+      "orig_name": "毛茸茸食堂物语",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4381180",
+      "orig_name": "Coin Harvest",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3719580",
+      "orig_name": "我的小小花园",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4508760",
+      "orig_name": "Dinosaurium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "3326530",
+      "orig_name": "My Taskbar Farm",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4335540",
+      "orig_name": "Lepidarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4903220",
+      "orig_name": "TaskBound Saga",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4335620",
+      "orig_name": "Lootborne",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4459990",
+      "orig_name": "摸鱼幸存者",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4199070",
+      "orig_name": "Aviarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "5194330",
+      "orig_name": "AFK - Army For Keyboard",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4296280",
+      "orig_name": "Amphibarium",
+      "source": "desktop_shell_backfill_20261213",
+      "orig_tier": null,
+      "orig_score": null
+    },
+    {
+      "appid": "4181930",
+      "orig_name": "Idle Defragmenter 95",
+      "source": "desktop_shell_backfill_20261213",
       "orig_tier": null,
       "orig_score": null
     }

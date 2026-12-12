@@ -62,5 +62,14 @@
   "1267910",
   "2207490",
   "1814010"
+ ],
+ "track_assignments": [
+  {
+   "ts": "2026-12-13 00:21:12",
+   "added": {
+    "watchlist_low_sample": 78,
+    "desktop_idle": 52
+   }
+  }
  ]
 }

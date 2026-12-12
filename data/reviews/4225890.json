@@ -1,0 +1,124 @@
+{
+  "appid": "4225890",
+  "name": "Desktop Detective",
+  "fetched_at": "2026-12-13",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 1,
+  "pos_english": 9,
+  "neg_schinese": 1,
+  "neg_english": 7,
+  "sample_median_hours": 19.4,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 13.5,
+      "text": "《Desktop Detective》5/10\n\n挂机，算不算游戏因人而异"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 2.3,
+      "text": "The most productive workday of my life finished my quarterly report and cracked 15 supernatural cases"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 519.9,
+      "text": "A very early review for what I hope to be a smooth ride\nComing from having 100% completed the other 2 idlers of the same dev and spent enough time with the demo to instantly unlock 21 achievements upon start, I feel right back at home. You get, like in the other games from this dev, a few flaws:\n\nQuite a lot of typos\nConvoluted stats that I hope will make sense to a less smooth-brained player than me\nGear that seems to come straight from an adventure game. If I was a detective and EVER needed a stake, eyeball or magic flask to do my detecting, I would question my sanity\nNevertheless does it have ample unlockables, at least one fun prestige system, and achievements out the wazoo. And I hope or another forge system to maybe combine eyeballs and tentacles into the mighty Cthulhu (+500 Int, -999 sanity) or something like that. Then at least I would feel like solving crimes while hiking the m"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 335.5,
+      "text": "So ive been playing this game for around 20 hours now. I had another game running overnight and just left this game open as another instance. First of all, i love that it barely takes any CPU power if you put the game to 30fps (which is plenty) and i also love how flexible the windowed mode is (window size, transparency...). On top of that, I absolutely adore the aesthetics of this game. Havign said that, its really slow. Ive been on it for about 20 hours and am only at lvl 11 with 3 ascension points earned. I think the ascension system is super slow, seeing as it can go up to multiple thousands of ascension points for the later maps. Speaking of maps, the original map you start with seems to be the best as it has no upsides but also no downsides. Every other map (and they get expensive real fast) has a downside thats almost worse than the upside instead of getting more advantageous as y"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 100.7,
+      "text": "It's fun, it's cheap, and it's chill af.\nLove the aesthetic. Who wouldn't want to solve a couple of cases while doing some work or even playing another game? Peak multitasking\n\n10/10, would investigate instead of being productive again."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 9.3,
+      "text": "A fascinating little idle game! I'm not 100% sure of the best route, but since the tips emphasize Intelligence, that's what I went with, and it seemed to work okay. The art is great, the music's fantastic, and being able to put the game in the corner of the screen AND make it disappear entirely when the window doesn't have focus is excellent. If you're looking for something that can run in the background with minimal (though not zero) interaction that can also give you some chill background music while you do your work or play other games, I think you can do a lot worse than Desktop Detective."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 802.7,
+      "text": "Another enjoyable desktop came from Conradical. It's similar enough to their other ones to be familiar, yet distinct and with new features. The soundtrack is fitting and the art style is great. I'm a big fan and can't wait to see where this one goes!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 20.6,
+      "text": "The new Cookie Clicker of 2026. My productivity has never been lower. My detective skills have never been higher."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 7.2,
+      "text": "I haven't played much of these desktop companion games, but this one seemed really interesting so I wanted to try it out. And it's so fun! Graphics are super cute, I love the character moving around for clues, the game is light, and I can play it while I do other stuff on my pc. Recommend!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 6.7,
+      "text": "If you loved Rustys Retirement this is a must-have that just sits there printing XP and loot while you work"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 4.9,
+      "text": "又一鬼脑产物，首先是简体中文的字库缺失，再是长到让人昏昏欲睡的成长节奏，再是没有丰富的经验值获取提升手段\n你这脑残开发组也就desktop defender像个人，我只能说赶紧解散得了，一个比一个折磨"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 77.0,
+      "text": "I wanna like it but its really just not hitting any good incremental pacing. Progress is slow - which would be FINE - but it also requires near constant babysitting and menuing to actually have progress. Like it doesn't feel like a minimal idle game, its like \"come back every 60 seconds and shift-buy more upgrades. \n\nAlso the key way of making money is through progressing cases - which happens in big chunks once every 10 seconds (if you succeed) and with no fanfare or feedback. Like if you're in a menu you can't even see how much you're making. It kinda takes all the dopamine out of it. \n\nIts fine overall for what it is is but damn i wish it was better"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 92.4,
+      "text": "Seemed pretty fun in the beginning, but becomes an absolute slog and a chore.\nYes, it technically does \"idle\" things (only when running), but it does not actually push you anywhere.\nYou need to babysit this thing constantly, otherwise your idle running game is only accumulating hours played. The only time it does some kind of semi-idle progression is clearing cases after ascending and re-leveling after rebirthing, just to get back where you were, and even then you still need to keep interacting with it every few seconds.\n\nRebirthing doesn't actually do much of anything past the first time, and 100% completion is in all honesty, just a waste of time. Idlers should not waste your time constantly. This is not a game where you do 5 minutes of something every morning."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 18.1,
+      "text": "While the game offers a fun concept, It feels sluggish and kind of forces you to keep tab and stay active to not get stuck in progress despite the game saying you just let it idle while you do your own thing. making meaningful progress to improve your stats and global multiplier also is extremely slow and give little back even after 17 hours"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.1,
+      "text": "Boring, unfortunately.\nNothing really happens on the screen so you don't feel like you are progressing said cases at all?\nOnly thing you do is watch the lil' fellow walk around and receive money for upgrades, but without any visual rewards."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 102.8,
+      "text": "far from an idler"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 7.7,
+      "text": "I'm sick and tired of idlers always giving massive negatives whenever you get an upgrade, making you never feel good about upgrading something big. Luckily this is happening rarer and rarer.\nThis one, however, does."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 45.9,
+      "text": "i became a detective after playing this👎"
+    }
+  ]
+}

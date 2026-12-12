@@ -84,32 +84,162 @@
 | 27 | 4224500 | [Pupple Pop](https://store.steampowered.com/app/4224500/) | 75.21 | 82.8% (128) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
 | 28 | 4415120 | [万物皆可嗦](https://store.steampowered.com/app/4415120/) | 75.18 | 82.0% (167) | - | ¥20 | ✓ | 2026 | 原库 | 10/8 |
 
-## 赛道三：可玩的桌面常驻伴侣 / 摸鱼挂件（评测 ≥100）（2 款）
+## 赛道三：可玩的桌面常驻伴侣 / 摸鱼挂件（评测 ≥100）（54 款）
 
 贴在屏幕边角常驻、不打扰日常工作且具备可玩循环的桌面伴侣类游戏（非纯桌宠）。
 
 | # | AppID | 游戏名 | SteamDB | 全语言口碑 | 简中口碑 | 原价 | 简中 | 年份 | 来源 | 样本(好/差) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2666510 | [Rusty's Retirement](https://store.steampowered.com/app/2666510/) | 93.81 | 96.4% (14,498) | 95%(3626) | ¥29 | ✓ | 2024 | 补齐 | 10/8 |
-| 2 | 3416070 | [青蛙的空之绿洲](https://store.steampowered.com/app/3416070/) | 91.52 | 95.2% (4,263) | 94%(489) | ¥15 | ✓ | 2025 | 补齐 | 10/8 |
+| 1 | 1275670 | [Outcore: Desktop Adventure](https://store.steampowered.com/app/1275670/) | 94.51 | 96.9% (20,528) | 98%(1901) | 免费 | ✓ | 2022 | 原库 | 10/8 |
+| 2 | 2666510 | [Rusty's Retirement](https://store.steampowered.com/app/2666510/) | 93.81 | 96.4% (14,498) | 95%(3626) | ¥29 | ✓ | 2024 | 补齐 | 10/8 |
+| 3 | 3454590 | [Cornerpond](https://store.steampowered.com/app/3454590/) | 92.39 | 96.7% (2,689) | 97%(214) | ¥15 | ✗ | 2025 | 原库 | 10/8 |
+| 4 | 3416070 | [青蛙的空之绿洲](https://store.steampowered.com/app/3416070/) | 91.52 | 95.2% (4,263) | 94%(489) | ¥15 | ✓ | 2025 | 补齐 | 10/8 |
+| 5 | 3399960 | [悠哉钓鱼](https://store.steampowered.com/app/3399960/) | 91.5 | 95.7% (2,806) | 95%(1235) | ¥26 | ✓ | 2025 | 原库 | 10/8 |
+| 6 | 2581950 | [全球鱼友俱乐部：放置好时光](https://store.steampowered.com/app/2581950/) | 91.25 | 95.1% (3,666) | 84%(246) ⚠️ | ¥30.94 | ✓ | 2025 | 原库 | 10/8 |
+| 7 | 3673060 | [如何训练你的鸡](https://store.steampowered.com/app/3673060/) | 90.41 | 94.9% (2,127) | - | ¥10.99 | ✓ | 2025 | 原库 | 10/8 |
+| 8 | 3404470 | [线条小狗：动物温泉](https://store.steampowered.com/app/3404470/) | 90.14 | 94.1% (3,014) | 93%(1496) | ¥26 | ✓ | 2025 | 原库 | 10/8 |
+| 9 | 4270850 | [SCREENSIDE FISHER](https://store.steampowered.com/app/4270850/) | 90.13 | 98.3% (361) | - | 免费 | ✓ | 2026 | 原库 | 10/4 |
+| 10 | 3314340 | [Burgie's Cozy Kitchen](https://store.steampowered.com/app/3314340/) | 90.07 | 94.8% (1,794) | - | ¥27.90 | ✓ | 2025 | 原库 | 10/8 |
+| 11 | 3167550 | [动物栏：桌面牧场](https://store.steampowered.com/app/3167550/) | 88.99 | 91.9% (7,403) | 91%(4575) | ¥22 | ✓ | 2025 | 原库 | 10/8 |
+| 12 | 3167540 | [遗忘週一咖啡馆](https://store.steampowered.com/app/3167540/) | 88.12 | 94.7% (583) | - | ¥36 | ✓ | 2025 | 原库 | 10/8 |
+| 13 | 3313310 | [Fishing The Abyss](https://store.steampowered.com/app/3313310/) | 87.95 | 95.2% (437) | - | ¥29 | ✓ | 2024 | 原库 | 10/8 |
+| 14 | 3772810 | [Desktop Defender](https://store.steampowered.com/app/3772810/) | 87.91 | 92.3% (1,846) | - | ¥22 | ✓ | 2025 | 原库 | 10/8 |
+| 15 | 5019170 | [桌面杀虫](https://store.steampowered.com/app/5019170/) | 87.89 | 98.7% (149) | - | ¥22 | ✓ | 2026 | 原库 | 10/2 |
+| 16 | 4729050 | [摸鱼火车 Vibe Train](https://store.steampowered.com/app/4729050/) | 87.65 | 97.7% (175) | - | ¥28 | ✓ | 2026 | 原库 | 10/3 |
+| 17 | 2013730 | [Gourdlets](https://store.steampowered.com/app/2013730/) | 87.58 | 91.8% (2,077) | - | ¥22 | ✓ | 2024 | 原库 | 10/8 |
+| 18 | 3363270 | [猫猫钓游记](https://store.steampowered.com/app/3363270/) | 87.39 | 91.8% (1,715) | - | ¥32 | ✓ | 2025 | 原库 | 10/8 |
+| 19 | 2963540 | [佛系鱼塘](https://store.steampowered.com/app/2963540/) | 86.97 | 94.5% (364) | - | ¥22 | ✓ | 2025 | 原库 | 10/8 |
+| 20 | 4960570 | [小贼修仙记](https://store.steampowered.com/app/4960570/) | 86.84 | 98.3% (118) | - | ¥22 | ✓ | 2026 | 原库 | 10/0 |
+| 21 | 3820130 | [梦之球](https://store.steampowered.com/app/3820130/) | 86.53 | 93.7% (399) | - | ¥15 | ✓ | 2025 | 原库 | 10/8 |
+| 22 | 3972410 | [Black Cat Book Club](https://store.steampowered.com/app/3972410/) | 86.06 | 97.4% (115) | - | ¥22 | ✓ | 2026 | 原库 | 10/1 |
+| 23 | 3035500 | [架空地图模拟器](https://store.steampowered.com/app/3035500/) | 84.98 | 88.0% (4,561) | 91%(1960) | ¥27 | ✓ | 2024 | 原库 | 10/8 |
+| 24 | 4628250 | [How to Grow Your Sausage](https://store.steampowered.com/app/4628250/) | 84.9 | 95.0% (141) | - | ¥10.99 | ✗ | 2026 | 原库 | 8/4 |
+| 25 | 3733510 | [扉之书](https://store.steampowered.com/app/3733510/) | 84.46 | 91.4% (373) | - | ¥12 | ✓ | 2026 | 原库 | 10/8 |
+| 26 | 2834600 | [我的小小人生](https://store.steampowered.com/app/2834600/) | 83.94 | 88.6% (1,092) | - | ¥26 | ✓ | 2025 | 原库 | 10/8 |
+| 27 | 4289410 | [小闹花园](https://store.steampowered.com/app/4289410/) | 83.86 | 93.9% (132) | - | ¥28 | ✓ | 2026 | 原库 | 10/8 |
+| 28 | 4885010 | [Daymark](https://store.steampowered.com/app/4885010/) | 83.14 | 92.8% (139) | - | ¥18 | ✓ | 2026 | 原库 | 10/6 |
+| 29 | 4302940 | [Corner Market](https://store.steampowered.com/app/4302940/) | 81.61 | 90.1% (172) | - | ¥15 | ✓ | 2026 | 原库 | 10/7 |
+| 30 | 5001630 | [嘉豪](https://store.steampowered.com/app/5001630/) | 81.09 | 88.1% (277) | - | ¥13 | ✓ | 2026 | 原库 | 10/8 |
+| 31 | 3244210 | [Chonkers](https://store.steampowered.com/app/3244210/) | 80.89 | 86.3% (542) | - | ¥22 | ✗ | 2024 | 原库 | 10/8 |
+| 32 | 3411730 | [Desktop Fishing](https://store.steampowered.com/app/3411730/) | 80.69 | 87.0% (354) | - | ¥15.75 | ✓ | 2025 | 原库 | 10/8 |
+| 33 | 3417120 | [湖畔酒馆](https://store.steampowered.com/app/3417120/) | 80.13 | 84.6% (884) | - | ¥22.21 | ✓ | 2025 | 原库 | 10/8 |
+| 34 | 4842670 | [PC FISH: Taskbar Aquarium](https://store.steampowered.com/app/4842670/) | 79.52 | 83.4% (1,249) | - | 免费 | ✓ | 2026 | 原库 | 10/8 |
+| 35 | 4613890 | [Lazy Kickers](https://store.steampowered.com/app/4613890/) | 79.28 | 89.0% (100) | - | ¥15 | ✗ | 2026 | 原库 | 10/8 |
+| 36 | 2452240 | [Desktop Mark](https://store.steampowered.com/app/2452240/) | 79.24 | 88.5% (113) | - | 免费 | ✓ | 2023 | 原库 | 9/8 |
+| 37 | 3575790 | [小花园](https://store.steampowered.com/app/3575790/) | 78.77 | 84.0% (500) | - | ¥18 | ✓ | 2025 | 原库 | 10/8 |
+| 38 | 1498060 | [Nanomon Virtual Pet](https://store.steampowered.com/app/1498060/) | 78.34 | 87.2% (117) | - | ¥53 | ✓ | 2025 | 原库 | 10/8 |
+| 39 | 3437350 | [桌面鸟舍：小小鸟陪你摸大鱼](https://store.steampowered.com/app/3437350/) | 78.13 | 84.6% (260) | - | ¥15 | ✓ | 2025 | 原库 | 10/8 |
+| 40 | 3625210 | [摸鱼小镇 Loafing Town](https://store.steampowered.com/app/3625210/) | 77.95 | 82.8% (570) | - | ¥29 | ✓ | 2025 | 原库 | 10/8 |
+| 41 | 3841970 | [战斗吧！勇者学院](https://store.steampowered.com/app/3841970/) | 77.7 | 82.0% (799) | - | ¥22 | ✓ | 2025 | 原库 | 10/8 |
+| 42 | 4225890 | [Desktop Detective](https://store.steampowered.com/app/4225890/) | 77.54 | 84.5% (206) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 43 | 5335850 | [深渊放置姬](https://store.steampowered.com/app/5335850/) | 77.47 | 84.5% (194) | - | ¥26 | ✓ | 2026 | 原库 | 10/8 |
+| 44 | 3959890 | [敲敲打宝](https://store.steampowered.com/app/3959890/) | 77.21 | 80.9% (1,143) | - | ¥26 | ✓ | 2026 | 原库 | 10/8 |
+| 45 | 4183770 | [CELESTAY Craft & Slowlife](https://store.steampowered.com/app/4183770/) | 77.18 | 84.1% (201) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
+| 46 | 2348540 | [桌宠大乱斗](https://store.steampowered.com/app/2348540/) | 77.11 | 81.5% (692) | - | ¥32 | ✓ | 2025 | 原库 | 10/8 |
+| 47 | 3194550 | [Bao Bao's™ Cozy Laundromat](https://store.steampowered.com/app/3194550/) | 77.08 | 82.3% (429) | - | ¥18 | ✓ | 2025 | 原库 | 10/8 |
+| 48 | 3395760 | [鱼我一起: 水愈时光](https://store.steampowered.com/app/3395760/) | 76.91 | 84.1% (176) | - | ¥39 | ✓ | 2025 | 原库 | 10/8 |
+| 49 | 3723680 | [你的另一个老婆](https://store.steampowered.com/app/3723680/) | 76.8 | 84.1% (164) | - | ¥16 | ✓ | 2025 | 原库 | 10/7 |
+| 50 | 3894790 | [导师模拟器：桌面实验室](https://store.steampowered.com/app/3894790/) | 75.57 | 82.4% (176) | - | ¥29.99 | ✓ | 2026 | 原库 | 10/8 |
+| 51 | 3447510 | [麦穗镇物语：放置好时光](https://store.steampowered.com/app/3447510/) | 75.4 | 80.9% (304) | - | ¥28 | ✓ | 2025 | 原库 | 10/8 |
+| 52 | 3618880 | [你搁这养鱼呢](https://store.steampowered.com/app/3618880/) | 75.0 | 82.4% (136) | - | ¥22 | ✓ | 2025 | 原库 | 10/8 |
+| 53 | 4209160 | [闲暇岛时光](https://store.steampowered.com/app/4209160/) | 74.64 | 82.7% (104) | - | ¥18 | ✓ | 2026 | 原库 | 10/7 |
+| 54 | 5147000 | [白日梦猫：梦灵放置冒险](https://store.steampowered.com/app/5147000/) | 73.27 | 80.5% (118) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
 
-## 观察池：高口碑冷门新游 / 潜力股（评测 <100）（11 款）
+## 观察池：高口碑冷门新游 / 潜力股（评测 <100）（89 款）
 
 全语言好评率 ≥80% 但评测基数不足 100 篇的新作或移植版，单独成池，避免小样本骑在万评经典头上。
 
 | # | AppID | 游戏名 | SteamDB | 全语言口碑 | 简中口碑 | 原价 | 简中 | 年份 | 来源 | 样本(好/差) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 5048740 | [西西弗斯放置（Sisyphus Idle）](https://store.steampowered.com/app/5048740/) | 85.42 | 100.0% (59) | - | ¥15 | ✓ | 2026 | 原库 | 10/0 |
-| 2 | 4238740 | [The Board is Yours](https://store.steampowered.com/app/4238740/) | 82.12 | 97.6% (41) | - | ¥12.50 | ✓ | 2026 | 原库 | 10/1 |
-| 3 | 2460660 | [A Dark Room ®](https://store.steampowered.com/app/2460660/) | 78.76 | 89.9% (69) | - | ¥29 | ✗ | 2023 | 补齐 | 10/7 |
-| 4 | 4863540 | [Progress98](https://store.steampowered.com/app/4863540/) | 78.6 | 92.5% (40) | - | ¥18 | ✗ | 2026 | 原库 | 10/3 |
-| 5 | 4901860 | [The Big Suck](https://store.steampowered.com/app/4901860/) | 78.55 | 90.7% (54) | - | ¥22 | ✓ | 2026 | 原库 | 10/5 |
-| 6 | 5062970 | [增量弹珠天堂](https://store.steampowered.com/app/5062970/) | 77.4 | 95.2% (21) | - | ¥19 | ✓ | 2026 | 原库 | 3/0 |
-| 7 | 4320620 | [Delegatory](https://store.steampowered.com/app/4320620/) | 76.34 | 100.0% (11) | - | ¥26 | ✗ | 2026 | 原库 | 8/0 |
-| 8 | 4558350 | [Roll with Splonk](https://store.steampowered.com/app/4558350/) | 76.34 | 100.0% (11) | - | ¥19 | ✓ | 2026 | 原库 | 8/0 |
-| 9 | 4553780 | [晶灵觉醒](https://store.steampowered.com/app/4553780/) | 73.19 | 92.3% (13) | - | ¥19 | ✓ | 2026 | 原库 | 8/1 |
-| 10 | 4994890 | [成为黑洞](https://store.steampowered.com/app/4994890/) | 72.39 | 80.8% (73) | - | ¥19 | ✓ | 2026 | 原库 | 10/5 |
-| 11 | 5213660 | [Gundrobe: an Incremental Gun Builder](https://store.steampowered.com/app/5213660/) | 67.93 | 83.3% (12) | - | ¥18 | ✓ | 2026 | 原库 | 7/2 |
+| 2 | 4397220 | [My Little Ranch](https://store.steampowered.com/app/4397220/) | 84.87 | 100.0% (52) | - | ¥25 | ✓ | 2026 | 原库 | - |
+| 3 | 3158070 | [死线勇者](https://store.steampowered.com/app/3158070/) | 84.7 | 97.4% (78) | - | ¥19.99 | ✓ | 2026 | 原库 | - |
+| 4 | 3839360 | [小小鸟托邦](https://store.steampowered.com/app/3839360/) | 84.66 | 96.7% (90) | - | ¥36 | ✓ | 2026 | 原库 | - |
+| 5 | 4009450 | [佩图尼亚的炼狱](https://store.steampowered.com/app/4009450/) | 84.6 | 96.6% (89) | - | ¥29 | ✓ | 2026 | 原库 | - |
+| 6 | 5193770 | [恋恋垂钓录](https://store.steampowered.com/app/5193770/) | 84.51 | 100.0% (48) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 7 | 4188070 | [来吃！小兔面包房](https://store.steampowered.com/app/4188070/) | 84.31 | 100.0% (46) | - | ¥24 | ✓ | 2026 | 原库 | - |
+| 8 | 3751430 | [Pocket Gecko](https://store.steampowered.com/app/3751430/) | 83.63 | 98.1% (53) | - | ¥18 | ✗ | 2025 | 原库 | - |
+| 9 | 3681780 | [小微怪](https://store.steampowered.com/app/3681780/) | 83.34 | 96.8% (62) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 10 | 5278050 | [Fish Wrangler](https://store.steampowered.com/app/5278050/) | 83.14 | 95.8% (71) | - | 免费 | ✗ | 2026 | 原库 | - |
+| 11 | 4145780 | [Abracademia](https://store.steampowered.com/app/4145780/) | 82.85 | 100.0% (34) | - | ¥25 | ✗ | 2026 | 原库 | - |
+| 12 | 4438600 | [迷你扭蛋收藏家](https://store.steampowered.com/app/4438600/) | 82.69 | 97.8% (45) | - | ¥20.17 | ✓ | 2026 | 原库 | - |
+| 13 | 5040220 | [HoloCozy](https://store.steampowered.com/app/5040220/) | 82.44 | 96.3% (54) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 14 | 5509920 | [Clock-Out Crew: 任务栏摸鱼挂机RPG](https://store.steampowered.com/app/5509920/) | 82.22 | 100.0% (30) | - | ¥15 | ✓ | 2026 | 原库 | - |
+| 15 | 4238740 | [The Board is Yours](https://store.steampowered.com/app/4238740/) | 82.12 | 97.6% (41) | - | ¥12.50 | ✓ | 2026 | 原库 | 10/1 |
+| 16 | 4585070 | [Boil Cabbage Make Soup](https://store.steampowered.com/app/4585070/) | 81.86 | 100.0% (28) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 17 | 4951840 | [Infi-Knight](https://store.steampowered.com/app/4951840/) | 81.86 | 100.0% (28) | - | ¥29 | ✗ | 2026 | 原库 | - |
+| 18 | 4060780 | [Peckers](https://store.steampowered.com/app/4060780/) | 81.65 | 97.4% (38) | - | ¥22 | ✗ | 2026 | 原库 | - |
+| 19 | 4353610 | [My Pocket Paradise](https://store.steampowered.com/app/4353610/) | 81.46 | 100.0% (26) | - | ¥10 | ✓ | 2026 | 原库 | - |
+| 20 | 4681680 | [Cat Caffeine](https://store.steampowered.com/app/4681680/) | 81.46 | 100.0% (26) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 21 | 5009270 | [Daily Botanica](https://store.steampowered.com/app/5009270/) | 81.17 | 95.6% (45) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 22 | 5508060 | [再来亿竿](https://store.steampowered.com/app/5508060/) | 80.96 | 91.5% (94) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 23 | 3098750 | [Dino Market](https://store.steampowered.com/app/3098750/) | 80.84 | 94.2% (52) | - | ¥22 | ✗ | 2024 | 原库 | - |
+| 24 | 4443690 | [角落小魔女](https://store.steampowered.com/app/4443690/) | 80.47 | 93.1% (58) | - | ¥19 | ✓ | 2026 | 原库 | - |
+| 25 | 4414270 | [动物小超市](https://store.steampowered.com/app/4414270/) | 80.36 | 93.9% (49) | - | ¥26 | ✓ | 2026 | 原库 | - |
+| 26 | 3330100 | [圆滚滚！丑蛙池塘](https://store.steampowered.com/app/3330100/) | 80.07 | 96.7% (30) | - | ¥26 | ✓ | 2025 | 原库 | - |
+| 27 | 4663380 | [Hello Duck](https://store.steampowered.com/app/4663380/) | 80.07 | 96.7% (30) | - | ¥18 | ✗ | 2026 | 原库 | - |
+| 28 | 4114490 | [Desktop Golf](https://store.steampowered.com/app/4114490/) | 80.07 | 96.7% (30) | - | ¥18 | ✓ | 2025 | 原库 | - |
+| 29 | 5358610 | [桌面喵喵猫树](https://store.steampowered.com/app/5358610/) | 79.71 | 100.0% (19) | - | ¥19 | ✓ | 2026 | 原库 | - |
+| 30 | 3979710 | [Cafe Cafe: Idle Bird Collector](https://store.steampowered.com/app/3979710/) | 79.52 | 91.0% (67) | - | ¥22 | ✗ | 2025 | 原库 | - |
+| 31 | 3745020 | [虫族幸存者：无尽围攻](https://store.steampowered.com/app/3745020/) | 79.32 | 96.3% (27) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 32 | 4592560 | [Ratalorica](https://store.steampowered.com/app/4592560/) | 79.32 | 96.3% (27) | - | 免费 | ✗ | 2026 | 原库 | - |
+| 33 | 3070310 | [Tiny Fishing Club](https://store.steampowered.com/app/3070310/) | 79.04 | 96.2% (26) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 34 | 2460660 | [A Dark Room ®](https://store.steampowered.com/app/2460660/) | 78.76 | 89.9% (69) | - | ¥29 | ✗ | 2023 | 补齐 | 10/7 |
+| 35 | 3537140 | [Misty's Idle Fishing](https://store.steampowered.com/app/3537140/) | 78.69 | 100.0% (16) | - | ¥13 | ✗ | 2025 | 原库 | - |
+| 36 | 4075630 | [Bloomies](https://store.steampowered.com/app/4075630/) | 78.69 | 100.0% (16) | - | ¥25 | ✓ | 2026 | 原库 | - |
+| 37 | 4863540 | [Progress98](https://store.steampowered.com/app/4863540/) | 78.6 | 92.5% (40) | - | ¥18 | ✗ | 2026 | 原库 | 10/3 |
+| 38 | 4901860 | [The Big Suck](https://store.steampowered.com/app/4901860/) | 78.55 | 90.7% (54) | - | ¥22 | ✓ | 2026 | 原库 | 10/5 |
+| 39 | 3669020 | [Tiny Monster Haven](https://store.steampowered.com/app/3669020/) | 78.48 | 93.8% (32) | - | ¥33 | ✗ | 2026 | 原库 | - |
+| 40 | 4067890 | [Tulip Season](https://store.steampowered.com/app/4067890/) | 78.44 | 95.8% (24) | - | ¥26 | ✗ | 2026 | 原库 | - |
+| 41 | 3986830 | [咕呱？](https://store.steampowered.com/app/3986830/) | 78.3 | 100.0% (15) | - | ¥11 | ✓ | 2025 | 原库 | - |
+| 42 | 4302490 | [我的放置魔女](https://store.steampowered.com/app/4302490/) | 78.21 | 93.5% (31) | - | ¥9 | ✓ | 2026 | 原库 | - |
+| 43 | 4869070 | [挖个蛋](https://store.steampowered.com/app/4869070/) | 77.88 | 88.6% (70) | - | ¥29 | ✓ | 2026 | 原库 | - |
+| 44 | 5071760 | [KICKSLAUGHT: Football Idle](https://store.steampowered.com/app/5071760/) | 77.87 | 100.0% (14) | - | ¥6 | ✓ | 2026 | 原库 | - |
+| 45 | 4095710 | [Punch, Rest, Repeat](https://store.steampowered.com/app/4095710/) | 77.41 | 100.0% (13) | - | ¥18 | ✗ | 2025 | 原库 | - |
+| 46 | 4604680 | [Tiny Tape Store](https://store.steampowered.com/app/4604680/) | 77.41 | 100.0% (13) | - | ¥28 | ✗ | 2026 | 原库 | - |
+| 47 | 5062970 | [增量弹珠天堂](https://store.steampowered.com/app/5062970/) | 77.4 | 95.2% (21) | - | ¥19 | ✓ | 2026 | 原库 | 3/0 |
+| 48 | 5379530 | [美少女放置PLAY](https://store.steampowered.com/app/5379530/) | 77.32 | 89.6% (48) | - | ¥25 | ✓ | 2026 | 原库 | - |
+| 49 | 4946790 | [炼金之城](https://store.steampowered.com/app/4946790/) | 77.24 | 86.7% (90) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 50 | 3904080 | [海钓物语：猫小暖旅记](https://store.steampowered.com/app/3904080/) | 77.0 | 95.0% (20) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 51 | 2422470 | [Emojis vs Zombies](https://store.steampowered.com/app/2422470/) | 77.0 | 95.0% (20) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 52 | 4320620 | [Delegatory](https://store.steampowered.com/app/4320620/) | 76.34 | 100.0% (11) | - | ¥26 | ✗ | 2026 | 原库 | 8/0 |
+| 53 | 4558350 | [Roll with Splonk](https://store.steampowered.com/app/4558350/) | 76.34 | 100.0% (11) | - | ¥19 | ✓ | 2026 | 原库 | 8/0 |
+| 54 | 4761730 | [桌面小海缸](https://store.steampowered.com/app/4761730/) | 76.34 | 100.0% (11) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 55 | 4482480 | [Chess Kingdom](https://store.steampowered.com/app/4482480/) | 76.19 | 86.1% (72) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 56 | 3686480 | [Kernelbay](https://store.steampowered.com/app/3686480/) | 75.95 | 87.0% (54) | - | ¥15 | ✓ | 2026 | 原库 | - |
+| 57 | 5029630 | [今天的冒险者公会也很和平](https://store.steampowered.com/app/5029630/) | 75.77 | 90.0% (30) | - | ¥19 | ✓ | 2026 | 原库 | - |
+| 58 | 4688280 | [Desktop Oasis](https://store.steampowered.com/app/4688280/) | 75.71 | 100.0% (10) | - | ¥28 | ✓ | 2026 | 原库 | - |
+| 59 | 3108330 | [桌面烟花大会](https://store.steampowered.com/app/3108330/) | 75.71 | 100.0% (10) | - | ¥29 | ✓ | 2026 | 原库 | - |
+| 60 | 3165880 | [A Tiny Garden](https://store.steampowered.com/app/3165880/) | 75.71 | 100.0% (10) | - | ¥22 | ✗ | 2026 | 原库 | - |
+| 61 | 5556830 | [桌面神国](https://store.steampowered.com/app/5556830/) | 75.71 | 100.0% (10) | - | ¥9.90 | ✓ | 2026 | 原库 | - |
+| 62 | 4281800 | [Windowed Realms](https://store.steampowered.com/app/4281800/) | 75.64 | 94.1% (17) | - | ¥28 | ✓ | 2026 | 原库 | - |
+| 63 | 3599510 | [oiia](https://store.steampowered.com/app/3599510/) | 75.53 | 87.8% (41) | - | ¥6.60 | ✓ | 2025 | 原库 | - |
+| 64 | 3518340 | [Chill Fishing](https://store.steampowered.com/app/3518340/) | 75.43 | 85.3% (68) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 65 | 3720880 | [红鲤鱼与绿鲤鱼与鱼](https://store.steampowered.com/app/3720880/) | 75.1 | 93.8% (16) | - | ¥26 | ✓ | 2026 | 原库 | - |
+| 66 | 4848460 | [Desktop Tower Survivor](https://store.steampowered.com/app/4848460/) | 74.03 | 87.1% (31) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 67 | 4498210 | [Desktop Pinforge](https://store.steampowered.com/app/4498210/) | 74.0 | 90.0% (20) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 68 | 4600920 | [CoreBreaker: Desktop Swarm](https://store.steampowered.com/app/4600920/) | 73.89 | 92.9% (14) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 69 | 4499040 | [史莱姆农场](https://store.steampowered.com/app/4499040/) | 73.45 | 89.5% (19) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 70 | 4553780 | [晶灵觉醒](https://store.steampowered.com/app/4553780/) | 73.19 | 92.3% (13) | - | ¥19 | ✓ | 2026 | 原库 | 8/1 |
+| 71 | 4643120 | [Pier Pals](https://store.steampowered.com/app/4643120/) | 73.19 | 92.3% (13) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 72 | 4904570 | [Taskbar Legends](https://store.steampowered.com/app/4904570/) | 72.72 | 81.0% (79) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 73 | 4627270 | [Firewall Breaker](https://store.steampowered.com/app/4627270/) | 72.42 | 91.7% (12) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 74 | 3923900 | [GrowBud](https://store.steampowered.com/app/3923900/) | 72.42 | 91.7% (12) | - | ¥29 | ✓ | 2026 | 原库 | - |
+| 75 | 4790650 | [锻造少女](https://store.steampowered.com/app/4790650/) | 72.42 | 91.7% (12) | - | ¥10 | ✓ | 2026 | 原库 | - |
+| 76 | 4994890 | [成为黑洞](https://store.steampowered.com/app/4994890/) | 72.39 | 80.8% (73) | - | ¥19 | ✓ | 2026 | 原库 | 10/5 |
+| 77 | 3527650 | [Taskbar Looters](https://store.steampowered.com/app/3527650/) | 72.22 | 88.2% (17) | - | 免费 | ✓ | 2025 | 原库 | - |
+| 78 | 4516860 | [RuneClick](https://store.steampowered.com/app/4516860/) | 71.55 | 90.9% (11) | - | ¥29 | ✓ | 2026 | 原库 | - |
+| 79 | 5135740 | [Dungeoneers Idle](https://store.steampowered.com/app/5135740/) | 71.55 | 90.9% (11) | - | ¥42 | ✓ | 2026 | 原库 | - |
+| 80 | 5375180 | [TaskBar VendingMachine](https://store.steampowered.com/app/5375180/) | 71.55 | 90.9% (11) | - | 免费 | ✓ | 2026 | 原库 | - |
+| 81 | 4529100 | [Idle DeepMiner](https://store.steampowered.com/app/4529100/) | 71.26 | 82.4% (34) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 82 | 4136410 | [Idle Rat: Island Digger](https://store.steampowered.com/app/4136410/) | 70.57 | 90.0% (10) | - | ¥22 | ✓ | 2026 | 原库 | - |
+| 83 | 4324300 | [我的小宇宙](https://store.steampowered.com/app/4324300/) | 70.33 | 84.2% (19) | - | ¥10 | ✓ | 2026 | 原库 | - |
+| 84 | 3972520 | [创世神器：放置沙盒模拟器（文字游戏制作大师）](https://store.steampowered.com/app/3972520/) | 69.91 | 85.7% (14) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 85 | 5340680 | [Tiny Ring Defense](https://store.steampowered.com/app/5340680/) | 67.93 | 81.2% (16) | - | ¥18 | ✓ | 2026 | 原库 | - |
+| 86 | 5213660 | [Gundrobe: an Incremental Gun Builder](https://store.steampowered.com/app/5213660/) | 67.93 | 83.3% (12) | - | ¥18 | ✓ | 2026 | 原库 | 7/2 |
+| 87 | 3109830 | [Peacequarium](https://store.steampowered.com/app/3109830/) | 66.76 | 81.8% (11) | - | ¥29 | ✗ | 2025 | 原库 | - |
+| 88 | 4080870 | [bobanook!](https://store.steampowered.com/app/4080870/) | 66.76 | 81.8% (11) | - | ¥15 | ✓ | 2026 | 原库 | - |
+| 89 | 4898890 | [FIRE. HOLD. REPEAT.](https://store.steampowered.com/app/4898890/) | 65.42 | 80.0% (10) | - | ¥47 | ✓ | 2026 | 原库 | - |
 
 ## 建议移出「数值增量」专题的误判 / 序章（4 款）
 
@@ -122,43 +252,98 @@
 | 4364930 | [Birb](https://store.steampowered.com/app/4364930/) | 85.0%（693 评） | 《Birb》为进化+地牢+钓鱼+水族馆+多人聊天大杂烩，偏放置养成而非核心数值增量 |
 | 4343400 | [挂机修仙](https://store.steampowered.com/app/4343400/) | 86.7%（166 评） | 《挂机修仙》Steam 标签无「增量」，核心为种田炼丹炼器词条养成，应归入放置养成专题 |
 
-## 全语言 80% 以下归档池（34 款，不进入主推）
+## 全语言 80% 以下归档池（89 款，不进入主推）
 
 | AppID | 游戏名 | 全语言口碑 | 简中口碑 | 原价 |
 |---|---|---|---|---|
 | 1827980 | [Idle Spiral](https://store.steampowered.com/app/1827980/) | 79.5% (2,106) | - | 免费 |
 | 2302990 | [Vacuum Warrior - Idle Game](https://store.steampowered.com/app/2302990/) | 79.7% (1,038) | - | 免费 |
+| 3659410 | [幻兽大农场：放置好时光](https://store.steampowered.com/app/3659410/) | 78.6% (1,341) | - | ¥32 |
+| 1013320 | [火之石 – 放置点击英雄RPG](https://store.steampowered.com/app/1013320/) | 76.8% (7,687) | 75% | 免费 |
 | 1371630 | [Incremental Adventures](https://store.steampowered.com/app/1371630/) | 78.0% (888) | - | 免费 |
+| 4038990 | [Crusaders Quest : Mini](https://store.steampowered.com/app/4038990/) | 78.4% (569) | - | 免费 |
+| 3896460 | [Farlands: Tiny Harvest](https://store.steampowered.com/app/3896460/) | 79.1% (350) | - | 免费 |
+| 4126220 | [克鲁赛德战记 : 英雄之城](https://store.steampowered.com/app/4126220/) | 76.3% (2,872) | 71% | ¥30 |
 | 1369470 | [Pincremental](https://store.steampowered.com/app/1369470/) | 76.9% (745) | - | 免费 |
 | 4428630 | [My Fire Is Bigger Than Yours](https://store.steampowered.com/app/4428630/) | 77.9% (289) | - | ¥22 |
+| 3557690 | [我的动物公司](https://store.steampowered.com/app/3557690/) | 78.7% (136) | - | ¥22 |
+| 3689560 | [桌面鱼老板：放置好时光](https://store.steampowered.com/app/3689560/) | 76.9% (286) | - | ¥28 |
 | 4794170 | [Swarmslam](https://store.steampowered.com/app/4794170/) | 78.9% (90) | - | ¥22 |
+| 4282780 | [幻想放置远征队](https://store.steampowered.com/app/4282780/) | 74.7% (786) | - | ¥36 |
+| 4081590 | [方寸牌局](https://store.steampowered.com/app/4081590/) | 78.4% (88) | - | ¥22 |
 | 3552310 | [Synergism](https://store.steampowered.com/app/3552310/) | 75.1% (386) | - | 免费 |
 | 1690710 | [增量史诗英雄2 - Incremental Epic Hero 2](https://store.steampowered.com/app/1690710/) | 73.0% (2,102) | - | 免费 |
+| 5135440 | [桌面-DPS：黄昏远征队](https://store.steampowered.com/app/5135440/) | 72.8% (2,040) | 67% | 免费 |
 | 4559050 | [Idle Xanxia](https://store.steampowered.com/app/4559050/) | 77.2% (92) | - | ¥18 |
+| 3920420 | [Spacenap](https://store.steampowered.com/app/3920420/) | 79.5% (44) | - | ¥15 |
 | 4319660 | [Moon Garden](https://store.steampowered.com/app/4319660/) | 77.2% (79) | - | ¥29 |
 | 764030 | [Realm Revolutions](https://store.steampowered.com/app/764030/) | 73.3% (431) | - | 免费 |
 | 5007580 | [Path of the Incremental Cultivator](https://store.steampowered.com/app/5007580/) | 75.2% (129) | - | 免费 |
 | 4429440 | [Void Core](https://store.steampowered.com/app/4429440/) | 79.4% (34) | - | ¥15 |
 | 5097630 | [Swarm Idle](https://store.steampowered.com/app/5097630/) | 76.9% (52) | - | ¥22 |
+| 4303660 | [Wartide](https://store.steampowered.com/app/4303660/) | 76.5% (51) | - | ¥19 |
+| 3122460 | [桌面副本物语：放置好时光](https://store.steampowered.com/app/3122460/) | 70.8% (758) | - | ¥36 |
+| 3778040 | [修罗的杀阵：桌面拉面食堂](https://store.steampowered.com/app/3778040/) | 73.2% (127) | - | ¥15 |
+| 5011370 | [Lowbar Legends](https://store.steampowered.com/app/5011370/) | 74.6% (67) | - | 免费 |
+| 3590780 | [娜娜小筑](https://store.steampowered.com/app/3590780/) | 72.7% (121) | - | ¥33 |
 | 1690730 | [Incremental Cubes](https://store.steampowered.com/app/1690730/) | 69.6% (1,101) | - | 免费 |
+| 3209160 | [Grandpa's Bee Haven](https://store.steampowered.com/app/3209160/) | 78.9% (19) | - | ¥29 |
+| 3894960 | [Desktop Snail Assassin](https://store.steampowered.com/app/3894960/) | 78.9% (19) | - | 免费 |
 | 5219900 | [桌面奇点](https://store.steampowered.com/app/5219900/) | 72.9% (85) | - | ¥26 |
+| 3658030 | [Desktop Hellfarmer](https://store.steampowered.com/app/3658030/) | 75.8% (33) | - | ¥15 |
 | 3479050 | [舌尖游歌](https://store.steampowered.com/app/3479050/) | 72.3% (101) | - | ¥18 |
+| 4502210 | [Goblin Attack](https://store.steampowered.com/app/4502210/) | 72.4% (76) | - | ¥18 |
+| 4780870 | [Aleef: Desktop Pet Collector](https://store.steampowered.com/app/4780870/) | 71.2% (118) | - | ¥25 |
 | 4355950 | [Clicker Kids](https://store.steampowered.com/app/4355950/) | 71.4% (98) | - | 免费 |
+| 4892010 | [Bomb Farm](https://store.steampowered.com/app/4892010/) | 68.4% (918) | - | 免费 |
+| 5091900 | [Prigod Idle](https://store.steampowered.com/app/5091900/) | 78.6% (14) | - | ¥33 |
 | 393530 | [Insanity Clicker](https://store.steampowered.com/app/393530/) | 67.3% (3,383) | 64% | 免费 |
 | 2355250 | [Idle Biceps](https://store.steampowered.com/app/2355250/) | 70.3% (128) | - | ¥18 |
+| 4864900 | [戴森球：桌面工厂](https://store.steampowered.com/app/4864900/) | 75.0% (24) | - | ¥26 |
 | 4530340 | [点击物理 Physics Clicker](https://store.steampowered.com/app/4530340/) | 76.5% (17) | - | ¥15 |
+| 4330860 | [Desktop Nard: Dice Idle](https://store.steampowered.com/app/4330860/) | 69.9% (133) | - | ¥22 |
+| 4579750 | [Idle Knight](https://store.steampowered.com/app/4579750/) | 70.3% (101) | - | 免费 |
+| 4275130 | [My Tiny Grocery Store - Desktop Idle Supermarket Game](https://store.steampowered.com/app/4275130/) | 73.9% (23) | - | ¥22 |
+| 4565910 | [Hamster Pet: Desktop Companion](https://store.steampowered.com/app/4565910/) | 71.4% (35) | - | 免费 |
+| 2978180 | [Desktop Cat Cafe](https://store.steampowered.com/app/2978180/) | 68.9% (90) | - | ¥42 |
+| 5033210 | [Desk Top Racer](https://store.steampowered.com/app/5033210/) | 66.7% (423) | - | 免费 |
+| 3952880 | [Chill & Reel](https://store.steampowered.com/app/3952880/) | 70.5% (44) | - | ¥29 |
 | 4522510 | [Kill the Lich Idle](https://store.steampowered.com/app/4522510/) | 68.1% (119) | - | 免费 |
 | 4632540 | [Fellwood](https://store.steampowered.com/app/4632540/) | 67.5% (114) | - | ¥29 |
 | 1516490 | [CompactO - Idle Game](https://store.steampowered.com/app/1516490/) | 67.9% (81) | - | ¥15 |
+| 4255490 | [Idle Cats Dungeon](https://store.steampowered.com/app/4255490/) | 67.7% (62) | - | 免费 |
 | 4616840 | [Desk Space: Idle Spacefleet clicker](https://store.steampowered.com/app/4616840/) | 66.2% (142) | - | ¥22 |
 | 4970630 | [Beellionaire Incremental: Bee Simulator](https://store.steampowered.com/app/4970630/) | 67.1% (70) | - | ¥28 |
+| 3719580 | [我的小小花园](https://store.steampowered.com/app/3719580/) | 66.7% (75) | - | ¥12 |
+| 3326530 | [My Taskbar Farm](https://store.steampowered.com/app/3326530/) | 69.6% (23) | - | ¥18 |
+| 4307060 | [重生之我在桌面修仙](https://store.steampowered.com/app/4307060/) | 72.7% (11) | - | 免费 |
+| 4388810 | [Reptilarium](https://store.steampowered.com/app/4388810/) | 71.4% (14) | - | ¥33 |
+| 5387930 | [仙山有闲人](https://store.steampowered.com/app/5387930/) | 68.4% (19) | - | ¥15 |
+| 4296280 | [Amphibarium](https://store.steampowered.com/app/4296280/) | 68.4% (19) | - | ¥33 |
+| 4508760 | [Dinosaurium](https://store.steampowered.com/app/4508760/) | 69.2% (13) | - | ¥33 |
+| 4459990 | [摸鱼幸存者](https://store.steampowered.com/app/4459990/) | 66.7% (24) | - | ¥15 |
+| 4275000 | [Desktop Island: Idle Together!](https://store.steampowered.com/app/4275000/) | 66.7% (21) | - | ¥22 |
+| 4997960 | [FarmWings](https://store.steampowered.com/app/4997960/) | 64.6% (48) | - | 免费 |
+| 4335620 | [Lootborne](https://store.steampowered.com/app/4335620/) | 61.4% (508) | - | ¥11 |
+| 4335540 | [Lepidarium](https://store.steampowered.com/app/4335540/) | 65.2% (23) | - | ¥33 |
+| 5168580 | [Blooby Idle](https://store.steampowered.com/app/5168580/) | 66.7% (12) | - | 免费 |
 | 3360230 | [Dookie Clicker](https://store.steampowered.com/app/3360230/) | 63.6% (33) | - | 免费 |
 | 3187730 | [Clicker Clicker Clicker](https://store.steampowered.com/app/3187730/) | 61.5% (130) | - | ¥15 |
+| 3706590 | [毛茸茸食堂物语](https://store.steampowered.com/app/3706590/) | 60.4% (268) | - | ¥28 |
+| 5332430 | [Kur - Endless Descent](https://store.steampowered.com/app/5332430/) | 62.0% (50) | - | 免费 |
+| 4199070 | [Aviarium](https://store.steampowered.com/app/4199070/) | 63.0% (27) | - | ¥33 |
+| 4283650 | [悠闲采矿](https://store.steampowered.com/app/4283650/) | 61.9% (42) | - | ¥29 |
 | 4348570 | [Idle Dyson Swarm](https://store.steampowered.com/app/4348570/) | 60.2% (108) | - | 免费 |
+| 4381180 | [Coin Harvest](https://store.steampowered.com/app/4381180/) | 60.0% (105) | - | ¥18 |
+| 5194330 | [AFK - Army For Keyboard](https://store.steampowered.com/app/5194330/) | 61.9% (21) | - | ¥15 |
+| 3595460 | [售货机大亨：桌面小世界](https://store.steampowered.com/app/3595460/) | 59.5% (74) | - | ¥18 |
 | 4529260 | [无尽地下城：放置冒险](https://store.steampowered.com/app/4529260/) | 60.9% (23) | - | ¥22 |
+| 5052450 | [挂币英雄](https://store.steampowered.com/app/5052450/) | 57.9% (515) | - | 免费 |
 | 4210010 | [增量无限](https://store.steampowered.com/app/4210010/) | 57.8% (180) | - | ¥22 |
 | 4386090 | [How To Destroy A City](https://store.steampowered.com/app/4386090/) | 57.7% (111) | - | ¥22 |
+| 4181930 | [Idle Defragmenter 95](https://store.steampowered.com/app/4181930/) | 60.0% (10) | - | ¥15 |
 | 2402710 | [DPS IDLE 2](https://store.steampowered.com/app/2402710/) | 55.2% (656) | - | 免费 |
+| 4903220 | [TaskBound Saga](https://store.steampowered.com/app/4903220/) | 54.0% (63) | - | ¥13 |
 | 3993510 | [Project Chromata](https://store.steampowered.com/app/3993510/) | 53.6% (97) | - | 免费 |
 
 ## 小黑盒四篇强主题专题选题规划（每篇 10 款，总字数约 2,500–3,500 字）

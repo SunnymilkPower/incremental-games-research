@@ -689,7 +689,7 @@ def cmd_fetch(cfg, args):
             print(f"release 口径字段已补 {n} 处")
         elif part == "reviews":
             print("== fetch reviews（v3.3 分层：HTMLParser 去嵌套徽章 + 简中优先）==")
-            appids = written_appids(cfg)
+            appids = [a.strip() for a in (args.appids or "").split(",") if a.strip()] or written_appids(cfg)
             if not appids:
                 die("写名单为空：先检查 tracks_config.json")
             _run_step([
@@ -702,6 +702,39 @@ def cmd_fetch(cfg, args):
                 "--workers", workers,
                 "--appid", ",".join(appids),
             ], env, "v3 reviews_stratified")
+    return 0
+
+
+def cmd_tracks(cfg, args):
+    """按 plan 把已收录 AppID 归入赛道（幂等，不碰 master）。"""
+    tracks = load_tracks(cfg)
+    tmap = tracks.setdefault("tracks", {})
+    plan = read_json(args.assign) if args.assign else {}
+    plan = {str(k): str(v) for k, v in plan.items()}
+    if not plan:
+        die("tracks --assign <appid→赛道>.json 不能为空")
+    master = {str(g.get("appid")) for g in load_master(cfg)[1]}
+    unknown = [a for a in plan if a not in master]
+    if unknown:
+        die(f"以下 AppID 不在 master，先 fetch/ingest：{', '.join(unknown[:8])}")
+    added = {}
+    for a, tk in plan.items():
+        tv = tmap.setdefault(tk, {"title": tk, "desc": "", "appids": []})
+        ids = [str(x) for x in tv.setdefault("appids", [])]
+        if a not in ids:
+            ids.append(a)
+            added.setdefault(tk, []).append(a)
+        tv["appids"] = ids
+    write_json(pdata(cfg, "tracks_config.json"), tracks)
+    log_path = pdata(cfg, "merge_log.json")
+    log = read_json(log_path) if os.path.exists(log_path) else {}
+    log.setdefault("track_assignments", []).append(
+        {"ts": time.strftime("%Y-%m-%d %H:%M:%S"),
+         "added": {k: len(v) for k, v in added.items()}})
+    write_json(log_path, log)
+    for tk in sorted(tmap):
+        print(f"  [{tk}] {len(tmap[tk].get('appids') or [])} 款")
+    print(f"新增归属 {sum(len(v) for v in added.values())} 款：{ {k: len(v) for k, v in added.items()} }")
     return 0
 
 
@@ -854,6 +887,7 @@ def build_parser():
 
     f = sub.add_parser("fetch", help="抓取：master / reviews / annotate / all")
     f.add_argument("--part", choices=["master", "reviews", "annotate", "all"], default="all")
+    f.add_argument("--appids", default="", help="reviews 可指定 AppID 逗号列表（默认取写名单）")
     f.set_defaults(func=cmd_fetch)
 
     b = sub.add_parser("build", help="派生构建：tracks / briefs / table / all")
@@ -879,6 +913,10 @@ def build_parser():
     dr.add_argument("--strict", action="store_true")
     dr.add_argument("--skip-lint", action="store_true")
     dr.set_defaults(func=cmd_draft)
+
+    tk = sub.add_parser("tracks", help="把已收录 AppID 归入赛道（幂等）")
+    tk.add_argument("--assign", required=True, help="appid→赛道 JSON")
+    tk.set_defaults(func=cmd_tracks)
 
     k = sub.add_parser("sync-kdocs", help="同步主表到金山文档（路径来自配置）")
     k.add_argument("--input", default=None)

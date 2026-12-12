@@ -31,6 +31,8 @@ python tools/iwf.py ingest --dry-run       # 先预演待合并的 extra master�
 python tools/iwf.py ingest --plan <appid→赛道>.json   # 正式并入（写 master/tracks/reviews/merge_log）
 python tools/iwf.py fetch --part all       # 联网刷新 Steam 元数据 + 分层评论（走 tools/v3，需配置代理）
 python tools/iwf.py fetch --part annotate  # 只补 release 口径字段（released/early_access/coming_soon）
+python tools/iwf.py fetch --part reviews --appids 5019170,4729050   # 只抓指定款的分层评论（默认取写名单）
+python tools/iwf.py tracks --assign <appid→赛道>.json   # 把已收录 AppID 归入赛道（幂等，写 merge_log）
 python tools/iwf.py build                  # 重建 main_table_v3 / tracks_summary / briefs
 python tools/iwf.py lint "F:/增量游戏文章/v3-成稿"   # 批量跑 v3_lint 并汇总条目 PASS/FAIL
 python tools/iwf.py draft <v3文章.md>      # 编译本地预览与只存草稿脚本
