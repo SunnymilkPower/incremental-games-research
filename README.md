@@ -34,7 +34,10 @@ python tools/iwf.py fetch --part annotate  # 只补 release 口径字段（relea
 python tools/iwf.py build                  # 重建 main_table_v3 / tracks_summary / briefs
 python tools/iwf.py lint "F:/增量游戏文章/v3-成稿"   # 批量跑 v3_lint 并汇总条目 PASS/FAIL
 python tools/iwf.py draft <v3文章.md>      # 编译本地预览与只存草稿脚本
-python tools/iwf.py sync-kdocs [--apply]   # 金山文档同步（默认 dry-run）
+python tools/iwf.py sync-kdocs --sheet "增量精选_v3" --preset-29 --filter   # 写入新工作表（推荐先试写）
+python tools/iwf.py sync-kdocs --sheet "主表" --allow-protected --preset-29 --filter   # 原地更新受保护主表
+
+> 同步依赖 `iwf.config.json` 的 `kdocs.script`（v3_sync_kdocs.py）与 `kdocs.external_client_dir`（内含 `wps.py` + `wps_token.json`）。`iwf` 会把 `WPS_TOKEN` 环境变量指向该目录的 token；token 过期时在依赖目录跑 `python wps.py auth` 重新授权。
 ```
 
 ### fetch 底层（2026-12 起改为 v3.3 三件套）

@@ -815,8 +815,20 @@ def cmd_sync_kdocs(cfg, args):
         cmd += ["--sheet", args.sheet]
     if args.allow_protected:
         cmd += ["--allow-protected"]
+    if args.preset_29:
+        cmd += ["--preset-29"]
+    if args.filter:
+        cmd += ["--filter"]
+    if args.clear_formats:
+        cmd += ["--clear-formats"]
+    if args.no_clear:
+        cmd += ["--no-clear"]
     print(f"== sync-kdocs: {os.path.basename(inp)} -> {kd.get('url')} ==")
-    return subprocess.run(cmd).returncode
+    env = os.environ.copy()
+    tok = os.path.join(dep, "wps_token.json") if dep else ""
+    if tok and os.path.exists(tok):
+        env["WPS_TOKEN"] = tok
+    return subprocess.run(cmd, env=env).returncode
 
 
 # ---------------------------------------------------------------- CLI
@@ -872,6 +884,10 @@ def build_parser():
     k.add_argument("--input", default=None)
     k.add_argument("--sheet", default=None)
     k.add_argument("--allow-protected", action="store_true")
+    k.add_argument("--preset-29", action="store_true", help="套用 v3.3 29 列列宽与静态配色")
+    k.add_argument("--filter", action="store_true", help="写入后开启自动筛选")
+    k.add_argument("--clear-formats", action="store_true", help="清空时一并清旧格式与批注")
+    k.add_argument("--no-clear", action="store_true", help="不清空旧内容，直接覆盖写入")
     k.set_defaults(func=cmd_sync_kdocs)
     return p
 
