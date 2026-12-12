@@ -1,0 +1,124 @@
+{
+  "appid": "1814010",
+  "name": "Stuck In Time",
+  "fetched_at": "2026-12-12",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 3,
+  "pos_english": 7,
+  "neg_schinese": 1,
+  "neg_english": 7,
+  "sample_median_hours": 67.2,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 57.0,
+      "text": "2年后才发现了这款精品，看画面以为是Loop hero团队另一作品，结果并不是并且机制完全无关。给差评的很多不理解这个游戏的第一标签Idle game是什么意思：反复枯燥地刷并不是缺点而是游戏本身设置的障碍，合理安排资源（包括自己真实时间的消费）才是核心玩法。好坏之分取决于数值、节奏、内容等设计，在这些点我觉得这个游戏都做比较到位。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 171.4,
+      "text": "如果这游戏没那么神的话，我会为了那个亲完死灵法师再杀的成就给差评的"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 58.3,
+      "text": "中文没评测？ 开发组整体水平极高\n作画 音乐 程序 都是世界顶级的\n这个氛围 你可以从市面上几十年任何像素游戏找 境界比这个高的\n谜的创作团队 神的创作团队"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 76.2,
+      "text": "Suprisingly good. This is not loop hero. This is not the same dev as loop hero. Yes the loop hero devs are aware of this game and commented positively about it on twitter. It's its own thing and does a good job of it."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 129.0,
+      "text": "Like many people, I was confused when I first saw Stuck in Time. It had the exact same visual style as Loop Hero. It had \"loop\" in its name. Was it related, a sequel, the same devs? No. For some reason the game had chosen to ape the style of a completely different game, possibly hoping to ride its coattails. And then, once I played Stuck in Time, I was confused again. It wasn't a copy or clone of Loop Hero; they were nothing alike. And, more importantly, Stuck in Time was fun on its own merits. It was an interesting game without needing to resort to the tactics it did.\n\nSo that's where I started with Stuck in Time, but I'm glad to say that's not were I ended.\n\nStuck in Time is an idle/looping game about exploring and finding more and more efficient paths through a world in a single period of time before you reset to the beginning of the path once you run out of resources. It's much more "
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 46.3,
+      "text": "!!! The UI in this game still needs some QOL sugar; if you're not big into incremental, \"looping\" games, this may not be for you atm (will update this with patches) !!!\n\n!!!! THIS IS NOT A SEQUEL TO LOOP HERO --- if you're expecting loop hero style gameplay, you won't find it here lol !!!!\n\nThis is a fairly solid incremental idle game based on an idle design concept made by the One And Only STOPSIGN ( https://stopsign.github.io/idleLoops/ )\n\nThe gameplay loop is basically groundhog-day style:\n*Plan out your path\n*See how it does\n*Revise & refine\n*Repeat\n\nAs the game progresses, your paths & plans evolve; a lot of the fun comes from optimization & discovery --- different stats become more or less valuable depending on your stage of development, and fundamentally change things up.\n\nYou'll enjoy this game if you like:\n*Programming\n*Optimization\n*Watching numbers go up\n*Watching numbers go u"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 103.9,
+      "text": "Style: Heavily inspired by Loop Hero.\n\nGameplay: Absolutely nothing like Loop Hero.\n\nI really enjoyed this game, but if you are coming into this looking for another Loop Hero fix, this isn't it. This game is a \"Loop\" game but much more \"idler\" than active. If you're not interested in setting up a loop and letting it run over night you may not enjoy this."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 168.9,
+      "text": "Imagine you're running a logistics line and your drivers and factories get better at what they do over time. So you constantly fiddle with your routes to maximize profits. \n\nIt's like that, but with a poor bastard trying to break a time loop."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 273.0,
+      "text": "Downloaded this because it seemed interesting, and I don't mind an idle game. However, it quickly became one of the best games I have ever played. The sheer idea of this game is phenomenal! I've always loved the concept of time loop movies, and this game embodies that idea perfectly.\n\nI found myself just staring at my loops as I tried to optimize and explore new areas. If I could say one thing to the developers, it would be: please, please, please make another game with the same concept!\n\n5 stars!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 89.6,
+      "text": "It's a bit of a mixed bag. At its core it's a fun idle game with actual choices about how you approach requiring knowledge of the game mechanics and evolution to how you play. It's a fun unique incremental game. That's all good stuff.\n\nThe parts that need some polish are all QoL around the orders list itself. First of all, as your order list grows longer it's harder and harder to figure out where you need to make edits to explore new areas, tighten up efficiency, etc. It's just a list of arrows and three different symbols so you have to scroll through it to find where your character will be at a given point, and if your path doubles back (an efficient strat due to how tile levels work) it gets even harder. Being able to save blocks of orders as named modules would greatly mitigate that issue. A player would be able to look at a far shorter list of human readable modules then dig into the"
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 3.4,
+      "text": "前两小时挺有新鲜感，后面就是重复的刷熟练度推图，玩法单一乏味，还以为是放置游戏，没想到是个编程游戏。\n这位第一个中文评测的老兄怎么说话一股机翻味，让我怀疑好评都是刷的"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 2.6,
+      "text": "Let me begin by quoting parts of the developers \"About This Game\" description.\n\n#1 \"(IF) You like the careful planning and the thrill of exploration but hate the repetitive grind, this game is for you.\"\n#2 \"Plan your actions ahead of time, choose which path to take, who to fight, what loot to take and start the loop.\"\n#3 \"As you repeat the same action it's cost get cheaper, so be sure to check if a quicker route has become available.\"\n\nNow that's out of the way, I'll begin by saying that whoever wrote that, is either totally deluded, or never played the game they are describing. Because it's impossible. \n\nEvery sentence written there, is IMPOSSIBLE.\n\nFor example:\n\n#1: If you hate repetitive grind...\n*Points to quote #3*\n\n#2: Plan your actions ahead of time.\nLack of both adequate information and action insertion, are this games greatest issues. It is simply impossible to plan much of anyt"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.1,
+      "text": "rides loop hero's coattails while not even providing the most basic of quality of life features, like altering your loop while it's running."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.3,
+      "text": "First game I've ever refunded on steam out of 700+ games I own.\n\nGameplay is non existent, I'm a software engineer irl and I understand that the game is trying to teach kids programming at \na super basic level, however, this is not the way to do it.\n\nEach loop costs less mana, so even if you have the optimal solution the the problem, you'd have to wait hours before your solution actually works.\n\nThe developers also ripped off loop hero's aesthetics and title, causing people to buy this game thinking it's by the same developers as loop hero.\n\nInstead of buying this game, spend your money on Human Resource Machine.\n\nedit: devs got sued and were forced to change their title lmao."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 81.4,
+      "text": "The concept behind this game is every action you take costs mana and once you run out you have to reset time and try again. Every action (aka walking on a specific tile in the game world or killing a specific monster) that you perform gets easier the more times you repeat the same action, reducing the mana cost to do that thing. The object of the game is to set up grind loops until you can expand your options and eventually explore the whole game world and break the loop permanently. As it says on the tin, it's a mix of Idle Games and regular exploration RPGs.\n\nIt's a neat idea, but the execution leaves a lot to be desired. The major emphasis in this game is on the GRIND and less on the STRATEGY. There wasn't anything I wanted to do that couldn't be solved by leaving the game on over night until my character was a master at whatever I wanted to accomplish. I never really felt like my abi"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.1,
+      "text": "No, this is not connected in anyway to LoopHero. Yes, the gameplay in both are are wildly different than one another (on the face). No, this does not excuse the absolutely shameful lifting of LoopHero's aesthetic, and dumping it into this game. I'm not sure when I've seen a more blatant case of intellectual theft than is going on here. Which is sad, because what I played of the game, there is something good here, the enjoyment of which is ruined as you're constantly drawn back to LoopHero and how unlikely it is for the developer of that game to actually respond to a clear case of being ripped off as I've ever seen.\n\nSo no, can't recommend a game that is technically good, but whose developer got lazy after finishing the gameplay designed and simply aped the artwork and world from another game instead of taking the time to develop their own style."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 94.3,
+      "text": "Absolutely not. The idea is fantastic, but twice now I've lost 24+ hours of progress because the game crashes with blank error screens. It can take an hour simply to create the path. Then it crashes with a series of 50 or so blank error boxes. Nope. Nope. Nope."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.8,
+      "text": "Ended up refunding this. Do you like doing the same thing over and over again just to do a basic task with very little info given, do the same task over and over just to spend less energy to do the same task again so you can make it an inch farther and do it again. \n\nThis game is kinda like programming move right, move up, move up, attack rat, attack rat, move left, move left, interact with mana flies, move down, move down interact with alter to spend level on mana so you can prolong your run a few ticks more before needing more mana. that is just the intro of this game and each tiles you get alittle better on mana cost or whatnot on that tile. I spent about 45 mins in this game just looping so I can make it a few blocks farther and said that is enough.\n\nIf your here because looks like Loop Hero its nothing like it."
+    }
+  ]
+}

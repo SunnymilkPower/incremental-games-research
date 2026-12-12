@@ -2,7 +2,7 @@
 
 排序统一采用 **SteamDB Rating（贝叶斯平滑评分）**，彻底解决“11 篇 100% 霸榜”和“简中/全语言口径混排”两大历史缺陷。
 
-## 赛道一：长线多层转生与策略深度增量（评测 ≥100）（31 款）
+## 赛道一：长线多层转生与策略深度增量（评测 ≥100）（40 款）
 
 以多层转生、自动化构筑、几十至上千小时长线数值推进为核心的经典与硬核增量游戏。
 
@@ -11,34 +11,43 @@
 | 1 | 1454400 | [Cookie Clicker](https://store.steampowered.com/app/1454400/) | 94.71 | 96.2% (97,523) | 95%(3931) | ¥22 | ✓ | 2021 | 原库 | 10/8 |
 | 2 | 1147690 | [NGU IDLE](https://store.steampowered.com/app/1147690/) | 92.81 | 95.4% (13,972) | 92%(276) | 免费 | ✗ | 2019 | 原库 | 10/8 |
 | 3 | 1468260 | [Leaf Blower Revolution - Idle Game](https://store.steampowered.com/app/1468260/) | 91.97 | 94.0% (29,278) | 91%(250) | 免费 | ✗ | 2020 | 原库 | 10/8 |
-| 4 | 1473350 | [糯米团子历代记](https://store.steampowered.com/app/1473350/) | 91.62 | 94.4% (9,965) | 90%(829) | ¥28 | ✓ | 2023 | 原库 | 10/8 |
-| 5 | 1812820 | [Bitburner](https://store.steampowered.com/app/1812820/) | 91.52 | 94.5% (8,221) | - | 免费 | ✗ | 2021 | 补齐 | 10/8 |
-| 6 | 2471100 | [Unnamed Space Idle](https://store.steampowered.com/app/2471100/) | 88.6 | 91.8% (4,956) | 92%(588) | 免费 | ✓ | 2023 | 补齐 | 10/8 |
-| 7 | 3606890 | [Upload Labs](https://store.steampowered.com/app/3606890/) | 88.55 | 91.2% (9,400) | 90%(201) | 免费 | ✗ | 2025 | 补齐 | 10/8 |
-| 8 | 1399720 | [Antimatter Dimensions](https://store.steampowered.com/app/1399720/) | 88.41 | 91.6% (5,027) | 96%(244) | 免费 | ✗ | 2022 | 原库 | 10/8 |
-| 9 | 363970 | [Clicker Heroes](https://store.steampowered.com/app/363970/) | 87.96 | 89.3% (68,033) | 90%(6225) | 免费 | ✓ | 2015 | 原库 | 10/8 |
-| 10 | 2864890 | [Magic Research 2](https://store.steampowered.com/app/2864890/) | 86.69 | 92.8% (629) | - | ¥26 | ✗ | 2024 | 补齐 | 10/8 |
-| 11 | 1877960 | [Trimps](https://store.steampowered.com/app/1877960/) | 85.89 | 90.2% (1,619) | - | 免费 | ✗ | 2022 | 补齐 | 10/8 |
-| 12 | 346900 | [AdVenture Capitalist](https://store.steampowered.com/app/346900/) | 85.45 | 86.7% (68,118) | 78%(650) | 免费 | ✗ | 2015 | 救回 | 10/8 |
-| 13 | 610080 | [Realm Grinder](https://store.steampowered.com/app/610080/) | 84.27 | 86.7% (8,079) | 86%(361) | 免费 | ✗ | 2017 | 原库 | 10/8 |
-| 14 | 2763740 | [Revolution Idle](https://store.steampowered.com/app/2763740/) | 84.23 | 86.3% (13,847) | 67%(485) ⚠️ | 免费 | ✓ | 2025 | 救回 | 10/8 |
-| 15 | 1097410 | [Kittens Game](https://store.steampowered.com/app/1097410/) | 83.99 | 95.1% (103) | - | ¥33 | ✓ | 2026 | 原库 | 10/4 |
-| 16 | 3936270 | [不管了先把游戏做完上线 / It's Fine](https://store.steampowered.com/app/3936270/) | 83.78 | 89.2% (713) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
-| 17 | 1891700 | [Tap Ninja - Idle game](https://store.steampowered.com/app/1891700/) | 83.07 | 85.2% (11,286) | 75%(820) ⚠️ | 免费 | ✓ | 2022 | 救回 | 10/8 |
-| 18 | 2311680 | [Magic Research](https://store.steampowered.com/app/2311680/) | 82.97 | 89.3% (430) | - | ¥22 | ✗ | 2023 | 原库 | 10/8 |
-| 19 | 992070 | [Idle Wizard](https://store.steampowered.com/app/992070/) | 82.06 | 85.7% (2,023) | - | 免费 | ✓ | 2019 | 原库 | 10/8 |
-| 20 | 612020 | [Zombidle : REMONSTERED](https://store.steampowered.com/app/612020/) | 81.82 | 85.4% (1,989) | - | 免费 | ✓ | 2017 | 原库 | 10/8 |
-| 21 | 4992770 | [无限轮回：增量](https://store.steampowered.com/app/4992770/) | 80.47 | 89.9% (119) | - | ¥18 | ✓ | 2026 | 原库 | 10/8 |
-| 22 | 1482860 | [Idle Research](https://store.steampowered.com/app/1482860/) | 80.38 | 83.8% (2,093) | - | 免费 | ✗ | 2022 | 原库 | 10/8 |
-| 23 | 1593350 | [Increlution](https://store.steampowered.com/app/1593350/) | 80.34 | 84.3% (1,282) | - | ¥18 | ✗ | 2021 | 原库 | 10/8 |
-| 24 | 1910680 | [Orb of Creation](https://store.steampowered.com/app/1910680/) | 80.33 | 83.6% (2,361) | - | ¥48 | ✗ | 2026 | 原库 | 10/8 |
-| 25 | 4573090 | [米粒新世界](https://store.steampowered.com/app/4573090/) | 79.88 | 85.6% (443) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
-| 26 | 1353300 | [闲置猎手](https://store.steampowered.com/app/1353300/) | 78.96 | 80.7% (13,556) | 60%(445) ⚠️ | 免费 | ✓ | 2020 | 补齐 | 10/8 |
-| 27 | 4078200 | [矮人吞山](https://store.steampowered.com/app/4078200/) | 78.82 | 82.4% (1,468) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
-| 28 | 4009730 | [Feed the Reactor](https://store.steampowered.com/app/4009730/) | 78.16 | 82.7% (705) | - | ¥29 | ✗ | 2026 | 原库 | 10/8 |
-| 29 | 1546320 | [Your Chronicle](https://store.steampowered.com/app/1546320/) | 77.68 | 80.4% (3,186) | 67%(332) ⚠️ | 免费 | ✓ | 2021 | 补齐 | 10/8 |
-| 30 | 2843640 | [奇果工坊 (Idle Colony)](https://store.steampowered.com/app/2843640/) | 77.26 | 82.0% (577) | - | ¥26 | ✓ | 2024 | 补齐 | 10/8 |
-| 31 | 2238180 | [Idle Dice 2](https://store.steampowered.com/app/2238180/) | 75.73 | 81.0% (358) | - | 免费 | ✗ | 2023 | 原库 | 10/8 |
+| 4 | 1535560 | [Farmer Against Potatoes Idle](https://store.steampowered.com/app/1535560/) | 91.64 | 94.5% (8,666) | 92%(667) | 免费 | ✓ | 2024 | 原库 | 10/8 |
+| 5 | 1473350 | [糯米团子历代记](https://store.steampowered.com/app/1473350/) | 91.62 | 94.4% (9,965) | 90%(829) | ¥28 | ✓ | 2023 | 原库 | 10/8 |
+| 6 | 1812820 | [Bitburner](https://store.steampowered.com/app/1812820/) | 91.52 | 94.5% (8,221) | - | 免费 | ✗ | 2021 | 补齐 | 10/8 |
+| 7 | 946050 | [Soda Dungeon 2](https://store.steampowered.com/app/946050/) | 90.75 | 93.9% (6,254) | 95%(649) | 免费 | ✓ | 2020 | 原库 | 10/8 |
+| 8 | 1980530 | [Kiwi Clicker - Juiced Up](https://store.steampowered.com/app/1980530/) | 88.85 | 93.4% (1,777) | - | ¥22 | ✓ | 2022 | 原库 | 10/8 |
+| 9 | 2471100 | [Unnamed Space Idle](https://store.steampowered.com/app/2471100/) | 88.6 | 91.8% (4,956) | 92%(588) | 免费 | ✓ | 2023 | 补齐 | 10/8 |
+| 10 | 3606890 | [Upload Labs](https://store.steampowered.com/app/3606890/) | 88.55 | 91.2% (9,400) | 90%(201) | 免费 | ✗ | 2025 | 补齐 | 10/8 |
+| 11 | 1399720 | [Antimatter Dimensions](https://store.steampowered.com/app/1399720/) | 88.41 | 91.6% (5,027) | 96%(244) | 免费 | ✗ | 2022 | 原库 | 10/8 |
+| 12 | 363970 | [Clicker Heroes](https://store.steampowered.com/app/363970/) | 87.96 | 89.3% (68,033) | 90%(6225) | 免费 | ✓ | 2015 | 原库 | 10/8 |
+| 13 | 977400 | [Cell to Singularity - Evolution Never Ends](https://store.steampowered.com/app/977400/) | 87.55 | 89.3% (31,511) | 89%(4602) | 免费 | ✓ | 2021 | 原库 | 10/8 |
+| 14 | 3788420 | [Scratch Inc.](https://store.steampowered.com/app/3788420/) | 87.08 | 91.0% (2,414) | - | 免费 | ✓ | 2025 | 原库 | 10/8 |
+| 15 | 1267910 | [Melvor Idle 梅尔沃放置](https://store.steampowered.com/app/1267910/) | 86.93 | 89.1% (15,726) | 84%(3340) | ¥42 | ✓ | 2021 | 原库 | 10/8 |
+| 16 | 2864890 | [Magic Research 2](https://store.steampowered.com/app/2864890/) | 86.69 | 92.8% (629) | - | ¥26 | ✗ | 2024 | 补齐 | 10/8 |
+| 17 | 1877960 | [Trimps](https://store.steampowered.com/app/1877960/) | 85.89 | 90.2% (1,619) | - | 免费 | ✗ | 2022 | 补齐 | 10/8 |
+| 18 | 2207490 | [工业小镇：放置版](https://store.steampowered.com/app/2207490/) | 85.66 | 90.3% (1,292) | - | ¥22 | ✓ | 2024 | 原库 | 10/8 |
+| 19 | 346900 | [AdVenture Capitalist](https://store.steampowered.com/app/346900/) | 85.45 | 86.7% (68,118) | 78%(650) | 免费 | ✗ | 2015 | 救回 | 10/8 |
+| 20 | 610080 | [Realm Grinder](https://store.steampowered.com/app/610080/) | 84.27 | 86.7% (8,079) | 86%(361) | 免费 | ✗ | 2017 | 原库 | 10/8 |
+| 21 | 2763740 | [Revolution Idle](https://store.steampowered.com/app/2763740/) | 84.23 | 86.3% (13,847) | 67%(485) ⚠️ | 免费 | ✓ | 2025 | 救回 | 10/8 |
+| 22 | 1011510 | [Wizard And Minion Idle](https://store.steampowered.com/app/1011510/) | 84.22 | 89.3% (881) | - | 免费 | ✗ | 2019 | 原库 | 10/8 |
+| 23 | 1097410 | [Kittens Game](https://store.steampowered.com/app/1097410/) | 83.99 | 95.1% (103) | - | ¥33 | ✓ | 2026 | 原库 | 10/4 |
+| 24 | 3936270 | [不管了先把游戏做完上线 / It's Fine](https://store.steampowered.com/app/3936270/) | 83.78 | 89.2% (713) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
+| 25 | 1891700 | [Tap Ninja - Idle game](https://store.steampowered.com/app/1891700/) | 83.07 | 85.2% (11,286) | 75%(820) ⚠️ | 免费 | ✓ | 2022 | 救回 | 10/8 |
+| 26 | 2311680 | [Magic Research](https://store.steampowered.com/app/2311680/) | 82.97 | 89.3% (430) | - | ¥22 | ✗ | 2023 | 原库 | 10/8 |
+| 27 | 992070 | [Idle Wizard](https://store.steampowered.com/app/992070/) | 82.06 | 85.7% (2,023) | - | 免费 | ✓ | 2019 | 原库 | 10/8 |
+| 28 | 612020 | [Zombidle : REMONSTERED](https://store.steampowered.com/app/612020/) | 81.82 | 85.4% (1,989) | - | 免费 | ✓ | 2017 | 原库 | 10/8 |
+| 29 | 4992770 | [无限轮回：增量](https://store.steampowered.com/app/4992770/) | 80.47 | 89.9% (119) | - | ¥18 | ✓ | 2026 | 原库 | 10/8 |
+| 30 | 1482860 | [Idle Research](https://store.steampowered.com/app/1482860/) | 80.38 | 83.8% (2,093) | - | 免费 | ✗ | 2022 | 原库 | 10/8 |
+| 31 | 1593350 | [Increlution](https://store.steampowered.com/app/1593350/) | 80.34 | 84.3% (1,282) | - | ¥18 | ✗ | 2021 | 原库 | 10/8 |
+| 32 | 1910680 | [Orb of Creation](https://store.steampowered.com/app/1910680/) | 80.33 | 83.6% (2,361) | - | ¥48 | ✗ | 2026 | 原库 | 10/8 |
+| 33 | 4573090 | [米粒新世界](https://store.steampowered.com/app/4573090/) | 79.88 | 85.6% (443) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 34 | 1814010 | [Stuck In Time](https://store.steampowered.com/app/1814010/) | 79.62 | 83.8% (1,065) | - | ¥32 | ✗ | 2021 | 原库 | 10/8 |
+| 35 | 1353300 | [闲置猎手](https://store.steampowered.com/app/1353300/) | 78.96 | 80.7% (13,556) | 60%(445) ⚠️ | 免费 | ✓ | 2020 | 补齐 | 10/8 |
+| 36 | 4078200 | [矮人吞山](https://store.steampowered.com/app/4078200/) | 78.82 | 82.4% (1,468) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
+| 37 | 4009730 | [Feed the Reactor](https://store.steampowered.com/app/4009730/) | 78.16 | 82.7% (705) | - | ¥29 | ✗ | 2026 | 原库 | 10/8 |
+| 38 | 1546320 | [Your Chronicle](https://store.steampowered.com/app/1546320/) | 77.68 | 80.4% (3,186) | 67%(332) ⚠️ | 免费 | ✓ | 2021 | 补齐 | 10/8 |
+| 39 | 2843640 | [奇果工坊 (Idle Colony)](https://store.steampowered.com/app/2843640/) | 77.26 | 82.0% (577) | - | ¥26 | ✓ | 2024 | 补齐 | 10/8 |
+| 40 | 2238180 | [Idle Dice 2](https://store.steampowered.com/app/2238180/) | 75.73 | 81.0% (358) | - | 免费 | ✗ | 2023 | 原库 | 10/8 |
 
 ## 赛道二：短篇主动爽游 / Nodebuster 式增量（评测 ≥100）（28 款）
 

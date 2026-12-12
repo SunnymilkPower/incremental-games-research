@@ -1,0 +1,124 @@
+{
+  "appid": "3788420",
+  "name": "Scratch Inc.",
+  "fetched_at": "2026-12-12",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 5,
+  "pos_english": 5,
+  "neg_schinese": 5,
+  "neg_english": 3,
+  "sample_median_hours": 183.2,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 930.1,
+      "text": "那三个手动刮卡的成就搞毛啊，手动10000张？你知道你这游戏手动刮有多麻烦吗？\n别的都玩完了，太阳重置两遍了，没什么新内容了\n-------------------\n写了个代码解决了这个问题，现在是个好游戏了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 30.9,
+      "text": "这种游戏能够健康长久的存在新的好评......都是上班害的......"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 146.8,
+      "text": "只能说一般，一层套一层，现在玩到垄断，根本没法挂机，感觉得一直看着，玩得很累\n不能用ce\n2025.12.23 四周目，基本通关，差5000和10000开卡成就，太难完成\n\nCan only say it’s so-so—it’s layers upon layers. Now that I’ve reached the monopoly stage, I can’t idle at all. I feel like I have to keep an eye on it constantly, and playing is exhausting.\nCheat Engine (CE) is not allowed.\n2025.12.23, 4th playthrough: basically cleared the game, only missing the achievements for unlocking cards at 5000 and 10000 points—they’re way too hard to complete."
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 230.5,
+      "text": "玩了差不多半个月，好不容易到星球了，瞬间就有点不想玩了。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 219.6,
+      "text": "神作，极其成熟的数值设计，轻快的节奏，每一个周目都能明显感觉到提升，正反馈彻底拉满的增量游戏。但是这只是纯粹的增量游戏不是挂机游戏，虽然有完整的自动化但会因为频繁的转生而消失，操作多而挂机收益小，并非指出缺点，只是提个醒"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 18.4,
+      "text": "This game is really good. I lost my entire family to my gambling addiction. I have always thought about trying to gamble in real life though."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 706.2,
+      "text": "yes it took 700 hours to complete this game.\nyes you can do it in 200 as well.\nno I don't want to reconsider the choices I make in life"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 724.7,
+      "text": "When I found this game, I read through reviews to try and get a feel for it, but the reviews were absolute ass. I'll clarify what the game actually is, because nobody else who put over 100 hours into the game wants to put detail into their reviews, for some annoying reason. \n\nThis game is NOT about scratchies. The devs just picked a visual and stuck with it. It's alllllllll about the automation loop. It's pretty much an image reveal type game, like the ones that're found in mobile gaming, but it doesn't suck ass. The image reveals just so happen to be scratchies. The revealed tokens are multipliers of income, and while the tokens are just McGuffins and don't really mean anything unique, the point is to get the grid as big as you can. That's the progress, compounding multipliers. \n\nThe magnification of the base scratchie system with the automation levels are pretty much second to none. Yo"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 499.1,
+      "text": "I recommend this with an asterisk. I completed all but the last achievement (which requires you nearly fully completing a new game + run), and spent hours with it on a second screen, but while it's certainly a well made incremental, it's not a particularly good game. The farther you go in, the more painful the resets become (each new layer of the game requires a reset down to the lowest level, essentially). The gameplay itself is lacking, even for an incremental. The scratching of cards is arguably not a particularly fun gameplay mechanic, and once you've automated that (and getting the new card), then you're working to click for upgrades only, which gets ridiculous for the endless multipliers (you can't hold a click down to automatically multi upgrade, and when things snowball a bit you can be clicking hundreds of times at a stretch, or get an autoclicker).\n\nAll told I hope that Makopaz"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 89.7,
+      "text": "Do not link achievements to ratings.\n\nUpdate: I was just joking with my original comment. But the dev was nice about it and I felt bad so I had to come back and give it my real review. It is an enjoyable game."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 384.7,
+      "text": "成就党慎玩，成就党慎玩，成就党慎玩。\n5000张手动就折磨人，后面还有10000张的成就，我是成就党，所有不推荐。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 346.6,
+      "text": "开始挺有趣的，想要一直玩下去，但是很快就感到疲劳的无限重复……越来越实现自动化，收获节奏越来越快，但是就是不停重生、不停循环操作，太重复了……"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 13.5,
+      "text": "有了ai终于可以把这个折磨人手的游戏玩爽了"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 114.3,
+      "text": "5个维度的转生，但是每次转生的提升非常渺小，时间线太长而且枯燥，不推荐。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 16.0,
+      "text": "haixing wanwankankan"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 32.8,
+      "text": "Has issues with saving, and you get rewarded for reviewing which is against steams TOS"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 6.1,
+      "text": "Even though you do not technically require the review for 100% completion. Making a \"rate the game\" achievement sucks"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 248.7,
+      "text": "As incremental games go this is simply not engaging. The gameplay does not change one bit from 2 minutes in to 200 hours in. Every single new feature is just another prestige layer that resets everything you've done including previous prestige layers and makes you do everything over and over and over and over again with only modest speed boosts. It's mind numbing. Every time you have to remanage buying the same upgrades again and again and again. Your automation features get taken away repeatedly and you have to reacquire them in the next loop. Add to that the automation is broken, the game doesn't run properly in the background, and often enters an offline mode that does NOT calculate progress properly when you alt tab back to the game."
+    }
+  ]
+}

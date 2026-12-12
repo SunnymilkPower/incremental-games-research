@@ -1,0 +1,66 @@
+{
+ "ts": "2026-12-12 23:28:50",
+ "extras": [
+  "free_extra5_master.json",
+  "long_extra4_master.json"
+ ],
+ "added": [
+  {
+   "appid": "1535560",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "946050",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "977400",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "3788420",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "1011510",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "1980530",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "1267910",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "2207490",
+   "track": "long_incremental",
+   "source": "candidates"
+  },
+  {
+   "appid": "1814010",
+   "track": "long_incremental",
+   "source": "candidates"
+  }
+ ],
+ "skipped_existing": [],
+ "reviews_copied": [
+  "1535560",
+  "946050",
+  "977400",
+  "3788420",
+  "1011510",
+  "1980530",
+  "1267910",
+  "2207490",
+  "1814010"
+ ]
+}

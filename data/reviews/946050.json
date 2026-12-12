@@ -1,0 +1,124 @@
+{
+  "appid": "946050",
+  "name": "Soda Dungeon 2",
+  "fetched_at": "2026-12-12",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 8,
+  "pos_english": 2,
+  "neg_schinese": 4,
+  "neg_english": 4,
+  "sample_median_hours": 65.8,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 19.5,
+      "text": "无聊时杀时间的不二之选！ （破千层后可能会有点腻，不知是否会有新内容更新） \n之前安卓端爬到了4000层，直接用传输代码传到steam上接着玩美滋滋。\n即兴写篇小攻略，帮助带伙儿少走弯路。\n\n 进游戏第一步 点击主菜单左下角的地球图标，将语言改为“简体中文”。\n然后点击开始，右下角有个齿轮图标，点开里面有个“更多”，将“允许游戏在后台运行”改为“是”，取消全屏，之后就可以愉快地挂机辣~\n\n 阵容推荐 看自己喜好，没有硬性推荐。\n挂机的话，推荐1到2个护士，1个小偷，1个神秘，剩下全上输出（工匠或黑法）。\n\n 常用角色介绍和脚本推荐 工匠 \n初始技能“钉住”能对敌方单体造成2倍攻击力的物理伤害，解锁4倍伤害后为最强单体输出，而且仅耗2点蓝，打boss推图都好用。\n25级解锁“下三次攻击百分百暴击”的技能，耗蓝高还浪费一回合，伤害收益也不如“钉住”，很鸡肋。\n脚本推荐：无脑使用“钉住”。靠神秘回蓝。\n\n 护士 \n初始技能“急救”只能给一个队友用（不能是自己），能一次把血回满。\n25级解锁“小组治疗”，对象是整个团队（包括自己），但回血量只与推塔层数挂钩（不与角色攻击力挂钩）且量少，实测推到4000层只有100出头的回血量，此时怪物伤害都成百上千，这点回复根本不够看。\n所以前期挂机用默认脚本就行，但推到中后期一定要换脚本。\n脚本推荐：当盟友生命小于60％时使用 “急救”，不使用“小组治疗”，其他情况使用“最强单目标攻击”。靠神秘回蓝。\n（由于“急救”不能用于自我治疗，建议装备 军刀+信号灯护盾镶闪避宝石+Karuta，带闪避宠物，闪避最高可达76％，万一被打中可靠自动回血回上来）\n\n 神秘 \n初始技能“折磨”是群体魔法伤害，黑法也有群伤且伤害还比她高。\n25级解锁“充电”，耗30点蓝，整个团队在之后的8回合内每3回合回复17点蓝（固定17点，不跟任何属性挂钩）。团队的蓝量永动机，挂机神技。\n脚本推荐：当盟友魔法值小于30％时使用“充电”，敌人团队还活着大于2时使用“最强群体攻击”，其他情况使用“最强单目标攻击”。\n\n 小偷 \n初始技能“偷盗”，从一个敌人身上偷取金币物品，但没"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 144.9,
+      "text": "如何无脑上800层\n\n把神秘练到25级\n\n然后人物选择\n 木匠 木匠 木匠 神秘 木匠 医生\n\n脚本编辑：\n敌人 不是矿石 钉住 \n盟友 魔法值 < 70% 充电\n自我 生命< 60% 自我治疗\n盟友 生命< 60% 小组治疗\nps：注意脚本应用需要点击左上角的书—选择角色—看到右下方的脚本值来确认使用。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 180.0,
+      "text": "这次2代的奶妈非常逆天 5奶妈+1神秘 神秘脚本设置无脑回蓝 赤手空拳6次元手撕500层"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 39.5,
+      "text": "前排提示！！！！！！！！！\n因为游戏不后台运行给差评的，去设置里改!!!!\n右下角设置→更多...→允许游戏在后台运行\n分辨率调低，取消全屏，关闭声音。就可以愉快的在后台挂着了！\n自己不研究就怪游戏不行，弟弟行为！\n\n关于脚本：\n竞技场点进去，正下方有个“苏打水脚本”，这个就是了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 6.0,
+      "text": "设置语言在进入游戏左下角 那个EN 点开可以换中文\n\n礼包20块，包含升级中的显血、满级金币继承和300瓶盖，这300明显是让你买加速的。这几个都是中后期可以免费攒出来，尤其是如果你开加速的话，提升极大，购买的话能节省不小于20小时吧大概。如果是买断制的，这20块就是这个游戏的定价，有钱的可以捧个钱场\n\n大体上跟一代没差别，多了合成和人物经验养成，肝度略升。ui甚至是退步的，我认为一代都在一个框里更好，二代卷轴式的改动莫名其妙还不方便。最大的改变其实是脚本，点开左上角的角色栏，你可以给每个职业分别编辑行动方案，这就让自动战斗有了非常强大的进步，可操作的上限比一代高多了"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 766.5,
+      "text": "作为soda dungeon的下一部作品，soda dungeon 2实际上在boss设计上面差了不少 很难想象以前每100层的boss都要狠狠的考虑队伍配置与手动操作了 。\n但其在后期内容上下了更多的功夫，无论是在1.09版本增加的镀层系统，1.1版本增加的头目速攻（br）模式，和1.2版本的原始地界 这个更新可太大了，新词条新物品新角色 ，让刷刷刷的过程更具快乐。\nsoda dungeon作为我在小学五年级时就玩过的游戏 手游 ，本作也在我眼中有不小的滤镜吧 在高三时也狠狠刷过soda dungeon 2就是了 \n作为由一个人开发的游戏，其已经相当优秀了，不过已经有两年没有更新了 大概不会修复晚餐男孩的bug了 ，图鉴满不了了，难受。目前的内容也相当完备，把这里作为结局似乎也不错，\n我是很喜欢的，同样也写了我的第一篇steam指南。\n如果它有帮到你，也在这里感谢你喜欢soda dungeon 2这款游戏。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 123.7,
+      "text": "我就守着这个页面刷新了一整天。终于等到了。\n-------------------------------------------------------------------\n一转选加攻\n二转选加血\n三转选加钱\n-------------------------------------------------------------------\n女猎人是垃圾！实测技能无效。\n测试流程：\n招6个，调频攻击，样本都是37\n从1楼开爬，一二三号都能收到很多魂，打到200多层，一二三号攻击那些早就收过魂的敌人攻击依然是37\n结论分支一：可能是37的基数低了，而收魂加的攻击太低太低，不足以体现，等到10转以后有无尽模式，伤害基数上来了再试。目前这技能无实际效果。\n结论分支二：可能加的魂是在进入地牢之前结算的，需要重开一局。一样的配置一样的装备，还是同样的37攻击，重开后从1楼爬到扑街快300层的地方，攻击依然37。结论女猎人是垃圾！浪费钱买饮料！"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 1294.9,
+      "text": "我目前已经打过了1000层，应该说是打过了而目前的所有BOSS。我在此主要与一代来进行对比。\n首先是整体上，画面要比一代好得多，动画更丰富，画面更精美；音乐不错，但我个人觉得没有一代那么激动人心了，但是特别的是BOSS战音乐是一代的REMIX版本，听着还是很舒服的；翻译是一定有错误的，比如人物矿工叫矿业公司，铁匠铺里面升级叫做关卡物品，不过整体上说没什么大问题，不影响理解。\n之后是细节方面，剧情没有一代那么鬼畜了，起码你不是懦夫，而是逃离灾难之后再在变强后返回进行斗争的；人物个人觉得没有很大差别，只要还是一代人物的一些微调，不过其中有一点很特别，神秘是唯一一个能够回魔和让队友回魔的人，二代不再有能够回魔的遗物，所以战斗时必须带神秘；战斗机制没有变化，依然是回合制战斗，但是在回魔回血和中毒燃烧进行计算时就不再是每回合结束时来算了，我猜测可能是根据进行行动的次数，比如进行五次攻击后判定一次（包括敌人），敌人依然有可能进行偷袭，而且骑士在二代变为了女猎人，不能再防止偷袭，但是偷袭不再是敌人每个人来一下，而是只有敌人其中一个进行一次攻击，传送门现在有三个而且有一个是需要钥匙的，而且很可能是会坑你的，但是钥匙打开的一定是好的，可以在魔法师那里进行设置（按键设置），同时在竞技场内能够设置苏打水脚本，优化战斗策略，但是每个选项只会有一个限定条件，而且项与项之间是“或”的关系，所以某些技能会很难设置，比如神秘的回魔技能充电，首先想到的是当团队的魔量不够的时候使用，但由于这个技能不是瞬间回魔而是每回合回魔，而且每次只能回复8点，如果有的人物用了超过8点的技能，那么下一回合神秘又会用一次这个技能，但是一点用都没用；装备获取方面，一代装备全靠打，但是二代出现了材料，拓展了可合成装备的同时，也使直接战斗掉落的东西减少了，战斗现在更难得到好装备了，而且有一些装备必须通过合成来得到，只不过每次得到材料都只能得到一个，确实太少了，特别是某些材料本身就很难得的时候,铁匠那里会卖一些材料但种类不多，而且数量有限，现在还出现了宝石，有宝石槽的装备可以安装，可以明显提升属性；现在的金钱获取和精髓获取可能比原"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 922.0,
+      "text": "Soda Dungeon 1 is one of the best idle/semi-idle games I've ever played. I was somewhat heavily involved in the beta for #2 and I have been waiting half a year for it to come out.\n\nThe dev is a great guy. Has a wife and kid or two. He's worked hard on this fantastic game and I'm really happy to be able to play the full game now. It's going to be great. If you like silly RPG's and/or idle-games (you only really need to idle at the end game stuff) give it a try, support a nice indie dev, and have some fun guzzlin' some sodas."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.5,
+      "text": "Please add a borderless fullscreen option."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 27.6,
+      "text": "左右滑动操作不喜欢，不如一代简洁高效\n系统有一定优化，但是动画速度没有一代快\n比一代 氪金的提示在更显眼的位置\n不过现在仍在更新"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 26.3,
+      "text": "我就差一个肉就能升到满级厨房了，我刷了一遍一遍又一遍，澡都不洗了就在那里刷肉，为什么不出？？为！什！么！\n\n这玩意是神器吗？？作者，我诅咒你的外卖必少一双筷子！！\n\n苏打地牢1 挺好玩的，反反复复玩了很多次，但是2太让我失望了，画风感觉更幼稚了，UI也是奇奇怪怪的，合成物品完全就是折磨玩家，前期的道具怎么就能比1代少了那~~么多呢？你怎么不把回血护符也删了呢？？\n\n可能你的画画水平是进步了，但其他内容是一直在恶心我\n（脚本也是一大进步，但我玩的开心吗？并没有）"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 113.8,
+      "text": "傻逼游戏 在手机上说是更新会影响存档 然后在手机上的游戏存档没了 电脑上的存档是很久以前的 进度比我手机上的落后很多 傻逼游戏连玩家存档都管理不好👎🏻👎🏻👎🏻"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 39.7,
+      "text": "这游戏我怀疑是不是在用我电脑挖矿，玩完开别的游戏就卡"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 125.5,
+      "text": "TLDR: I just can't understand why so many idle games insist that you leave them running overnight in order to get anywhere. \n1. When I was playing through the main story of this game, I actually felt quite positively about it. The writing is likeably goofy, there are a couple of mildly interesting build decisions to make, and the microtransactions are extremely reasonable and unintrusive for a \"free-to-play\".\n\n2. But the moment I reached the end game, my good will fell off a cliff. There's no paywall, nor any skill-gate, it's just a time wall that you can't possibly get through unless you're comfortable leaving this game running for hundreds of hours while you do other stuff. There's a slight nod towards \"offline progression\" of course, but it's so pathetically minor that it's actually kind of insulting rather than helpful.\n\n3. If you're looking for a relatively short idle/incremental ga"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 10.9,
+      "text": "I enjoyed the first Soda Dungeon, so was happy to see this one, but it's pretty much the same game and it gets really tedious fast. If you don't mind soul destroying repetitive grind, you will like this. But I feel like I've already served my sentence in the first game, so I'm gonna pass on this one."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 3.9,
+      "text": "Played Soda Dungeon 1 to 100%, was expecting some sort of innovation on this one, but it feels exactly the same, don't want to re-grinding it again if there is nothing new to it. It's still a good game, just not the sequel i was hoping for."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 92.0,
+      "text": "Was fine for a minute, not amazing but something to pass time for. Then it just became me leaving my computer and not really caring about the game at all. Nothing amazing, no real connection or depth."
+    }
+  ]
+}

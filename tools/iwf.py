@@ -561,7 +561,7 @@ def cmd_build(cfg, args):
         if part in ("tracks", "briefs"):
             print("== build tracks + briefs ==")
             mod = load_script(os.path.join(scripts, "build_tracks_and_briefs.py"), {
-                "ROOT": cfg["data_dir"],
+                "ROOT": cfg["repo_dir"],
                 "MASTER_PATH": pdata(cfg, "master.json"),
                 "TRACKS_PATH": pdata(cfg, "tracks_config.json"),
                 "REV_DIR": pdata(cfg, "reviews"),
@@ -571,7 +571,7 @@ def cmd_build(cfg, args):
         elif part == "table":
             print("== build main_table_v3 ==")
             mod = load_script(os.path.join(scripts, "build_main_table_v3.py"), {
-                "ROOT": cfg["data_dir"].rsplit(os.sep, 1)[0],
+                "ROOT": cfg["repo_dir"],
                 "DATA": cfg["data_dir"],
                 "BACKUP_FULL": pdata(cfg, "backups", "kdocs_main_829_with_appids.json"),
                 "HIST_CACHE": pdata(cfg, "_cache_hist_all.json"),

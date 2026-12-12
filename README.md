@@ -5,10 +5,10 @@
 ## 核心入口
 
 - **分赛道榜单与四篇小黑盒专题规划**：`data/tracks_summary.md`（按长线多层转生 / 短篇主动爽游 / 桌面常驻伴侣 / 冷门观察池 清晰分轨）
-- **硬门禁质检报告**：`data/validation_report.md`（110 款候选池：0 重复、0 错配、0 评论样本告警）
-- **单一真源与总表**：`data/master.json`、`data/catalog_all.csv`、`data/steam_games.md`
+- **硬门禁质检报告**：`data/validation_report.md`（119 款候选池：0 重复、0 错配、0 评论样本告警）
+- **单一真源与总表**：`data/master.json`（119 款）、`data/catalog_all.csv`、`data/main_table_v3.tsv`、`data/tracks_summary.md`
 - **金山文档同步就绪 TSV**：`data/kdocs_incremental_v3.tsv`（配合 `docs/09-金山文档表格重构方案.md` 使用）
-- **标准化“玩法优先”原始资料包**：`briefs/<appid>.md`（73 份，含清洗后商店简介 + 分层带时长好评/差评原文）
+- **标准化“玩法优先”原始资料包**：`briefs/<appid>.md`（81 份，含清洗后商店简介 + 分层带时长好评/差评原文）
 
 ## 工作流文档（docs/）
 
@@ -20,15 +20,23 @@
 - **`docs/08-毒舌审校提示词-v3.md`**：独立上下文六条硬红线质检
 - **`docs/09-金山文档表格重构方案.md`**：公开主表 16 列方案与安全写回流程
 
-## 一键刷新流水线（tools/v2/）
+## 统一入口 `tools/iwf.py`（唯一维护入口，2026-12 起）
+
+路径全部集中在 `tools/iwf.config.json`；旧脚本（`tools/v2/`、`../workflow-v2/scripts/`）保留为历史归档，不再直接改。
 
 ```bash
-python tools/v2/build_candidates.py
-python tools/v2/fetch_steam_master.py
-python tools/v2/fetch_reviews_stratified.py
-python tools/v2/validate_master.py
-python tools/v2/build_tracks_and_briefs.py
+python tools/iwf.py status                 # 看板：master/成稿/评论/主表/分赛道计数与漂移
+python tools/iwf.py doctor                 # 硬门禁：0 HARD 才可继续；WARN 只提示
+python tools/iwf.py ingest --dry-run       # 先预演待合并的 extra master（含评论样本核对）
+python tools/iwf.py ingest --plan <appid→赛道>.json   # 正式并入（写 master/tracks/reviews/merge_log）
+python tools/iwf.py fetch --part all       # 联网刷新 Steam 元数据 + 分层评论
+python tools/iwf.py build                  # 重建 main_table_v3 / tracks_summary / briefs
+python tools/iwf.py lint "F:/增量游戏文章/v3-成稿"   # 批量跑 v3_lint 并汇总条目 PASS/FAIL
+python tools/iwf.py draft <v3文章.md>      # 编译本地预览与只存草稿脚本
+python tools/iwf.py sync-kdocs [--apply]   # 金山文档同步（默认 dry-run）
 ```
+
+doctor 红线：主键重复 / URL 错配 / 抓取失败 / 缺字段 / 成稿已写但真源漏登记 / tracks 幽灵 AppID / ≥80% 且 ≥100 评未分池 / 主表有数但 master 未收录。
 
 ## 本次 v3.0 重构修复的关键历史缺陷
 
