@@ -312,7 +312,7 @@ def cmd_doctor(cfg, args):
     add("HARD" if untracked_high else "PASS", "master_untracked_high",
         f"master 中 ≥80% 且 ≥100 评却未分赛道 {len(untracked_high)} 款（漏分池）", untracked_high)
     add("WARN" if untracked_low else "PASS", "master_untracked_low",
-        f"master 中未分赛道 {len(untracked_low)} 款（低分过滤池/待定，非阻塞）", untracked_low)
+        f"master 中未分赛道 {len(untracked_low)} 款（low_score_filtered 低分过滤池/待定，非阻塞）", untracked_low)
 
     # 4. 主表 ↔ master
     if table:

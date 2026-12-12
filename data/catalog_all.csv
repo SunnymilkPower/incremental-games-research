@@ -4,7 +4,7 @@
 3370870,Berry Bury Berry,short_active,orig_repo,game,2026,False,33.0,True,9993,98.0,94.96,,,,False,False,False,0,https://store.steampowered.com/app/3370870/
 1454400,Cookie Clicker,long_incremental,orig_repo,game,2021,False,22.0,True,97546,96.2,94.71,3931,95.0,-1.2,False,False,False,1,https://store.steampowered.com/app/1454400/
 3107330,Nodebuster,short_active,backfill_2024_short,game,2024,False,15.0,False,14320,97.2,94.59,,,,False,False,False,0,https://store.steampowered.com/app/3107330/
-1275670,Outcore: Desktop Adventure,desktop_idle,desktop_shell_backfill_20261213,game,2022,True,0.0,True,20528,96.9,94.51,1901,98.0,1.1,False,False,True,3,https://store.steampowered.com/app/1275670/
+1275670,Outcore: Desktop Adventure,excluded_misclassified,desktop_shell_backfill_20261213,game,2022,True,0.0,True,20528,96.9,94.51,1901,98.0,1.1,False,False,True,3,https://store.steampowered.com/app/1275670/
 3361470,Digseum,short_active,backfill_2024_short,game,2024,False,15.0,False,8296,97.5,94.38,,,,False,False,False,0,https://store.steampowered.com/app/3361470/
 2666510,Rusty's Retirement,desktop_idle,backfill_2024_desktop,game,2024,False,29.0,True,14498,96.4,93.81,3626,95.0,-1.4,False,False,False,1,https://store.steampowered.com/app/2666510/
 3372980,摩天法师塔 Tower Wizard,short_active,orig_repo,game,2025,False,15.0,True,9438,96.5,93.55,,,,False,False,False,0,https://store.steampowered.com/app/3372980/
@@ -36,7 +36,7 @@
 363970,Clicker Heroes,long_incremental,orig_repo,game,2015,True,0.0,True,68034,89.3,87.96,6225,90.0,0.7,False,False,False,6,https://store.steampowered.com/app/363970/
 3313310,Fishing The Abyss,desktop_idle,desktop_shell_backfill_20261213,game,2024,False,29.0,True,437,95.2,87.95,,,,False,False,False,1,https://store.steampowered.com/app/3313310/
 3772810,Desktop Defender,desktop_idle,desktop_shell_backfill_20261213,game,2025,False,22.0,True,1846,92.3,87.91,,,,False,False,False,0,https://store.steampowered.com/app/3772810/
-5019170,桌面杀虫,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,22.0,True,149,98.7,87.89,,,,False,False,True,1,https://store.steampowered.com/app/5019170/
+5019170,桌面杀虫,short_active,desktop_shell_backfill_20261213,game,2026,False,22.0,True,149,98.7,87.89,,,,False,False,True,1,https://store.steampowered.com/app/5019170/
 2619650,魔釜小女巫,short_active,backfill_2025_short,game,2025,False,58.0,True,1774,92.3,87.88,,,,False,False,False,1,https://store.steampowered.com/app/2619650/
 3121470,色度零 Chroma Zero,excluded_misclassified,backfill_2025_long,game,2024,False,39.0,True,339,95.6,87.69,,,,False,False,False,1,https://store.steampowered.com/app/3121470/
 4729050,摸鱼火车 Vibe Train,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,28.0,True,175,97.7,87.65,,,,False,False,False,0,https://store.steampowered.com/app/4729050/
@@ -58,7 +58,7 @@
 5048740,西西弗斯放置（Sisyphus Idle）,watchlist_low_sample,orig_repo,game,2026,False,15.0,True,59,100.0,85.42,,,,False,True,True,0,https://store.steampowered.com/app/5048740/
 346900,AdVenture Capitalist,long_incremental,orig_repo,game,2015,True,0.0,False,68192,86.7,85.37,651,78.0,-8.7,False,False,False,1,https://store.steampowered.com/app/346900/
 3694480,A Game About Feeding A Black Hole,short_active,backfill_2025_short,game,2025,False,29.0,True,3924,88.5,85.32,259,78.0,-10.5,False,False,False,1,https://store.steampowered.com/app/3694480/
-3035500,架空地图模拟器,desktop_idle,desktop_shell_backfill_20261213,game,2024,False,27.0,True,4561,88.0,84.98,1960,91.0,3.0,True,False,False,0,https://store.steampowered.com/app/3035500/
+3035500,架空地图模拟器,excluded_misclassified,desktop_shell_backfill_20261213,game,2024,False,27.0,True,4561,88.0,84.98,1960,91.0,3.0,True,False,False,0,https://store.steampowered.com/app/3035500/
 4628250,How to Grow Your Sausage,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,10.99,False,141,95.0,84.9,,,,False,False,False,0,https://store.steampowered.com/app/4628250/
 4397220,My Little Ranch,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,25.0,True,52,100.0,84.87,,,,False,False,True,0,https://store.steampowered.com/app/4397220/
 3158070,死线勇者,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,19.99,True,78,97.4,84.7,,,,True,False,True,0,https://store.steampowered.com/app/3158070/
@@ -78,7 +78,7 @@
 3751430,Pocket Gecko,watchlist_low_sample,desktop_shell_backfill_20261213,game,2025,False,18.0,False,53,98.1,83.63,,,,False,False,True,0,https://store.steampowered.com/app/3751430/
 3681780,小微怪,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,22.0,True,62,96.8,83.34,,,,False,False,True,0,https://store.steampowered.com/app/3681780/
 3767740,Outhold,short_active,backfill_2025_short,game,2025,False,24.99,True,2159,87.0,83.32,,,,False,False,False,0,https://store.steampowered.com/app/3767740/
-4885010,Daymark,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,18.0,True,139,92.8,83.14,,,,False,False,True,0,https://store.steampowered.com/app/4885010/
+4885010,Daymark,excluded_misclassified,desktop_shell_backfill_20261213,game,2026,False,18.0,True,139,92.8,83.14,,,,False,False,True,0,https://store.steampowered.com/app/4885010/
 5278050,Fish Wrangler,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,True,0.0,False,71,95.8,83.14,,,,False,True,True,0,https://store.steampowered.com/app/5278050/
 1891700,Tap Ninja - Idle game,long_incremental,orig_repo,game,2022,True,0.0,True,11289,85.2,83.08,820,75.0,-10.2,False,False,False,4,https://store.steampowered.com/app/1891700/
 2311680,Magic Research,long_incremental,orig_repo,game,2023,False,22.0,False,430,89.3,82.97,,,,False,False,False,0,https://store.steampowered.com/app/2311680/
@@ -98,7 +98,7 @@
 4353610,My Pocket Paradise,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,10.0,True,26,100.0,81.46,,,,False,False,True,0,https://store.steampowered.com/app/4353610/
 4681680,Cat Caffeine,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,22.0,True,26,100.0,81.46,,,,False,False,True,1,https://store.steampowered.com/app/4681680/
 5009270,Daily Botanica,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,True,0.0,True,45,95.6,81.17,,,,False,True,True,6,https://store.steampowered.com/app/5009270/
-5001630,嘉豪,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,13.0,True,277,88.1,81.09,,,,False,True,False,5,https://store.steampowered.com/app/5001630/
+5001630,嘉豪,excluded_misclassified,desktop_shell_backfill_20261213,game,2026,False,13.0,True,277,88.1,81.09,,,,False,True,False,5,https://store.steampowered.com/app/5001630/
 5508060,再来亿竿,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,22.0,True,94,91.5,80.96,,,,False,True,False,0,https://store.steampowered.com/app/5508060/
 3244210,Chonkers,desktop_idle,desktop_shell_backfill_20261213,game,2024,False,22.0,False,542,86.3,80.89,,,,False,False,False,0,https://store.steampowered.com/app/3244210/
 3098750,Dino Market,watchlist_low_sample,desktop_shell_backfill_20261213,game,2024,False,22.0,False,52,94.2,80.84,,,,False,False,True,0,https://store.steampowered.com/app/3098750/
@@ -122,7 +122,7 @@
 3979710,Cafe Cafe: Idle Bird Collector,watchlist_low_sample,desktop_shell_backfill_20261213,game,2025,False,22.0,False,67,91.0,79.52,,,,False,False,True,0,https://store.steampowered.com/app/3979710/
 3745020,虫族幸存者：无尽围攻,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,22.0,True,27,96.3,79.32,,,,False,False,True,0,https://store.steampowered.com/app/3745020/
 4592560,Ratalorica,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,True,0.0,False,27,96.3,79.32,,,,False,False,True,0,https://store.steampowered.com/app/4592560/
-4613890,Lazy Kickers,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,15.0,False,100,89.0,79.28,,,,False,False,True,0,https://store.steampowered.com/app/4613890/
+4613890,Lazy Kickers,long_incremental,desktop_shell_backfill_20261213,game,2026,False,15.0,False,100,89.0,79.28,,,,False,False,True,0,https://store.steampowered.com/app/4613890/
 2452240,Desktop Mark,desktop_idle,desktop_shell_backfill_20261213,game,2023,True,0.0,True,113,88.5,79.24,,,,False,False,True,1,https://store.steampowered.com/app/2452240/
 3070310,Tiny Fishing Club,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,18.0,True,26,96.2,79.04,,,,False,True,True,1,https://store.steampowered.com/app/3070310/
 1353300,闲置猎手,long_incremental,backfill_classic_long,game,2020,True,0.0,True,13564,80.7,78.96,445,60.0,-20.7,False,False,False,0,https://store.steampowered.com/app/1353300/
@@ -166,7 +166,7 @@
 3904080,海钓物语：猫小暖旅记,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,22.0,True,20,95.0,77.0,,,,False,False,True,0,https://store.steampowered.com/app/3904080/
 2422470,Emojis vs Zombies,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,18.0,True,20,95.0,77.0,,,,False,False,True,0,https://store.steampowered.com/app/2422470/
 3395760,鱼我一起: 水愈时光,desktop_idle,desktop_shell_backfill_20261213,game,2025,False,39.0,True,176,84.1,76.91,,,,True,False,False,0,https://store.steampowered.com/app/3395760/
-3723680,你的另一个老婆,desktop_idle,desktop_shell_backfill_20261213,game,2025,False,16.0,True,164,84.1,76.8,,,,False,False,False,1,https://store.steampowered.com/app/3723680/
+3723680,你的另一个老婆,excluded_misclassified,desktop_shell_backfill_20261213,game,2025,False,16.0,True,164,84.1,76.8,,,,False,False,False,1,https://store.steampowered.com/app/3723680/
 1827980,Idle Spiral,below80_archive,orig_repo,game,2022,True,0.0,True,2106,79.5,76.58,,,,False,False,False,13,https://store.steampowered.com/app/1827980/
 4558350,Roll with Splonk,watchlist_low_sample,orig_repo,game,2026,False,19.0,True,11,100.0,76.34,,,,False,False,False,1,https://store.steampowered.com/app/4558350/
 4320620,Delegatory,watchlist_low_sample,orig_repo,game,2026,False,26.0,False,11,100.0,76.34,,,,False,False,True,0,https://store.steampowered.com/app/4320620/
