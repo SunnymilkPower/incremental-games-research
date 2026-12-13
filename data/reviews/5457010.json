@@ -1,0 +1,71 @@
+{
+ "appid": "5457010",
+ "name": "777勇者 ～逆时之人～",
+ "fetched_at": "2026-12-13",
+ "pos_count": 10,
+ "neg_count": 0,
+ "sample_median_hours": 120.2,
+ "positive": [
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 114.6,
+   "text": "bug：成就58、82、116 没有开启魔像也无法完成，已大退游戏重进，并且来到新的区域，进度条已满但还是无法弹出成就\n\n建议可以添加一个（隐藏已满级的属性强化）吗？并且把成就都改成挂机也可以获得"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 146.4,
+   "text": "好玩，上头，但是能不能把所有成就都允许自动战斗时解锁，不然也太疲劳了"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 12.4,
+   "text": "迷你模式的警报音是要吓死人么？这不是小钢珠游戏么？能不能换几个比较正常的提示音？？"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 429.9,
+   "text": "全成就发在小黑盒了，实在看不懂提示可以去翻"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 213.1,
+   "text": "I have no idea how i came to an almost asian only community , but i really enjoy this game so far . \ncan recommend"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 483.9,
+   "text": "Genuinely one of the best games I've played. It's so little, but so much, while just playing Pachinko pretty much. While I hate irl Pachinko, this game is really fun to just have up in the background and check up on once in a while, or read the story when it's time to read for a minute"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 125.7,
+   "text": "100% worth the money. This is crack"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 6.8,
+   "text": "There is very little input from the player, you spend points on upgrades and change equipment, and plot a skill tree, you press space/click mouse at key moments but, other than that, the game mostly plays itself, it is literally an idle game.\n\nThe game has a story which is cute and a little tongue-in-cheek, along with the nice pixel art and really great music. If you like flashy pixel art Idle games with a very minor bit of RPG mechanics this is a pretty great game."
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 22.5,
+   "text": "This is a great idle game to run from time to time with crazy dopamine hits"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 83.8,
+   "text": "A surprisingly unique take on the \"Pachinko RPG\" subgenre. It is a bit hard to describe, so I suggest you play it yourself first."
+  }
+ ],
+ "negative": []
+}

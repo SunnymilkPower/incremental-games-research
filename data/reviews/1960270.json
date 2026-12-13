@@ -1,0 +1,120 @@
+{
+ "appid": "1960270",
+ "name": "Lootun",
+ "fetched_at": "2026-12-13",
+ "pos_count": 10,
+ "neg_count": 8,
+ "sample_median_hours": 23.5,
+ "positive": [
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 297.1,
+   "text": "提供一个自己搞的汉化\n百度盘/s/19wfVpZblUpCUWVY50tQ8Gg\n提取码：pmcb\n\n2024.5.9 陆续对一些汉化疏漏进行了更新，包括错字和因为文本缺失导致对话框显示不出等\n建议此前下载过汉化的统一更新下\n\n自己手翻，禁止用于商业用途\n注意事项：\n\n更新到最新版本后进入游戏，在右上角打开语言文件夹，放入汉化文件，随后回到游戏选择simplifiedChinese，重启游戏即可\n发现问题可在此反馈。\n\n译注：游戏中存在按照数值加减增加的Increased 和按照乘法运算的More 两种计算方法\n为了区分，汉化统一使用 增加/减少代表Increased ,用提高/降低代表More\n\n----------------------------------------------------------------------------------------------------------\n2024.11.14\n更新了1.1汉化，统一版本\n(提取码没错，出现问题的自己检查下)\n\n----------------------------------------------------------------------------------------------------------\n2025.2.23\n发布到创意工坊"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 27.4,
+   "text": "我们需要中文\nWe need Chinese"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 67.7,
+   "text": "中文汉化文件\nhttps://drive.google.com/file/d/15BRQKk4-TJrojJibDULhY8L-RO0Gt98k/view?usp=sharing\n\n使用方法：\n放入游戏目录下的语言文档 ...\\Lootun\\Languages\n主菜单右上角更换语言"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 77.0,
+   "text": "有些复杂，很需要中文，如果不考虑添加中文请说明"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 335.9,
+   "text": "制作组，看的这条评论的话，我教你们一招，把那个汉化哥们招安，出个中文版，信不信这游戏的销量少说翻十倍。当然如果你们执意不出汉化，不想挣钱的话当我没说。"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 0.5,
+   "text": "本游戏已被taptap官方推荐制作组抄袭"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 11.0,
+   "text": "we need chinese！！！\n我们需要中文"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 29.1,
+   "text": "系统好复杂。一般放置没中文根本不在乎，但这游戏..没中文的话各种技能build实在是搞不懂。\n我们需要中文\nWe need Chinese\n\n全成就了，无比希望最后再出一个爬塔系统，越爬装等越高。现在的装等不过瘾。"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 92.8,
+   "text": "问了开发者关于语言问题他的回答是《我计划尝试添加对几种语言的支持，或者在完全发布后不久。\n我也在做一个自定义语言文件系统，允许玩家在没有官方本地化的情况下添加自己的语言。》\n估计中文快了"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 11.0,
+   "text": "尝试了汉化,其他字体显示中文正常,但只要是备注字体中文全是都是显示方块,去C#源码看了下发现应该是游戏使用textMeshPro字体造成的,这种字体不兼容中文,对于跨国语言不是很支持,需要自己制作中文包,捣鼓了一天还是搞不了,有大佬搞下么!"
+  }
+ ],
+ "negative": [
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 19.7,
+   "text": "实际上就是一个常见的挂机游戏，和很多国产劣质换皮的区别是ui没有那么土鳖，游戏后期由于增加了太多种强化方式，使得刷图难度增加，如果不抄作业和版本强势bd，仅仅为了角色扮演的话就是无法进行终局内容，而上限很低（武器防具视频各63）的仓库系统使得库存管理也成为了一大烦恼。强化素材来源依赖于挂机收益过于繁杂的额外强化内容（阵营声望，悬赏，神器，额外技能）和对应的繁杂更换装备操作。再加上缺乏所谓的终局装备，所有bd只是凑散装而没有专属套装效果。宝石系统更是繁复而不直观。\n总的来说，我是被视频推荐购买的游戏，实际体验并不优秀。冷静下来看也很怀疑本作的制作时长。"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 0.5,
+   "text": "NO CHINESE THIS GAME WONT BE EXPLOSIVE"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 96.2,
+   "text": "流派间太不平衡了，后期只有荆棘能玩。"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 108.9,
+   "text": "first i acknowledge its a good game ,but if u add chinese,I promise i can find at least 10 friends to buy this game and help u to publicize this game.\nyield twice the result with half the effort\nno chinese no good evaluation"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 8.7,
+   "text": "总的来说不好玩，作为挂机游戏也不好玩"
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 13.1,
+   "text": "To be honest, I find this game hard to recommend. I want to love it, but it's just too much. It's fun to build out my character/team, I really appreciate all the options for gearing and talent builds and this is one of the main things I look for in an RPG. There's just too much of it, and it feels like I don't have space to make decisions.\n\nEven with the loot filter set as restrictively as I can, loot flows in almost as fast as I can appraise it. Just when I start running out of upgrades, we unlock a second team who ALSO needs to be geared up and who is ALSO farming loot just as fast. The experience of gearing up 2 different teams on 2 different screens at 2 different levels all using the same backpack is kind of a nightmare.\n\nI know the point of this game is getting lots of gear and micro-managing your characters, but the gearing experience is not very good. It's difficult to appraise m"
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 18.9,
+   "text": "Yes and no?\n\nIts conflicting. Theres an absurd amount of different screens and things to do within said screens, all needing their own things. I feel like every time i \"progress\" im pushing myself father and farther away from stability simply because i unlock a new thing that requires a new thing that requires a new thing that requires a new thing.\n\nI dont like the way it does it. Some things are just so strange and backwards i dont understand and question if the creator thought it through or played the game. \n\nI need t4 items to upgrade my farm, to gather t4 items....? Well how do you get t4 items? by progressing on the map screen. \n\nuh... ok.. Well sure right, thats easy enough. But by the time ive grinded enough maps to collect said resources, im now extremely overpowered on that map which is now a low level map for my levels. And now i need t5 items.. but at least i can grind those t"
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 5.5,
+   "text": "I've played a lot of idle games - this one just doesn't do it for me. I think it's just too much micromanaging with the loot and having to sift through all the garbage. I can see other people liking this, just my personal preference."
+  }
+ ]
+}
