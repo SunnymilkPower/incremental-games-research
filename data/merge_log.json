@@ -1,75 +1,40 @@
 {
- "ts": "2026-12-12 23:28:50",
+ "ts": "2026-12-13 14:53:10",
  "extras": [
-  "free_extra5_master.json",
-  "long_extra4_master.json"
+  "xhh_comment_high6_master.json"
  ],
  "added": [
   {
-   "appid": "1535560",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "5133900",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   },
   {
-   "appid": "946050",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "5279840",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   },
   {
-   "appid": "977400",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "5258340",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   },
   {
-   "appid": "3788420",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "5152560",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   },
   {
-   "appid": "1011510",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "5455340",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   },
   {
-   "appid": "1980530",
-   "track": "long_incremental",
-   "source": "candidates"
-  },
-  {
-   "appid": "1267910",
-   "track": "long_incremental",
-   "source": "candidates"
-  },
-  {
-   "appid": "2207490",
-   "track": "long_incremental",
-   "source": "candidates"
-  },
-  {
-   "appid": "1814010",
-   "track": "long_incremental",
-   "source": "candidates"
+   "appid": "4149040",
+   "track": "short_active",
+   "source": "xhh_comment_20261213"
   }
  ],
  "skipped_existing": [],
- "reviews_copied": [
-  "1535560",
-  "946050",
-  "977400",
-  "3788420",
-  "1011510",
-  "1980530",
-  "1267910",
-  "2207490",
-  "1814010"
- ],
- "track_assignments": [
-  {
-   "ts": "2026-12-13 00:21:12",
-   "added": {
-    "watchlist_low_sample": 78,
-    "desktop_idle": 52
-   }
-  }
- ]
+ "reviews_copied": []
 }

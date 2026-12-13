@@ -1,0 +1,124 @@
+{
+  "appid": "5258340",
+  "name": "One Million Coins",
+  "fetched_at": "2026-12-13",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 8,
+  "pos_english": 2,
+  "neg_schinese": 8,
+  "neg_english": 0,
+  "sample_median_hours": 3.3,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 4.2,
+      "text": "挺好玩的游戏可惜没有汉化，于是我自己汉化一下，另外给出汉化包下载地址方便大家使用，由于游戏部分内容是通过内部枚举产生的字符，那一步分我没有进行汉化，但是已经不影响游戏了，仅限1.2版，后续是否兼容不一定，作者可以联系我，我可以给你中英文翻译对照表 下载地址：下载地址已删除，请使用官方汉化\n\n官方已经更新汉化了，可以不用下载了！更新后再设置里找下语言选项。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 2.6,
+      "text": "I need Chinese please"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.1,
+      "text": "游戏分为三段：\n刚开始收点就可以升级，比较爽；\n中间大概有30万枚的区间非常枯燥，升级都要2~3点，升的又慢；\n后面成型了但没爽多久就通关第一次了，再补充100万又是秒通，后面没有无尽，不够爽"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 2.4,
+      "text": "三分钟一局，巨爽巨解压。\n人急了什么事都能做出来，除了数学题。\n钱能解决世界上绝大多数事情，包括晕3D。"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 3.3,
+      "text": "很爽的一个增量游戏，第一遍玩到一半的时候感觉攒点数奇慢无比 但是熬过那几分钟爽局就开始了 我第一遍两个多小时捡完 第二遍只要二十分钟 第三遍只要几分钟 后续每一遍都能在两分钟左右清空 真是惬意啊。可惜技能树点亮完之后就不想再做60min内的成就了 不然还能多一个全成就"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 5.7,
+      "text": "玩起来是真的爽，问题就是排行榜也太假了，一眼就能看出有问题"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 13.5,
+      "text": "解压小游戏，还行。但是你们都是怎么拿到1小时通关成就的？怎么加点感觉都不够啊"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 1.9,
+      "text": "游戏很好玩 第一局攒点数很慢 一个半小时才打完 然后后面几分钟一局几分钟一局 成就就差一个一分钟通关的成就以外别的都获得了 甚至来得及退款"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.7,
+      "text": "A fun game, good loop. Hope the sequel is One Billion Coins."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 3.8,
+      "text": "It was fun for the initial playthrough which took me under 3 hours. But once you finish it once theres nothing left to really do except gain a few more skill points to max out skills just for the hell of it. Could use some other modes and challenges imo."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 6.7,
+      "text": "很简单就通关了，感觉没什么意思，没有进阶感，希望作者去看看开源，缝合一下别的"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1.9,
+      "text": "首先作爲一個簡單的增量游戲想全成就卻必須要被逼著搞競速，扣分。然後游戲内科技樹絕大多數都是凑數甚至點了不如不點的陷阱選項，一眼望到頭的策略選擇，扣分。金幣堆奇怪的倒伏機制會使得你即使在全升級后依然沒辦法一鍵清掉所有的金幣，總會有靠墻的金幣堆直挺挺地豎在那裏，你不從金幣墻上面往下挖根本挖不動，這還是解鎖了全部升級的情況下，實在是不夠爽，扣分。總體來看做的不是很好，能玩但是沒必要玩的程度。在增量游戲搞競速更是扣大分。"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1.0,
+      "text": "刚玩到最爽的30w金币阶段游戏崩了？？？？磁铁都点满了！！！！存档也没了！！！！！！！！！！！！！！！！！！！气死我了！！！！！！！！！！！！！！！！！！！！直接退款！"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 3.9,
+      "text": "♥♥♥♥ game,can't collect the last coin even though I replay this game 3 times"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 3.4,
+      "text": "熟练度的设计很不合理，100万全拿完也没有多少技能点，并且一旦前期规划的不好，整个游戏体验就会变成纯粹的吃屎"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1.8,
+      "text": "成长单调，前半个小时纯坐牢，游戏时长短，画风简陋，音乐单调，适合买完玩完就退款。我买的捆绑包懒得退了。不如隔壁share a billion一根，就算考虑价格也很拉"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 3.4,
+      "text": "递进式程度差 牛的很牛 累赘的很累赘"
+    },
+    {
+      "voted_up": false,
+      "lang": "schinese",
+      "hours": 1.9,
+      "text": "我只能说从来没有遇到过这种游戏厂商，你防退款不想着多加一些功能或者是模式，你改科技树，还美其名曰加个推荐，硬生生直接把传送带削了强行让玩家自己动手来减慢游戏速度，我看评论我还以为是刷的好评，返回主菜单切换成旧版科技树直接就没有一点烦恼，我只能说恶心"
+    }
+  ]
+}

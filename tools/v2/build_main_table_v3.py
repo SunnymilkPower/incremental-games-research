@@ -297,11 +297,11 @@ def main():
         tk = track_of.get(aid)
 
         if tk == "long_incremental":
-            play, inc_flag = "数值增量·长线", "√"
+            play, inc_flag, desk_flag = "数值增量·长线", "√", "x"
         elif tk == "short_active":
-            play, inc_flag = "数值增量·短篇爽游", "√"
+            play, inc_flag, desk_flag = "数值增量·短篇爽游", "√", "x"
         elif tk == "desktop_idle":
-            play, desk_flag = "桌面陪伴", "√"
+            play, inc_flag, desk_flag = "桌面陪伴", "x", "√"
         elif tk == "watchlist_low_sample":
             if aid in ("5048740", "4863540", "4558350"):
                 play, desk_flag = "桌面陪伴", "√"
@@ -309,6 +309,8 @@ def main():
                 play, inc_flag = "数值增量·长线", "√"
             else:
                 play, inc_flag = "数值增量·短篇爽游", "√"
+        elif tk == "excluded_misclassified":
+            play, idle_flag, inc_flag, desk_flag = "排除（非增量）", "x", "x", "x"
         elif aid in ("4343400", "4364930"):
             play, inc_flag = "放置养成", "x"
         elif play == "数值增量":
@@ -382,6 +384,7 @@ def main():
 
         dlc_norm = normalize_dlc(q_dlc, r_dlc, mv.get("dlc_count") if mv else None)
         extra_parts = [note] if note else []
+        if en and en.get("extra_note"): extra_parts.append(en["extra_note"])
         if sc_note_extra: extra_parts.append(sc_note_extra)
         if q_dlc and q_dlc != "无": extra_parts.append(f"资源DLC:{q_dlc}")
         if r_dlc and r_dlc != "无": extra_parts.append(f"功能DLC:{r_dlc}")
@@ -410,15 +413,17 @@ def main():
         if aid in included_appids:
             continue
         mv = master_v3[aid]
-        tk = track_of[aid]
+        tk = track_of.get(aid)
         if tk == "long_incremental":
             play, idle_f, inc_f, desk_f = "数值增量·长线", "√", "√", "x"
         elif tk == "short_active":
             play, idle_f, inc_f, desk_f = "数值增量·短篇爽游", "x", "√", "x"
         elif tk == "desktop_idle":
             play, idle_f, inc_f, desk_f = "桌面陪伴", "√", "x", "√"
+        elif tk == "excluded_misclassified":
+            play, idle_f, inc_f, desk_f = "排除（非增量）", "x", "x", "x"
         else:
-            play, idle_f, inc_f, desk_f = "数值增量·长线", "√", "√", "x"
+            play, idle_f, inc_f, desk_f = en.get("play_override", "数值增量·长线"), "√", "√", "x"
 
         cn_sup = "支持简中" if mv["has_schinese"] else "无简中"
         p_num = 0.0 if mv["is_free"] else mv.get("price_initial_cny")
@@ -429,7 +434,7 @@ def main():
         sdb = mv.get("steamdb_rating") or 0.0
 
         sc_div = "评测较少"
-        sc_note_new = "v3.1补齐头部作品"
+        sc_note_new = en.get("extra_note") or "v3.1补齐头部作品"
         if mv.get("sc_pct") is not None and all_pct is not None:
             if (mv["sc_pct"] - all_pct) <= -10.0:
                 sc_div = "简中偏低 ⚠️"
