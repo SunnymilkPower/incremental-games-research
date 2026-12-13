@@ -85,8 +85,15 @@ def read_cells(client, sid, r0, r1, c0, c1):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tsv", default=os.path.join(ROOT, "data", "main_table_v3.tsv"))
+    ap.add_argument("--tsv", "--input", dest="tsv",
+                    default=os.path.join(ROOT, "data", "main_table_v3.tsv"))
+    ap.add_argument("--url", default=KDOCS_URL, help="兼容 iwf sync-kdocs 调用")
     ap.add_argument("--sheet", default="主表")
+    ap.add_argument("--preset-29", action="store_true", help="兼容参数（当前脚本不处理列宽）")
+    ap.add_argument("--filter", action="store_true", help="兼容参数")
+    ap.add_argument("--allow-protected", action="store_true", help="兼容参数")
+    ap.add_argument("--clear-formats", action="store_true", help="兼容参数")
+    ap.add_argument("--no-clear", action="store_true", help="兼容参数")
     ap.add_argument("--also", default="增量精选_v3")
     ap.add_argument("--max-old-rows", type=int, default=60, help="清理多余旧行的范围")
     ap.add_argument("--dry-run", action="store_true")
