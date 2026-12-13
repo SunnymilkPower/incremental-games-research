@@ -2,7 +2,7 @@
 
 排序统一采用 **SteamDB Rating（贝叶斯平滑评分）**，彻底解决“11 篇 100% 霸榜”和“简中/全语言口径混排”两大历史缺陷。
 
-## 赛道一：长线多层转生与策略深度增量（评测 ≥100）（41 款）
+## 赛道一：长线多层转生与策略深度增量（评测 ≥100）（42 款）
 
 以多层转生、自动化构筑、几十至上千小时长线数值推进为核心的经典与硬核增量游戏。
 
@@ -37,20 +37,21 @@
 | 27 | 992070 | [Idle Wizard](https://store.steampowered.com/app/992070/) | 82.06 | 85.7% (2,023) | - | 免费 | ✓ | 2019 | 原库 | 10/8 |
 | 28 | 612020 | [Zombidle : REMONSTERED](https://store.steampowered.com/app/612020/) | 81.82 | 85.4% (1,989) | - | 免费 | ✓ | 2017 | 原库 | 10/8 |
 | 29 | 4992770 | [无限轮回：增量](https://store.steampowered.com/app/4992770/) | 80.73 | 90.2% (122) | - | ¥18 | ✓ | 2026 | 原库 | 10/8 |
-| 30 | 1482860 | [Idle Research](https://store.steampowered.com/app/1482860/) | 80.34 | 83.7% (2,094) | - | 免费 | ✗ | 2022 | 原库 | 10/8 |
-| 31 | 1593350 | [Increlution](https://store.steampowered.com/app/1593350/) | 80.34 | 84.3% (1,282) | - | ¥18 | ✗ | 2021 | 原库 | 10/8 |
-| 32 | 1910680 | [Orb of Creation](https://store.steampowered.com/app/1910680/) | 80.33 | 83.6% (2,361) | - | ¥48 | ✗ | 2026 | 原库 | 10/8 |
-| 33 | 4573090 | [米粒新世界](https://store.steampowered.com/app/4573090/) | 79.88 | 85.6% (443) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
-| 34 | 1814010 | [Stuck In Time](https://store.steampowered.com/app/1814010/) | 79.62 | 83.8% (1,065) | - | ¥32 | ✗ | 2021 | 原库 | 10/8 |
-| 35 | 4613890 | [Lazy Kickers](https://store.steampowered.com/app/4613890/) | 79.28 | 89.0% (100) | - | ¥15 | ✗ | 2026 | 原库 | 10/8 |
-| 36 | 1353300 | [闲置猎手](https://store.steampowered.com/app/1353300/) | 78.96 | 80.7% (13,564) | 60%(445) ⚠️ | 免费 | ✓ | 2020 | 补齐 | 10/8 |
-| 37 | 4078200 | [矮人吞山](https://store.steampowered.com/app/4078200/) | 78.82 | 82.4% (1,468) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
-| 38 | 4009730 | [Feed the Reactor](https://store.steampowered.com/app/4009730/) | 78.16 | 82.7% (705) | - | ¥29 | ✗ | 2026 | 原库 | 10/8 |
-| 39 | 1546320 | [Your Chronicle](https://store.steampowered.com/app/1546320/) | 77.68 | 80.4% (3,187) | 67%(332) ⚠️ | 免费 | ✓ | 2021 | 补齐 | 10/8 |
-| 40 | 2843640 | [奇果工坊 (Idle Colony)](https://store.steampowered.com/app/2843640/) | 77.26 | 82.0% (577) | - | ¥26 | ✓ | 2024 | 补齐 | 10/8 |
-| 41 | 2238180 | [Idle Dice 2](https://store.steampowered.com/app/2238180/) | 75.73 | 81.0% (358) | - | 免费 | ✗ | 2023 | 原库 | 10/8 |
+| 30 | 5160800 | [Find The Needle](https://store.steampowered.com/app/5160800/) | 80.66 | 84.6% (1,387) | - | ¥54 | ✓ | 2026 | 原库 | 10/8 |
+| 31 | 1482860 | [Idle Research](https://store.steampowered.com/app/1482860/) | 80.34 | 83.7% (2,094) | - | 免费 | ✗ | 2022 | 原库 | 10/8 |
+| 32 | 1593350 | [Increlution](https://store.steampowered.com/app/1593350/) | 80.34 | 84.3% (1,282) | - | ¥18 | ✗ | 2021 | 原库 | 10/8 |
+| 33 | 1910680 | [Orb of Creation](https://store.steampowered.com/app/1910680/) | 80.33 | 83.6% (2,361) | - | ¥48 | ✗ | 2026 | 原库 | 10/8 |
+| 34 | 4573090 | [米粒新世界](https://store.steampowered.com/app/4573090/) | 79.88 | 85.6% (443) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 35 | 1814010 | [Stuck In Time](https://store.steampowered.com/app/1814010/) | 79.62 | 83.8% (1,065) | - | ¥32 | ✗ | 2021 | 原库 | 10/8 |
+| 36 | 4613890 | [Lazy Kickers](https://store.steampowered.com/app/4613890/) | 79.28 | 89.0% (100) | - | ¥15 | ✗ | 2026 | 原库 | 10/8 |
+| 37 | 1353300 | [闲置猎手](https://store.steampowered.com/app/1353300/) | 78.96 | 80.7% (13,564) | 60%(445) ⚠️ | 免费 | ✓ | 2020 | 补齐 | 10/8 |
+| 38 | 4078200 | [矮人吞山](https://store.steampowered.com/app/4078200/) | 78.82 | 82.4% (1,468) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
+| 39 | 4009730 | [Feed the Reactor](https://store.steampowered.com/app/4009730/) | 78.16 | 82.7% (705) | - | ¥29 | ✗ | 2026 | 原库 | 10/8 |
+| 40 | 1546320 | [Your Chronicle](https://store.steampowered.com/app/1546320/) | 77.68 | 80.4% (3,187) | 67%(332) ⚠️ | 免费 | ✓ | 2021 | 补齐 | 10/8 |
+| 41 | 2843640 | [奇果工坊 (Idle Colony)](https://store.steampowered.com/app/2843640/) | 77.26 | 82.0% (577) | - | ¥26 | ✓ | 2024 | 补齐 | 10/8 |
+| 42 | 2238180 | [Idle Dice 2](https://store.steampowered.com/app/2238180/) | 75.73 | 81.0% (358) | - | 免费 | ✗ | 2023 | 原库 | 10/8 |
 
-## 赛道二：短篇主动爽游 / Nodebuster 式增量（评测 ≥100）（35 款）
+## 赛道二：短篇主动爽游 / Nodebuster 式增量（评测 ≥100）（43 款）
 
 2–10 小时有明确结局、靠技能树和主动操作提供高密度正反馈的现代短篇增量游戏。
 
@@ -63,34 +64,42 @@
 | 5 | 3361470 | [Digseum](https://store.steampowered.com/app/3361470/) | 94.38 | 97.5% (8,296) | - | ¥15 | ✗ | 2024 | 补齐 | 10/8 |
 | 6 | 5133900 | [Can 'Em All](https://store.steampowered.com/app/5133900/) | 93.92 | 97.6% (5,095) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
 | 7 | 5279840 | [哐哐拆 （SCRAPSCRAP）](https://store.steampowered.com/app/5279840/) | 93.85 | 97.4% (5,688) | 96%(412) | ¥28 | ✓ | 2026 | 原库 | 10/8 |
-| 8 | 3372980 | [摩天法师塔 Tower Wizard](https://store.steampowered.com/app/3372980/) | 93.55 | 96.5% (9,438) | - | ¥15 | ✓ | 2025 | 原库 | 10/8 |
-| 9 | 3946950 | [Click the Button](https://store.steampowered.com/app/3946950/) | 90.94 | 94.1% (6,167) | - | ¥15 | ✓ | 2026 | 原库 | 10/8 |
-| 10 | 3769130 | [Keep on Mining!](https://store.steampowered.com/app/3769130/) | 90.43 | 93.3% (8,607) | 78%(318) ⚠️ | ¥22 | ✓ | 2025 | 补齐 | 10/8 |
-| 11 | 4304900 | [ 考古致富:挖出个博物馆](https://store.steampowered.com/app/4304900/) | 90.1 | 95.6% (1,101) | - | ¥29.99 | ✓ | 2026 | 原库 | 10/8 |
-| 12 | 5345040 | [Stick A Fork](https://store.steampowered.com/app/5345040/) | 88.9 | 97.8% (268) | - | ¥22 | ✓ | 2026 | 原库 | 10/2 |
-| 13 | 1988550 | [To The Core](https://store.steampowered.com/app/1988550/) | 88.89 | 92.1% (5,234) | - | ¥33 | ✗ | 2023 | 补齐 | 10/8 |
-| 14 | 5019170 | [桌面杀虫](https://store.steampowered.com/app/5019170/) | 87.89 | 98.7% (149) | - | ¥22 | ✓ | 2026 | 原库 | 10/2 |
-| 15 | 2619650 | [魔釜小女巫](https://store.steampowered.com/app/2619650/) | 87.88 | 92.3% (1,774) | - | ¥58 | ✓ | 2025 | 补齐 | 10/8 |
-| 16 | 5258340 | [One Million Coins](https://store.steampowered.com/app/5258340/) | 87.86 | 91.9% (2,433) | - | ¥10.83 | ✓ | 2026 | 原库 | 10/8 |
-| 17 | 616110 | [SPACEPLAN](https://store.steampowered.com/app/616110/) | 87.43 | 90.9% (3,546) | 93%(433) | ¥15 | ✓ | 2017 | 补齐 | 10/8 |
-| 18 | 3503440 | [咖啡星矿工 Astro Prospector](https://store.steampowered.com/app/3503440/) | 87.0 | 90.5% (3,383) | 77%(672) ⚠️ | ¥25 | ✓ | 2025 | 补齐 | 10/8 |
-| 19 | 4323290 | [Flippant](https://store.steampowered.com/app/4323290/) | 86.73 | 95.6% (228) | - | ¥15 | ✗ | 2026 | 原库 | 10/7 |
-| 20 | 3694480 | [A Game About Feeding A Black Hole](https://store.steampowered.com/app/3694480/) | 85.32 | 88.5% (3,924) | 78%(259) ⚠️ | ¥29 | ✓ | 2025 | 补齐 | 10/8 |
-| 21 | 5152560 | [Quadrillion Carrots](https://store.steampowered.com/app/5152560/) | 85.19 | 89.3% (1,780) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
-| 22 | 5455340 | [Punch The Walls](https://store.steampowered.com/app/5455340/) | 84.18 | 89.1% (965) | - | ¥13 | ✓ | 2026 | 原库 | 10/8 |
-| 23 | 3925760 | [Unfair Flips](https://store.steampowered.com/app/3925760/) | 83.94 | 87.4% (2,839) | - | ¥11 | ✗ | 2025 | 补齐 | 10/8 |
-| 24 | 3767740 | [Outhold](https://store.steampowered.com/app/3767740/) | 83.32 | 87.0% (2,159) | - | ¥24.99 | ✓ | 2025 | 补齐 | 10/8 |
-| 25 | 4832970 | [What the Buck?!](https://store.steampowered.com/app/4832970/) | 82.92 | 88.8% (519) | - | ¥28 | ✓ | 2026 | 原库 | 10/8 |
-| 26 | 3950770 | [More Sushi!](https://store.steampowered.com/app/3950770/) | 80.11 | 87.6% (210) | - | ¥15 | ✗ | 2025 | 原库 | 10/8 |
-| 27 | 4149040 | [大钻头矿业无限公司](https://store.steampowered.com/app/4149040/) | 79.84 | 86.5% (288) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
-| 28 | 4448490 | [Planet Harvester: Incremental Odyssey](https://store.steampowered.com/app/4448490/) | 78.78 | 87.8% (115) | - | ¥26 | ✓ | 2026 | 原库 | 10/6 |
-| 29 | 4353350 | [Meeple Incremental](https://store.steampowered.com/app/4353350/) | 78.22 | 86.9% (122) | - | ¥26 | ✓ | 2026 | 原库 | 10/8 |
-| 30 | 3593780 | [Lumberjacked](https://store.steampowered.com/app/3593780/) | 77.33 | 81.8% (681) | - | ¥22 | ✗ | 2025 | 补齐 | 10/8 |
-| 31 | 5340870 | [Underbloom](https://store.steampowered.com/app/5340870/) | 77.15 | 84.7% (157) | - | ¥15 | ✓ | 2026 | 原库 | 10/8 |
-| 32 | 4286550 | [Keep on Mining! - Worlds](https://store.steampowered.com/app/4286550/) | 77.1 | 80.1% (2,164) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
-| 33 | 4456110 | [天体回收公司](https://store.steampowered.com/app/4456110/) | 76.11 | 83.7% (141) | - | ¥24 | ✓ | 2026 | 原库 | 10/8 |
-| 34 | 4224500 | [Pupple Pop](https://store.steampowered.com/app/4224500/) | 75.21 | 82.8% (128) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
-| 35 | 4415120 | [万物皆可嗦](https://store.steampowered.com/app/4415120/) | 75.18 | 82.0% (167) | - | ¥20 | ✓ | 2026 | 原库 | 10/8 |
+| 8 | 4984870 | [Selkie's Salvage&Co.](https://store.steampowered.com/app/4984870/) | 93.72 | 98.9% (1,731) | - | ¥26 | ✗ | 2026 | 原库 | 10/8 |
+| 9 | 5037510 | [Playrooms](https://store.steampowered.com/app/5037510/) | 93.6 | 97.8% (3,201) | - | ¥29 | ✗ | 2026 | 原库 | 10/8 |
+| 10 | 3372980 | [摩天法师塔 Tower Wizard](https://store.steampowered.com/app/3372980/) | 93.55 | 96.5% (9,438) | - | ¥15 | ✓ | 2025 | 原库 | 10/8 |
+| 11 | 5472080 | [SHRED A BILLION](https://store.steampowered.com/app/5472080/) | 93.28 | 96.7% (6,090) | 96%(395) | ¥25 | ✓ | 2026 | 原库 | 10/8 |
+| 12 | 3981100 | [Leaf it Alone](https://store.steampowered.com/app/3981100/) | 92.23 | 95.1% (9,509) | 84%(412) ⚠️ | ¥26 | ✓ | 2025 | 原库 | 10/8 |
+| 13 | 3946950 | [Click the Button](https://store.steampowered.com/app/3946950/) | 90.94 | 94.1% (6,167) | - | ¥15 | ✓ | 2026 | 原库 | 10/8 |
+| 14 | 3769130 | [Keep on Mining!](https://store.steampowered.com/app/3769130/) | 90.43 | 93.3% (8,607) | 78%(318) ⚠️ | ¥22 | ✓ | 2025 | 补齐 | 10/8 |
+| 15 | 4304900 | [ 考古致富:挖出个博物馆](https://store.steampowered.com/app/4304900/) | 90.1 | 95.6% (1,101) | - | ¥29.99 | ✓ | 2026 | 原库 | 10/8 |
+| 16 | 4312190 | [破壳行动 (CRACK)](https://store.steampowered.com/app/4312190/) | 89.2 | 92.6% (4,231) | - | ¥29.90 | ✓ | 2026 | 原库 | 10/8 |
+| 17 | 5345040 | [Stick A Fork](https://store.steampowered.com/app/5345040/) | 88.9 | 97.8% (268) | - | ¥22 | ✓ | 2026 | 原库 | 10/2 |
+| 18 | 1988550 | [To The Core](https://store.steampowered.com/app/1988550/) | 88.89 | 92.1% (5,234) | - | ¥33 | ✗ | 2023 | 补齐 | 10/8 |
+| 19 | 5019170 | [桌面杀虫](https://store.steampowered.com/app/5019170/) | 87.89 | 98.7% (149) | - | ¥22 | ✓ | 2026 | 原库 | 10/2 |
+| 20 | 2619650 | [魔釜小女巫](https://store.steampowered.com/app/2619650/) | 87.88 | 92.3% (1,774) | - | ¥58 | ✓ | 2025 | 补齐 | 10/8 |
+| 21 | 5258340 | [One Million Coins](https://store.steampowered.com/app/5258340/) | 87.86 | 91.9% (2,433) | - | ¥10.83 | ✓ | 2026 | 原库 | 10/8 |
+| 22 | 616110 | [SPACEPLAN](https://store.steampowered.com/app/616110/) | 87.43 | 90.9% (3,546) | 93%(433) | ¥15 | ✓ | 2017 | 补齐 | 10/8 |
+| 23 | 2237970 | [浮岛新世界](https://store.steampowered.com/app/2237970/) | 87.24 | 90.8% (3,158) | - | ¥58 | ✓ | 2023 | 原库 | 10/8 |
+| 24 | 3503440 | [咖啡星矿工 Astro Prospector](https://store.steampowered.com/app/3503440/) | 87.0 | 90.5% (3,383) | 77%(672) ⚠️ | ¥25 | ✓ | 2025 | 补齐 | 10/8 |
+| 25 | 3244220 | [掘地求财](https://store.steampowered.com/app/3244220/) | 86.76 | 88.7% (19,757) | 72%(406) ⚠️ | ¥18.50 | ✓ | 2025 | 原库 | 10/8 |
+| 26 | 4323290 | [Flippant](https://store.steampowered.com/app/4323290/) | 86.73 | 95.6% (228) | - | ¥15 | ✗ | 2026 | 原库 | 10/7 |
+| 27 | 3694480 | [A Game About Feeding A Black Hole](https://store.steampowered.com/app/3694480/) | 85.32 | 88.5% (3,924) | 78%(259) ⚠️ | ¥29 | ✓ | 2025 | 补齐 | 10/8 |
+| 28 | 5152560 | [Quadrillion Carrots](https://store.steampowered.com/app/5152560/) | 85.19 | 89.3% (1,780) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 29 | 5455340 | [Punch The Walls](https://store.steampowered.com/app/5455340/) | 84.18 | 89.1% (965) | - | ¥13 | ✓ | 2026 | 原库 | 10/8 |
+| 30 | 3925760 | [Unfair Flips](https://store.steampowered.com/app/3925760/) | 83.94 | 87.4% (2,839) | - | ¥11 | ✗ | 2025 | 补齐 | 10/8 |
+| 31 | 3767740 | [Outhold](https://store.steampowered.com/app/3767740/) | 83.32 | 87.0% (2,159) | - | ¥24.99 | ✓ | 2025 | 补齐 | 10/8 |
+| 32 | 4832970 | [What the Buck?!](https://store.steampowered.com/app/4832970/) | 82.92 | 88.8% (519) | - | ¥28 | ✓ | 2026 | 原库 | 10/8 |
+| 33 | 3950770 | [More Sushi!](https://store.steampowered.com/app/3950770/) | 80.11 | 87.6% (210) | - | ¥15 | ✗ | 2025 | 原库 | 10/8 |
+| 34 | 4149040 | [大钻头矿业无限公司](https://store.steampowered.com/app/4149040/) | 79.84 | 86.5% (288) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 35 | 4448490 | [Planet Harvester: Incremental Odyssey](https://store.steampowered.com/app/4448490/) | 78.78 | 87.8% (115) | - | ¥26 | ✓ | 2026 | 原库 | 10/6 |
+| 36 | 4353350 | [Meeple Incremental](https://store.steampowered.com/app/4353350/) | 78.22 | 86.9% (122) | - | ¥26 | ✓ | 2026 | 原库 | 10/8 |
+| 37 | 3593780 | [Lumberjacked](https://store.steampowered.com/app/3593780/) | 77.33 | 81.8% (681) | - | ¥22 | ✗ | 2025 | 补齐 | 10/8 |
+| 38 | 5340870 | [Underbloom](https://store.steampowered.com/app/5340870/) | 77.15 | 84.7% (157) | - | ¥15 | ✓ | 2026 | 原库 | 10/8 |
+| 39 | 4286550 | [Keep on Mining! - Worlds](https://store.steampowered.com/app/4286550/) | 77.1 | 80.1% (2,164) | - | ¥29 | ✓ | 2026 | 原库 | 10/8 |
+| 40 | 4026250 | [Project P.I.T.T.](https://store.steampowered.com/app/4026250/) | 76.97 | 80.4% (1,427) | - | ¥36 | ✓ | 2026 | 原库 | 10/8 |
+| 41 | 4456110 | [天体回收公司](https://store.steampowered.com/app/4456110/) | 76.11 | 83.7% (141) | - | ¥24 | ✓ | 2026 | 原库 | 10/8 |
+| 42 | 4224500 | [Pupple Pop](https://store.steampowered.com/app/4224500/) | 75.21 | 82.8% (128) | - | ¥22 | ✓ | 2026 | 原库 | 10/8 |
+| 43 | 4415120 | [万物皆可嗦](https://store.steampowered.com/app/4415120/) | 75.18 | 82.0% (167) | - | ¥20 | ✓ | 2026 | 原库 | 10/8 |
 
 ## 赛道三：可玩的桌面常驻伴侣 / 摸鱼挂件（评测 ≥100）（47 款）
 

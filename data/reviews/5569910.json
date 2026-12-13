@@ -1,0 +1,124 @@
+{
+  "appid": "5569910",
+  "name": "Paint the Town",
+  "fetched_at": "2026-12-13",
+  "pos_count": 10,
+  "neg_count": 8,
+  "pos_schinese": 2,
+  "pos_english": 8,
+  "neg_schinese": 0,
+  "neg_english": 8,
+  "sample_median_hours": 1.7,
+  "positive": [
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 1.2,
+      "text": "流程很短，很容易通关，但是想全成就得找半天收音机"
+    },
+    {
+      "voted_up": true,
+      "lang": "schinese",
+      "hours": 2.6,
+      "text": "9块钱 \n不算好玩 也不算差\n对得起这个价格"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.9,
+      "text": "Can you finish under 2 hours? Absolutely.\nShould you refund it? Absolutely not.\nIt's a simple little chill game and the dev absolutely deserves that small amount of money."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 4.8,
+      "text": "Paint the Town is a fun and chaotic game that offers a unique and creative experience. The gameplay is entertaining, with plenty of freedom to explore and cause mayhem. It's a great choice for anyone looking for a casual game to enjoy. Overall, a fun game worth trying!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 0.8,
+      "text": "It's only $3 on sale in my currency and while it can be beaten in an hour, it is an extremely fun hour so I'll give it a firm recommendation.\n\nThe core gameplay is very simple and there isn't much else to it other than what's on the Steam page. You go around spraying objects with paint, which gives you money to buy better tools to spray more objects. As with many first person incremental games, most of the upgrades are useless and you'll only use them once or twice before you move onto a better version. However, the pacing is well done and you never feel like you're \"stuck\" waiting for the next tool. \n\nI think it'd be fun if the expansions included different types of areas instead of just other cities; for example, a farm, a space station, and so on.\n\nI had a few framerate issues near the end but nothing major and it usually only lasted a few seconds.\n\nCongrats to the dev on the great re"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.2,
+      "text": "I managed to bring color back to an entire lifeless town, yet somehow I still can’t bring any color into my own miserable life.\n\n10/10, cheaper than therapy."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.9,
+      "text": "What a fun little game! Like a reverse powerwash sim, you can return color to a greyscale city with increasingly more bombastic tools and mechanics. My only complaint is that it's too short, because I was having so much fun, but then I saw that there are already plans to add new maps, so this is definitely one to keep an eye on!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 4.7,
+      "text": "A very fun brainless game. The colors are already decided, it feels a lot like Powerwash Simulator or House Flipper but a lot less customization. It's easy, its mindless, its how I like to relax. Highly recommend!"
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 1.8,
+      "text": "Got the perfect in under an hour and a half. Very fun game. My only complaint is the fps/performance goes way down randomly. It got better after the update today, I have only had a few drops in performance. 10/10 would highly recommend."
+    },
+    {
+      "voted_up": true,
+      "lang": "english",
+      "hours": 2.6,
+      "text": "It's really fun but it's way too short. I was just getting in the groove with the final sprayer and then the game was over."
+    }
+  ],
+  "negative": [
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.5,
+      "text": "There is no way this game isn't completely vibe coded.\nIn-game geometry is wild, including trees that don't even connect their \"tops\" to the trunk. Missing normals, etc.\nIf you jet-pack over the water, you can just fly completely under the map cause there is no floor whatsoever.\nBiggest red flag is the \"downtown\" city area with the first skyscrapers. There is a huge bridge/road that overlays an entire road, blocks 2 intersections and just absorbs several street lights and traffic lights.\n\nThankfully the game is only a couple bucks. But there is no way this game was made by a human lol."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 6.9,
+      "text": "i liked this game.\n\nuntil i realised it was most likely vibecoded. trees arent fully connected, random roads with the out of bounds area that go straight into an area, some buildings are just off. and the biggest thing i only realised after i looked back at my library is that the logo text is very ai like."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.6,
+      "text": "Paint the town is woefully charming, and I love the concept and the gameplay. I enjoy that they decided to not intentionally slow down the early progression. I have nothing but good things to say about the idea and about the overall vibes, and I also continued playing it after I made this review, so why did I leave a bad one?\n\nThis game is almost definitely undisclosed AI. The trees are disconnected, the optimization is pretty poor, the overall gameplay area is most definitely not hand-made, and there are a lot of tiny bugs and places where it's pretty clear that the devs didn't touch this for more than a minute, such as part of the sidewalks staying gray even after you've painted them, the windows staying partly gray until the house is painted entirely, so on.\n\nI'm saying this as an artist, musician, and creative who is fully against AI and datacenters as a general rule: For AI slop and"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.3,
+      "text": "satisfying claude game. fun stops at the end pretty fast when buy menu abruptly ends"
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 3.4,
+      "text": "Fun in the beginning. It took me 1 hour and 40 min to 100% the game, not worth paying for a game this short to be honest, it felt more like a demo."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.2,
+      "text": "fun mechanics but there just isn't enough content in the game. I finished the entire game in an hour and 10 mins."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 0.5,
+      "text": "Not a bad game for an incremental but the build at release is not stable expecially the frame rate.\nEvery time you complete multiple things you get a mini freeze and frame rate drop."
+    },
+    {
+      "voted_up": false,
+      "lang": "english",
+      "hours": 1.4,
+      "text": "Not worth the $2. You'll get more joy out of buying a few apples. At least apples aren't vibe-coded."
+    }
+  ]
+}
