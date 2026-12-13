@@ -1,55 +1,52 @@
 {
- "ts": "2026-12-13 16:02:09",
+ "ts": "2026-12-13 18:25:39",
  "extras": [
-  "fp3d_9_master.json"
+  "desktop_new8_clean_master.json"
  ],
  "added": [
   {
-   "appid": "3981100",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "2113850",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "3244220",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "3548580",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "4984870",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "1369320",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "5160800",
-   "track": "long_incremental",
-   "source": "fp3d_batch_20261213"
+   "appid": "3213850",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "2237970",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "2826180",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "4026250",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "3586060",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "5472080",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "1920960",
+   "track": "desktop_idle",
+   "source": "desktop_other_20261213"
   },
   {
-   "appid": "4312190",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
-  },
-  {
-   "appid": "5037510",
-   "track": "short_active",
-   "source": "fp3d_batch_20261213"
+   "appid": "2834600",
+   "track": "desktop_idle",
+   "source": ""
   }
  ],
- "skipped_existing": [],
+ "skipped_existing": [
+  "2834600"
+ ],
  "reviews_copied": []
 }
