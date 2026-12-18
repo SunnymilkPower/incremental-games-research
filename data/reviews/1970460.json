@@ -1,0 +1,120 @@
+{
+ "appid": "1970460",
+ "name": "Garden Galaxy",
+ "fetched_at": "2026-12-13",
+ "pos_count": 10,
+ "neg_count": 8,
+ "sample_median_hours": 32.0,
+ "positive": [
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 89.5,
+   "text": "做了个社区指南，这里的维护格式太麻烦，又没图不方便看，就不继续更新了。\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=2948157432\n\n=========================\n\n非常轻松的小游戏，demo版就玩得不亦乐乎。玩法是点击访客（头上冒火跳来跳去的小人）获取硬币，投币抽取物品装饰花园。\n没有中文，但文本量很小很小。防止有人读不懂英文，把功能性物品讲解一下\n\ntips：大多数发光物品都可以通过鼠标左键来开关灯（包括灯、火盆等）\ntips：小型植物通常是可以成长的，通过浇水（图鉴左下有水滴图标的道具皆可）可以让它成长得稍微快一点\ntips：可以点击一个小人后滑动鼠标，会收取鼠标扫过的其他小人的硬币（感谢Kaiyan，我玩了这么久都没发现）\n\n1.0.10更新后，图鉴里可以看见部分特殊物品的功能，以图标显示。\n水滴图案：放着（石像、鱼头、洒水器等）或拿起它（水壶）会出水，水可以浇到植物上或者用来熄灭火\n“入”字图案：栅栏类道具，并排摆放可以连接起来，右键旋转以调整它们的连接方向\n图片图案：可以更改背景昼夜（日晷(金币倒数第三个)/浑天仪(水瓶币第二排第一个)）、色调（滚筒(铜币最后一个)）、星星特效（星空灯(金币倒数第二个,添加星星闪烁效果)）、飘落效果（树叶(叶子币倒数第二个,有红绿两种,颜色不同)、樱花(水瓶币最后一个)）、迷雾效果（灯塔(水滴币第五个)）、降雨效果（雨伞(六边形第二排第三个)）、镜头特效（相机(六边形币第二排第四个),黑色是调整边缘模糊,白色是调整颜色滤镜）\n箱子图案：容器，可以容纳6种物品，每种物品最多放99个，如果到了99个会另起一堆。分别是：纸箱(银币最后一个)、木箱(三角币第二排第一个)、垃圾桶(六边形币最后一个)、工具箱(方块币倒数第二个)。\n青蛙眼睛图案：这个图案有点抽象……不过总之不是上述这些也不是小圆点的话就是它了。这类道具放出后会出现一个可以到处移动的小动物。分别是：树干(三角币最后一个,召唤蓝蝴蝶/白蝴蝶/蛾子)、鱼饲料(水滴币倒数第二个,召唤鱼"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 66.1,
+   "text": "如果这个游戏是桌面壁纸的存在形式 那将是绝杀！\n说真的 求求制作组了 我想摸鱼"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 51.8,
+   "text": "30小时全成就达成，后面时间都在挂机和瞎摆放。非常清新治愈的放置收集+摆放造景的小游戏。核心玩法是通过挂机产出的不同种类货币，随机兑换出一个个小物件，通过积攒这些物件最终搭建摆放出一处处美丽的景色。\n\n[+] 摆放玩法温馨自由，可选物件极多\n· 游戏提供多套主题的货币，可以产出海量种类的物件，通过玩家的自由组合与叠放可以搭建出很美的景色。\n· 多个物品之间会有联动效果，还有可以改变氛围与视觉的道具，造景的上限很高。\n· 通过物件相互组合，可以造出春天的落英缤纷；夏日的万物生机；秋季的叠翠流金；寒冬的银装素裹。\n· 还有诸如市集、沙漠、海洋等主题的物件，种类非常丰富。\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3591519732\n\n[△] 挂机玩法轻松减压，但是...\n· 收集玩法单拿出来看没什么问题，游戏支持后台挂机，过一段时间去收菜就行，点点点的时候看到很多货币收集到一处，然后爆出来很多物件也很减压。\n· 虽然造景玩法看似很美好，但是收集玩法中的小物件的获取是随机的，如果不做任何辅助，想要攒够想要的物件不知等到猴年马月。\n· 需要充分利用黑白两种祭坛，白祭坛增加特定物件爆率，黑祭坛可以ban掉某个物件，如果想要攒某个特定物件，一般是把该种类的货币放在白祭坛上，提升出率。然后把该货币随机产出的东西放在黑祭坛上（除了想要获取的物件），只要祭坛数量够多，就能把其他物品全ban了，就能稳定产出指定物品。\n· 东西多了以后还比较考验收纳能力，需要分类别收纳好，如果只是随意堆叠摆放，到最后找也找不到。\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3591522121\n\n[-] 不是很重要的小问题\n· 没中文，但是游戏文本也不多，只有在某些功能物件的使用中有些影响。\n· 物件之间的比例有些失调，因为基础物件都是1X1的格子，就会出现房子和兔子一样大的情况，对造景效果有一点影响。\n· 在游戏初期，收纳成型之前，会出现东西摆不下的胡乱堆叠的混乱情况"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 36.4,
+   "text": "好玩，还能让电脑成为冬日里的暖手宝\n好更新，现在是模拟经营游戏了（误"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 9.8,
+   "text": "不懂这种游戏的没福啦，但是we need chinese"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 15.5,
+   "text": "感觉很需要一个区域框选的功能，不然想要拖动多个地块的时候真的很难受。"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 159.8,
+   "text": "还在更新真的太良心了！质量对得起价格，可玩性也很高。\n沉迷建造小花园一不留神一天就过去了。"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 271.0,
+   "text": "摸鱼时的新发现： （有的发现可能并没有什么卵用） \n（可能影响自身探索的乐趣）\n（结合前排Lily Black的科普评测食用效果更佳）\n（随缘更新）\n17.我居然才发现提高概率的祭坛可以通过放硬币从而提高一类硬币（包括彩色）出现的概率。\n16.道具赌博骰子：个人玩了这几天感觉双倍概率和消失概率差不多是一半对一半。建议大家抽到就开赌，毕竟玩到后期也不会缺币了，只有前期没资源的时候玩才有意思。\n15.我直呼牛逼！（商铺/秋千/跷跷板+硬币盘+保险箱）*n=收币自由！（道具保险箱的硬币堆叠上限是999）这里注意跷跷板虽然会有两个小火苗在上面但点击后还是只会有一枚硬币。所以体积最大又方便获得的商铺是最好的选择。\n14.善用F键（回家）。如果你使用收纳箱分拣硬币，那么可以将许愿锅放在收纳箱旁边。当你需要收集的硬币堆离收纳箱太远时，只要拖动硬币堆不松开再按F键就可以带着硬币回到收纳箱附近。（其它诸如此类需要长距离搬运物品的情况均适用）\n13.虽然我希望火苗只刷新在一小片空间方便点击，并在之后使用多个灰烬堆（不让火苗出现在附近的摆件）让其余空间不会出现火苗。但这小片空间的小火苗并不会保持原本的刷新速度而是会变得很慢。\n12.官方修复了11.你干嘛~唉哟 不过我用视频记录了下来，有兴趣可以移步B站：BV1VW4y1M7BP\n11.疑似BUG，利用这一点可以制造出悬空的景观，仅供截图或录像。。。下线再上线效果就没有了淦！ 变大后的雨伞会多占朝向伞尖的一块格子。（多占的这一块格子下文简称为“A”）变大后的雨伞放置后不能在A上放置其它物品。但若物品本身存在于A上时可以放置变大后的雨伞，雨伞会与物品所在的纵向空间穿模连成一体。当雨伞放置后拖动“A”、“A上的物品”、“A下方的物品”则会连同变大后的雨伞一同移动，移动后的雨伞可以同任意物品穿模，并且与雨伞穿模后的物品通过移动雨伞可以一同移动。（个人目前只发现变大的雨伞有这样的效果）\n10.将一枚硬币的高度设定为1则：目前游戏中高度最低的道具是缩小后的地毯为2/3、楼梯或斜坡的实际高度为2、普通地形方块的高度为4。目前游戏中最多可以堆叠11块普通地"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 27.7,
+   "text": "本质上是一个放置建筑类游戏，跟游戏名字一样可以建造一个自己的花园，无中文但英语含量不高也比较简单，所有的东西的都很可爱。我个人很喜欢，推荐打折购买。"
+  },
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 70.7,
+   "text": "好玩！！！But need Chinese！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！"
+  }
+ ],
+ "negative": [
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 13.7,
+   "text": "游戏本身不算差，但定位非常尴尬，什么都沾点但每个方向又没做好，食之无味弃之可惜。\n对于建筑党：游戏建筑方块和装饰物种类丰富，风格也很可爱，可以DIY背景颜色、滤镜和飘落物。但收纳不便，建筑空间偏小，刷方块也麻烦，想认真盖东西可能会被机制劝退。\n对于挂机党：确实需要挂机来攒钱，但来宾数量有上限，一段时间没有操作进度就会卡住，是低强度持续打扰型的游戏，不适合需要专注的时候开。\n对于收集党：游戏卡在挂机和无聊手操的中间，一开始只能挂，后面用存钱罐+骰子+朽木祭坛刷物品确实不需要挂机，但是操作极为重复，没有什么可玩性。\n除此之外还有一点让我非常不爽：作为一个挂机游戏，优化却很拉跨，开着游戏我笔记本风扇呼呼的，比我打3a都烫，这是否有些冒昧了。\n\n优点：自由度高，物品建筑种类丰富，小动物也很可爱。脑子放空的时候点点点一下午就过去了，杀时间利器。\n但整体挺一般的，不推荐游玩。"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 3.4,
+   "text": "最差的游戏不是完全不好玩的游戏，而是这种能在第一个小时吸引你、在第二个小时让你因沉没成本继续游玩、在第三个小时让你失望地承认自己又浪费了三个小时的游戏。"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 24.6,
+   "text": "优点：交互动画流畅；画风细腻可爱；即时反馈很足，完全不需要投入时间\n缺点：画面固定四个角度，视角不自由；部分互动物品逻辑有问题，例如雪花背面阴影很重，转到背面密密麻麻都是阴影影响观感；生成的平台太少，过度依赖复制袋；基础的功能性物品总是会重复提供\n其他建议：物品叠放增加其他效果，例如枯枝叠放可以搭起来，花草叠放可以同一格种植；增加快捷键，方便用硬币换物品；光亮物品增加可以调节亮度、天气物品增加可以调节强度；增加可以用金币换取的助手，自动收集金币\n总结：精致但完成度很低，目前的价格可以说毫无性价比，同类型有更好的选择，期待后续更新"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 0.3,
+   "text": "超休闲放置游戏，画风治愈，音乐舒适，但是强迫症玩起来非常难受。"
+  },
+  {
+   "voted_up": false,
+   "lang": "schinese",
+   "hours": 56.5,
+   "text": "中评。\n挂机造景小游戏，枯木书页+许愿台全图鉴很快。总体内容很少，以后加了更多物品再改好评。没有简易的操作，这收纳比动森还难受。所以玩不了特别久。\nNeutral. Will change to recommend when more content added.\nStorage is pain to the a*s. Really hope it could change."
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 0.7,
+   "text": "It is satisfying, but having to wait for random parts that clutter your world, and not having nearly enough ground pieces, while selling back a piece can make you not see it in some time wakes up the worst of hoarding in me. It is therefore not relaxing, but rather a battle of being able to fit everything on the random ground pieces. There should maybe be an intventory system, so that you can store things, except just the boxes and chests, so that you do not have to remove everything to even sort the ground pieces. If there was an inventory or a sandbox mode with full access to the items in the game, i would 100% give it recommended, but this just is waay to stressfull for a relaxing game. \n\nThe music and design is also great, and my only gripe is just the amount of clutter my brain has to go through."
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 16.7,
+   "text": "Supposed to be a calming and meditative experience but the lack of control I have as the user is just overly frustrating. Randomized coin spawns with random drops each time means that rather than enjoying a zen garden of rest and relaxation all your time is spent simply recycling useless crap until you get the block or prop you're looking for."
+  },
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 47.0,
+   "text": "The overall is a cute garden builder.\n\nUltimately though, the RNG for items is a game killer here. There's no cute garden if you've got an idea and the game won't give you an item. Moreso, I'm 22 hours in now (admittedly left open while sleeping), but I still can't find a few last items even using the tools. (Bank, eliminator, luck)\n\nIt just makes me want to give up, despite being so close to a complete collection. The cauldron is also an extremely sour note with it's coal RNG, you want a smaller item and get coal, then have to RNG to get a copy. This game is too much of a grind to really hit that cozy feeling right. It's almost satisfying, but misses the mark heavily.\n\nNot sure why the books don't function as coin catalogs. (Put gold coin in gold book and get a chosen item) Since you'll have already completed a collection for it at that point."
+  }
+ ]
+}

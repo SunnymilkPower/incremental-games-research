@@ -58,7 +58,7 @@
 5048740,西西弗斯放置（Sisyphus Idle）,watchlist_low_sample,orig_repo,game,2026,False,15.0,True,59,100.0,85.42,,,,False,True,True,0,https://store.steampowered.com/app/5048740/
 346900,AdVenture Capitalist,long_incremental,orig_repo,game,2015,True,0.0,False,68192,86.7,85.37,651,78.0,-8.7,False,False,False,1,https://store.steampowered.com/app/346900/
 3694480,A Game About Feeding A Black Hole,short_active,backfill_2025_short,game,2025,False,29.0,True,3924,88.5,85.32,259,78.0,-10.5,False,False,False,1,https://store.steampowered.com/app/3694480/
-3035500,架空地图模拟器,excluded_misclassified,desktop_shell_backfill_20261213,game,2024,False,27.0,True,4561,88.0,84.98,1960,91.0,3.0,True,False,False,0,https://store.steampowered.com/app/3035500/
+3035500,架空地图模拟器,long_incremental,desktop_shell_backfill_20261213,game,2024,False,27.0,True,4561,88.0,84.98,1960,91.0,3.0,True,False,False,0,https://store.steampowered.com/app/3035500/
 4628250,How to Grow Your Sausage,desktop_idle,desktop_shell_backfill_20261213,game,2026,False,10.99,False,141,95.0,84.9,,,,False,False,False,0,https://store.steampowered.com/app/4628250/
 4397220,My Little Ranch,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,25.0,True,52,100.0,84.87,,,,False,False,True,0,https://store.steampowered.com/app/4397220/
 3158070,死线勇者,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,19.99,True,78,97.4,84.7,,,,True,False,True,0,https://store.steampowered.com/app/3158070/
@@ -126,7 +126,7 @@
 2452240,Desktop Mark,desktop_idle,desktop_shell_backfill_20261213,game,2023,True,0.0,True,113,88.5,79.24,,,,False,False,True,1,https://store.steampowered.com/app/2452240/
 3070310,Tiny Fishing Club,watchlist_low_sample,desktop_shell_backfill_20261213,game,2026,False,18.0,True,26,96.2,79.04,,,,False,True,True,1,https://store.steampowered.com/app/3070310/
 1353300,闲置猎手,long_incremental,backfill_classic_long,game,2020,True,0.0,True,13564,80.7,78.96,445,60.0,-20.7,False,False,False,0,https://store.steampowered.com/app/1353300/
-4343400,挂机修仙,excluded_misclassified,orig_repo,game,2026,False,9.0,True,166,86.7,78.87,,,,False,True,True,0,https://store.steampowered.com/app/4343400/
+4343400,挂机修仙,long_incremental,orig_repo,game,2026,False,9.0,True,166,86.7,78.87,,,,False,True,True,0,https://store.steampowered.com/app/4343400/
 4078200,矮人吞山,long_incremental,orig_repo,game,2026,False,36.0,True,1468,82.4,78.82,,,,False,False,False,1,https://store.steampowered.com/app/4078200/
 4448490,Planet Harvester: Incremental Odyssey,short_active,orig_repo,game,2026,False,26.0,True,115,87.8,78.78,,,,False,False,False,0,https://store.steampowered.com/app/4448490/
 3575790,小花园,desktop_idle,desktop_shell_backfill_20261213,game,2025,False,18.0,True,500,84.0,78.77,,,,False,False,False,0,https://store.steampowered.com/app/3575790/
@@ -339,3 +339,26 @@
 3861280,挂机手游模拟器,long_incremental,idle_rpg_20261213,game,2025,False,12.0,True,1158,91.1,86.19,,,,False,True,False,0,https://store.steampowered.com/app/3861280/
 5457010,777勇者 ～逆时之人～,long_incremental,idle_rpg_20261213,game,2026,False,22.0,True,257,93.8,85.55,,,,True,True,False,0,https://store.steampowered.com/app/5457010/
 3959050,归途海龟,long_incremental,idle_rpg_20261213,game,2025,False,20.0,True,279,86.7,80.0,,,,False,False,False,0,https://store.steampowered.com/app/3959050/
+3483740,Cast n Chill,long_incremental,idle_sim_20261213,game,2025,False,58.0,True,8953,94.6,91.73,923,87.0,-7.6,False,False,False,2,https://store.steampowered.com/app/3483740/
+2276930,Chillquarium,long_incremental,idle_sim_20261213,game,2023,False,26.0,True,8299,91.5,88.75,1142,85.0,-6.5,False,False,False,1,https://store.steampowered.com/app/2276930/
+3472890,欢乐水族馆,long_incremental,idle_sim_20261213,game,2025,False,26.0,True,550,89.3,83.4,,,,False,False,False,1,https://store.steampowered.com/app/3472890/
+2628420,Croakoloco,long_incremental,idle_sim_20261213,game,2024,False,26.0,True,486,89.7,83.55,,,,False,False,False,0,https://store.steampowered.com/app/2628420/
+1970460,Garden Galaxy,long_incremental,idle_sim_20261213,game,2022,False,42.0,False,2609,97.2,92.75,704,98.0,0.8,False,False,False,0,https://store.steampowered.com/app/1970460/
+1091920,Plantera 2: Golden Acorn,short_active,idle_sim_20261213,game,2023,False,22.0,True,1264,93.7,88.58,,,,False,False,False,1,https://store.steampowered.com/app/1091920/
+3136330,Tiny Terraces,long_incremental,idle_sim_20261213,game,2025,False,25.0,True,1062,92.0,86.84,,,,True,False,False,0,https://store.steampowered.com/app/3136330/
+2718240,小松林 PolyPine,short_active,idle_sim_20261213,game,2025,False,36.0,True,403,95.8,88.26,,,,False,False,False,0,https://store.steampowered.com/app/2718240/
+4390080,Bottled by Bears,short_active,idle_sim_20261213,game,2026,False,32.0,True,312,98.4,89.82,,,,False,False,False,1,https://store.steampowered.com/app/4390080/
+893850,漫长等待,long_incremental,idle_text_20261213,game,2020,False,58.0,True,7445,92.2,89.33,656,89.0,-3.2,False,False,False,1,https://store.steampowered.com/app/893850/
+1754720,英雄黄昏-文字三国志&曹贼模拟器,long_incremental,idle_text_20261213,game,2021,True,0.0,True,4246,97.7,93.83,3336,97.0,-0.7,False,False,False,1,https://store.steampowered.com/app/1754720/
+466170,Idling to Rule the Gods,long_incremental,idle_text_20261213,game,2016,True,0.0,False,2320,84.1,80.79,,,,False,False,False,0,https://store.steampowered.com/app/466170/
+4594150,长官，兽人大军冲上来了,short_active,idle_td_20261213,game,2026,False,34.0,True,5383,86.2,83.49,,,,False,False,False,1,https://store.steampowered.com/app/4594150/
+1197260,The Perfect Tower II,long_incremental,idle_td_20261213,game,2025,True,0.0,False,4817,85.6,82.78,,,,False,False,True,1,https://store.steampowered.com/app/1197260/
+4271160,Zero Stress King: Idle Defense,short_active,idle_td_20261213,game,2026,False,29.0,True,2278,88.8,85.02,,,,False,False,False,1,https://store.steampowered.com/app/4271160/
+2897580,放置英雄TD:塔防RPG (Idle Hero TD),long_incremental,idle_td_20261213,game,2024,True,0.0,True,1585,82.5,78.93,,,,True,False,False,0,https://store.steampowered.com/app/2897580/
+3359200,All Aboard! 火车防御特快,short_active,idle_td_20261213,game,2025,False,19.0,True,391,84.9,79.13,,,,False,False,False,0,https://store.steampowered.com/app/3359200/
+4090270,BastionOS,short_active,idle_td_20261213,game,2026,False,14.89,True,180,96.7,86.91,,,,False,False,False,0,https://store.steampowered.com/app/4090270/
+5304530,AUTOMATE DEATH,long_incremental,idle_td_20261213,game,2026,False,21.71,True,106,86.8,77.78,,,,False,False,False,0,https://store.steampowered.com/app/5304530/
+2186320,冲突时代：世界大战模拟器,short_active,idle_td_20261213,game,2023,False,27.0,True,10252,95.8,93.0,,,,True,False,False,0,https://store.steampowered.com/app/2186320/
+4536900,无尽王权,short_active,idle_td_20261213,game,2026,False,22.0,True,202,90.6,82.39,,,,False,False,False,0,https://store.steampowered.com/app/4536900/
+4526450,Incremental RTS,short_active,idle_td_20261213,game,2026,False,21.27,False,150,93.3,83.76,,,,False,True,False,0,https://store.steampowered.com/app/4526450/
+4869280,Defender of Darkness,short_active,idle_td_20261213,game,2026,False,33.0,True,117,94.0,83.55,,,,False,False,True,1,https://store.steampowered.com/app/4869280/

@@ -1,73 +1,63 @@
 {
- "ts": "2026-12-13 18:55:15",
+ "ts": "2026-12-13 20:15:41",
  "extras": [
-  "idle_rpg_13_clean_master.json"
+  "t10_new11_clean_master.json"
  ],
  "added": [
   {
-   "appid": "758190",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
-  },
-  {
-   "appid": "1960270",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
-  },
-  {
-   "appid": "2494810",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
-  },
-  {
-   "appid": "2712380",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
-  },
-  {
-   "appid": "3972320",
+   "appid": "4594150",
    "track": "short_active",
-   "source": "idle_rpg_20261213"
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "3218350",
+   "appid": "1197260",
    "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "2942780",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "appid": "4271160",
+   "track": "short_active",
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "3298520",
+   "appid": "2897580",
    "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "3471800",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "appid": "3359200",
+   "track": "short_active",
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "1863750",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "appid": "4090270",
+   "track": "short_active",
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "3861280",
+   "appid": "5304530",
    "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "5457010",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "appid": "2186320",
+   "track": "short_active",
+   "source": "idle_td_20261213"
   },
   {
-   "appid": "3959050",
-   "track": "long_incremental",
-   "source": "idle_rpg_20261213"
+   "appid": "4536900",
+   "track": "short_active",
+   "source": "idle_td_20261213"
+  },
+  {
+   "appid": "4526450",
+   "track": "short_active",
+   "source": "idle_td_20261213"
+  },
+  {
+   "appid": "4869280",
+   "track": "short_active",
+   "source": "idle_td_20261213"
   }
  ],
  "skipped_existing": [],

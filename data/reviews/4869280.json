@@ -1,0 +1,78 @@
+{
+ "appid": "4869280",
+ "name": "Defender of Darkness",
+ "fetched_at": "2026-12-13",
+ "pos_count": 10,
+ "neg_count": 1,
+ "sample_median_hours": 3.1,
+ "positive": [
+  {
+   "voted_up": true,
+   "lang": "schinese",
+   "hours": 4.8,
+   "text": "感觉缺个加速功能，牌打完只能干瞪眼挺难受的。令我惊喜的是有中文配音，虽然有点尬。总体来说还行吧，期待后续更新。"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 5.5,
+   "text": "There's a certain kind of small game that knows exactly what it is, and this is one of them.\n\nOn paper it's a tower defense, but that label undersells (or maybe oversells) what's going on. Towers here are a one-time tactical decision rather than something you nurture over a run. The real toolkit is your spellbook, and the moment-to-moment play is about when and where you unload it. The result feels less like a classic TD and more like a pared-back RTS with the micromanagement surgically removed.\n\nVerdict: a modest, well-crafted afternoon of villainy. Recommended"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 2.1,
+   "text": "Construction is limited to four towers and four camps. Towers can be placed on any available spot along the path, with four types to choose from: a standard arrow tower, a cannon that deals heavy damage at a slower firing rate, a mortar designed for area damage, and an altar whose effect varies depending on the stage.\n\nCamps, on the other hand, generate units such as archers and warriors. Unlike towers, they cannot be placed freely, as each camp has a predetermined location at the end of a stage. There is also a fundamental difference in how they operate. Towers automatically attack anything entering their range, while units march along the path towards the enemy, spawning at regular intervals.\n\nAll construction must be completed before the battle begins, using the available budget. Once the battle starts, there is no way to modify the placement or make further changes to the defenses. H"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 1.1,
+   "text": "I demand a Kraken Tamagotchi game!"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 4.5,
+   "text": "---{ Graphics }---\n☐ You forget what reality is\n☐ Beautiful\n☑ Good\n☐ Decent\n☐ Bad\n☐ Paint.exe\n\n---{ Gameplay }---\n☐ Very good\n☑ Good\n☐ It's just gameplay\n☐ Mehh\n☐ Watch paint dry instead\n\n---{ Difficulty }---\n☐ Just press a few buttons\n☑ Easy to learn / Hard to master (well, kinda)\n☐ Significant brain usage\n☐ Dark Souls\n\n---{ Game Time }---\n☐ Long enough for a cup of coffee\n☑ Short\n☐ Average\n☐ Long\n☐ To infinity and beyond\n\n---{ Price }---\n☐ It's free!\n☑ Worth it on sale\n☐ Worth the price\n☐ Wait for a sale\n☐ Don't buy\n\n---{ Bugs }---\n☐ Never heard of\n☑ Minor bugs\n☐ Can get annoying\n☐ The game itself is a big bug\n\n---{ ? / 10 }---\n☑ 8"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 1.1,
+   "text": "Why do the Dark Lords even need saving in the first place? Don't they have powers or smth? Anyways, it's an interesting twist"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 8.9,
+   "text": "It's a campy tower defense game and I really love it."
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 3.0,
+   "text": "Very enjoyable.\n\nTactical tower defense with a wicked twist. Manage scarce resources, hire elite fighters and decide which fellow dark lords survive to join you in the decisive final battle.\n\nI do like the variety of powerups and the setting itself. The most satisfying part is when you become unbeattable and just sitting watching the show.\n\nIf you read the review and liked it, don't forget to give it a thumbsup;)The further - The better♥️"
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 2.6,
+   "text": "Me: just one more level\nAlso me: oh wait it's over already\n\nSeriously though, it's a nice little game."
+  },
+  {
+   "voted_up": true,
+   "lang": "english",
+   "hours": 5.6,
+   "text": "Easy to learn, pleasant graphics, has its own atmosphere. A bit short, and the game harshly punishes mistakes in building choices."
+  }
+ ],
+ "negative": [
+  {
+   "voted_up": false,
+   "lang": "english",
+   "hours": 3.1,
+   "text": "Sadly, this game is boring.\nThere are very few meaningful decisions to make.\nMost of the time, I'm just staring at the screen.\nHere's how the game plays out:\n\nYou buy all four infantry units and pick one to buff.\nIf you have enough money left for a tower, you buy one and buff it.\nYou hit Start.\nAnd now you wait.\n\nThat's the entire setup, and there's barely any strategy involved. Buying all four infantry units always seems to be the right move, and whether you buy a tower depends entirely on how much money you have left. The only real decision is which infantry unit to buff.\n\nOnce the battle begins, you wait for enemy special units to appear so you can kill them with spells, or for the enemy infantry to reach critical mass so you can wipe them out with an AoE spell.\nSince you're limited to 50 spell casts per level, you can't just sling spells around. Every cast consumes a finite resource,"
+  }
+ ]
+}
